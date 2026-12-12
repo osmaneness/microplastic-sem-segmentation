@@ -153,3 +153,8 @@ U2 (U-Net, mikrograflar + lif kırpımları, 60 epoch). Kısa özet (hepsi kat d
 `colab/KULLANIM.md` adımları, `colab/mikroplastik_colab.ipynb` not defterini içerir.
 Not defteri `mpseg.train --with-crops --epochs 60` çalıştırır: lif kırpımları da eğitime
 girer (test ve doğrulama katındakiler hariç). Çıktılar `runs/unet_v2` ve `results/unet_v2`.
+
+## Lisans
+
+Kod MIT lisansıyla yayımlanmıştır (`LICENSE`). Veri seti bu depoda yoktur; kendi lisansı
+(CC BY 4.0) geçerlidir ve kullanımda Shi & Howe'a atıf gerekir.
