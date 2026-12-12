@@ -1,0 +1,16 @@
+{
+  "raw": "data/raw",
+  "folds": "splits/folds.csv",
+  "run": "/content/drive/MyDrive/mikroplastik/cikti/runs/unet_v2",
+  "base": "32",
+  "epochs": "60",
+  "iters": "100",
+  "batch": "8",
+  "patch": "384",
+  "lr": "0.001",
+  "patience": "10",
+  "seed": "0",
+  "device": "cuda",
+  "only_fold": "None",
+  "with_crops": "True"
+}

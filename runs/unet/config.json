@@ -1,0 +1,15 @@
+{
+  "raw": "data\\raw",
+  "folds": "splits\\folds.csv",
+  "run": "runs\\unet",
+  "base": "32",
+  "epochs": "40",
+  "iters": "100",
+  "batch": "8",
+  "patch": "384",
+  "lr": "0.001",
+  "patience": "10",
+  "seed": "0",
+  "device": "cuda",
+  "only_fold": "None"
+}

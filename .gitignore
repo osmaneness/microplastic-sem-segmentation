@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+data/raw/*.zip
+runs/*/fold*/model.pt
+runs/*/pred_*.npz
+results/*/all_configs.csv
+*.log
+runs/*/fold*/ckpt.pt
+results/*/mask_grid.csv
+colab/mpseg_kod.zip
+~$*

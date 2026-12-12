@@ -1,0 +1,1446 @@
+n_gt,n_pred,count_err,over_split,merged,mean_matched_iou,tp50,fp50,fn50,tp75,fp75,fn75,track,subset,name,variant,cfg,sec,decisions,group,fold
+3,1,-2,0.0,0.0,0.0,0.0,1.0,3.0,0.0,1.0,3.0,A,fibre_1crop,101-1,B0,5,0.00912880000032601,{},polyester_101,0
+4,3,-1,0.0,0.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,101-2,B0,5,0.011185499999555759,{},polyester_101,0
+3,1,-2,0.0,0.0,0.0,0.0,1.0,3.0,0.0,1.0,3.0,A,fibre_1crop,103-1,B0,5,0.008469700000205194,{},polyester_101,0
+4,2,-2,0.0,0.0,0.0,0.0,2.0,4.0,0.0,2.0,4.0,A,fibre_1crop,103-2,B0,5,0.014495000000351865,{},polyester_101,0
+5,10,5,0.0,0.0,0.0,0.0,10.0,5.0,0.0,10.0,5.0,A,fibre_1crop,65-1,B0,5,0.010558300000411691,{},polyester_101,0
+6,10,4,0.0,0.0,0.0,0.0,10.0,6.0,0.0,10.0,6.0,A,fibre_1crop,65-2,B0,5,0.01007489999938116,{},polyester_101,0
+5,7,2,0.0,0.0,0.0,0.0,7.0,5.0,0.0,7.0,5.0,A,fibre_1crop,67-1,B0,5,0.009440499999982421,{},polyester_101,0
+6,5,-1,0.0,0.0,0.0,0.0,5.0,6.0,0.0,5.0,6.0,A,fibre_1crop,67-2,B0,5,0.009968899999876157,{},polyester_101,0
+5,4,-1,0.0,0.0,0.0,0.0,4.0,5.0,0.0,4.0,5.0,A,fibre_1crop,75-1,B0,5,0.009754400000019814,{},polyester_101,0
+5,8,3,0.0,0.0,0.0,0.0,8.0,5.0,0.0,8.0,5.0,A,fibre_1crop,75-2,B0,5,0.009782199999790464,{},polyester_101,0
+5,3,-2,0.0,0.0,0.0,0.0,3.0,5.0,0.0,3.0,5.0,A,fibre_1crop,77-1,B0,5,0.009729599999445782,{},polyester_101,0
+4,5,1,0.0,0.0,0.0,0.0,5.0,4.0,0.0,5.0,4.0,A,fibre_1crop,77-2,B0,5,0.009700099999463418,{},polyester_101,0
+7,6,-1,0.0,0.0,0.0,0.0,6.0,7.0,0.0,6.0,7.0,A,fibre_1crop,79-1,B0,5,0.010561400000369758,{},polyester_101,0
+6,8,2,0.0,0.0,0.0,0.0,8.0,6.0,0.0,8.0,6.0,A,fibre_1crop,79-2,B0,5,0.011604100000113249,{},polyester_101,0
+6,4,-2,0.0,0.0,0.0,0.0,4.0,6.0,0.0,4.0,6.0,A,fibre_1crop,81-1,B0,5,0.009688199999800418,{},polyester_101,0
+5,2,-3,0.0,0.0,0.0,0.0,2.0,5.0,0.0,2.0,5.0,A,fibre_1crop,81-2,B0,5,0.009776500000043598,{},polyester_101,0
+4,3,-1,0.0,0.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,83-1,B0,5,0.009958199999346107,{},polyester_101,0
+2,2,0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,2.0,2.0,A,fibre_1crop,83-2,B0,5,0.007494899999983318,{},polyester_101,0
+5,4,-1,0.0,0.0,0.0,0.0,4.0,5.0,0.0,4.0,5.0,A,fibre_1crop,85-1,B0,5,0.010543100000177219,{},polyester_101,0
+4,2,-2,0.0,0.0,0.0,0.0,2.0,4.0,0.0,2.0,4.0,A,fibre_1crop,85-2,B0,5,0.007782099999531056,{},polyester_101,0
+1,50,49,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_006,B0,5,0.04434289999971952,{},Dove_men_acrylates_copolymer_microbeads_006,0
+1,99,98,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_021,B0,5,0.048432100000354694,{},Dove_men_acrylates_copolymer_microbeads_021,0
+1,82,81,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_023,B0,5,0.04083190000073955,{},Dove_men_acrylates_copolymer_microbeads_023,0
+1,39,38,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_028,B0,5,0.0435723999999027,{},Dove_men_acrylates_copolymer_microbeads_028,0
+1,113,112,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_035,B0,5,0.04359889999977895,{},Dove_men_acrylates_copolymer_microbeads_035,0
+2,269,267,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_040,B0,5,0.051576000000750355,{},Dove_men_acrylates_copolymer_microbeads_040,0
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_044,B0,5,0.042494200000874116,{},Dove_men_acrylates_copolymer_microbeads_044,0
+1,52,51,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_047,B0,5,0.04378240000005462,{},Dove_men_acrylates_copolymer_microbeads_047,0
+1,112,111,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_050,B0,5,0.04139190000023518,{},Dove_men_acrylates_copolymer_microbeads_050,0
+1,192,191,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_059,B0,5,0.05319390000022395,{},Dove_men_acrylates_copolymer_microbeads_059,0
+1,92,91,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_060,B0,5,0.04568060000019614,{},Dove_men_acrylates_copolymer_microbeads_060,0
+5,6,1,,,,,,,,,,B,fibre_1,polyester_101,B0,5,0.05674939999971684,{},polyester_101,0
+5,7,2,,,,,,,,,,B,fibre_1,polyester_103,B0,5,0.045894200000475394,{},polyester_101,0
+6,14,8,,,,,,,,,,B,fibre_1,polyester_65,B0,5,0.042429400000401074,{},polyester_101,0
+6,12,6,,,,,,,,,,B,fibre_1,polyester_67,B0,5,0.06390160000046308,{},polyester_101,0
+7,9,2,,,,,,,,,,B,fibre_1,polyester_75,B0,5,0.0450792999999976,{},polyester_101,0
+6,4,-2,,,,,,,,,,B,fibre_1,polyester_77,B0,5,0.04201999999986583,{},polyester_101,0
+6,10,4,,,,,,,,,,B,fibre_1,polyester_79,B0,5,0.05533800000011979,{},polyester_101,0
+6,4,-2,,,,,,,,,,B,fibre_1,polyester_81,B0,5,0.05955720000019937,{},polyester_101,0
+4,4,0,,,,,,,,,,B,fibre_1,polyester_83,B0,5,0.04563789999974688,{},polyester_101,0
+5,6,1,,,,,,,,,,B,fibre_1,polyester_85,B0,5,0.05274100000042381,{},polyester_101,0
+4,9,5,,,,,,,,,,B,fragment_1,Foam_No0011,B0,5,0.04803350000020146,{},Foam_No0011,0
+1,27,26,,,,,,,,,,B,fragment_1,Particle_2_No0003,B0,5,0.043848500000422064,{},Particle_2_No0003,0
+1,18,17,,,,,,,,,,B,fragment_1,Particle_2_No0006,B0,5,0.04705359999934444,{},Particle_2_No0006,0
+2,27,25,,,,,,,,,,B,fragment_1,Particle_2_No0012,B0,5,0.04236450000007608,{},Particle_2_No0012,0
+4,8,4,,,,,,,,,,B,fragment_1,Particle_2_No0014,B0,5,0.042718199999399076,{},Particle_2_No0014,0
+4,4,0,,,,,,,,,,B,fragment_1,Particle_2_No0015,B0,5,0.043433599999843864,{},Particle_2_No0014,0
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0002,B0,5,0.04897179999989021,{},Particle_No0002,0
+1,74,73,,,,,,,,,,B,fragment_1,Particle_No0012,B0,5,0.04468319999978121,{},Particle_No0012,0
+1,42,41,,,,,,,,,,B,fragment_1,Particle_No0015,B0,5,0.042332299999543466,{},Particle_No0015,0
+2,5,3,,,,,,,,,,B,fragment_1,Particle_No0016,B0,5,0.04615730000023177,{},Particle_No0016,0
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0020,B0,5,0.04030949999923905,{},Particle_No0020,0
+1,46,45,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0050,B0,5,0.039408899999216374,{},PS_Isopropyl_Alcohol_Suspension_0050,0
+1,109,108,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0061,B0,5,0.039168899999822315,{},PS_Isopropyl_Alcohol_Suspension_0061,0
+2,30,28,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0067,B0,5,0.043424599999525526,{},PS_Isopropyl_Alcohol_Suspension_0067,0
+1,27,26,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0068,B0,5,0.03870230000029551,{},PS_Isopropyl_Alcohol_Suspension_0068,0
+1,131,130,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0072,B0,5,0.04249660000004951,{},PS_Isopropyl_Alcohol_Suspension_0072,0
+1,42,41,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0074,B0,5,0.044115799999417504,{},PS_Isopropyl_Alcohol_Suspension_0074,0
+1,158,157,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0081,B0,5,0.04048690000036004,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+1,49,48,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0082,B0,5,0.015539600000010978,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+2,61,59,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0089,B0,5,0.0473349000003509,{},PS_Isopropyl_Alcohol_Suspension_0089,0
+11,5,-6,0.0,1.0,0.0,0.0,5.0,11.0,0.0,5.0,11.0,A,fibre_1crop,13-1,B0,5,0.011512600000060047,{},polyester_13,1
+8,9,1,0.0,0.0,0.0,0.0,9.0,8.0,0.0,9.0,8.0,A,fibre_1crop,13-2,B0,5,0.009327200000370794,{},polyester_13,1
+13,9,-4,0.0,1.0,0.0,0.0,9.0,13.0,0.0,9.0,13.0,A,fibre_1crop,13-3,B0,5,0.008141199999954551,{},polyester_13,1
+11,15,4,0.0,0.0,0.0,0.0,15.0,11.0,0.0,15.0,11.0,A,fibre_1crop,13-4,B0,5,0.010058599999865692,{},polyester_13,1
+7,7,0,0.0,1.0,0.0,0.0,7.0,7.0,0.0,7.0,7.0,A,fibre_1crop,15-1,B0,5,0.008474899999782792,{},polyester_13,1
+10,7,-3,0.0,0.0,0.0,0.0,7.0,10.0,0.0,7.0,10.0,A,fibre_1crop,15-2,B0,5,0.009783299999980954,{},polyester_13,1
+9,9,0,0.0,1.0,0.0,0.0,9.0,9.0,0.0,9.0,9.0,A,fibre_1crop,15-3,B0,5,0.009869200000139244,{},polyester_13,1
+16,11,-5,0.0,1.0,0.0,0.0,11.0,16.0,0.0,11.0,16.0,A,fibre_1crop,15-4,B0,5,0.009587900000042282,{},polyester_13,1
+2,5,3,0.0,0.0,0.0,0.0,5.0,2.0,0.0,5.0,2.0,A,fibre_1crop,17-1,B0,5,0.008330499999829044,{},polyester_13,1
+7,8,1,1.0,0.0,0.0,0.0,8.0,7.0,0.0,8.0,7.0,A,fibre_1crop,17-2,B0,5,0.009357799999634153,{},polyester_13,1
+6,6,0,0.0,0.0,0.0,0.0,6.0,6.0,0.0,6.0,6.0,A,fibre_1crop,17-3,B0,5,0.0084500000002663,{},polyester_13,1
+11,5,-6,0.0,1.0,0.0,0.0,5.0,11.0,0.0,5.0,11.0,A,fibre_1crop,17-4,B0,5,0.009599099999832106,{},polyester_13,1
+9,5,-4,0.0,0.0,0.0,0.0,5.0,9.0,0.0,5.0,9.0,A,fibre_1crop,19-1,B0,5,0.009460799999942537,{},polyester_13,1
+10,11,1,0.0,0.0,0.0,0.0,11.0,10.0,0.0,11.0,10.0,A,fibre_1crop,19-2,B0,5,0.007850199999666074,{},polyester_13,1
+12,5,-7,0.0,2.0,0.0,0.0,5.0,12.0,0.0,5.0,12.0,A,fibre_1crop,19-3,B0,5,0.009401399999660498,{},polyester_13,1
+8,6,-2,0.0,1.0,0.0,0.0,6.0,8.0,0.0,6.0,8.0,A,fibre_1crop,19-4,B0,5,0.009579499999745167,{},polyester_13,1
+12,14,2,0.0,2.0,0.0,0.0,14.0,12.0,0.0,14.0,12.0,A,fibre_1crop,21-1,B0,5,0.009322500000052969,{},polyester_13,1
+3,3,0,0.0,0.0,0.0,0.0,3.0,3.0,0.0,3.0,3.0,A,fibre_1crop,21-2,B0,5,0.009338199999547214,{},polyester_13,1
+8,5,-3,0.0,2.0,0.0,0.0,5.0,8.0,0.0,5.0,8.0,A,fibre_1crop,21-3,B0,5,0.00982809999914025,{},polyester_13,1
+2,2,0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,2.0,2.0,A,fibre_1crop,21-4,B0,5,0.010030699999333592,{},polyester_13,1
+8,13,5,0.0,0.0,0.0,0.0,13.0,8.0,0.0,13.0,8.0,A,fibre_1crop,23-1,B0,5,0.009694500000478001,{},polyester_13,1
+2,2,0,0.0,0.0,0.0,0.0,2.0,2.0,0.0,2.0,2.0,A,fibre_1crop,23-2,B0,5,0.01000099999964732,{},polyester_13,1
+11,14,3,0.0,0.0,0.0,0.0,14.0,11.0,0.0,14.0,11.0,A,fibre_1crop,23-3,B0,5,0.00983170000017708,{},polyester_13,1
+3,3,0,0.0,1.0,0.0,0.0,3.0,3.0,0.0,3.0,3.0,A,fibre_1crop,23-4,B0,5,0.00842200000079174,{},polyester_13,1
+9,9,0,0.0,0.0,0.0,0.0,9.0,9.0,0.0,9.0,9.0,A,fibre_1crop,53-1,B0,5,0.009351300000162155,{},polyester_53,1
+4,3,-1,0.0,0.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,53-2,B0,5,0.01028390000010404,{},polyester_53,1
+3,3,0,0.0,0.0,0.0,0.0,3.0,3.0,0.0,3.0,3.0,A,fibre_1crop,73-1,B0,5,0.00808710000001156,{},polyester_73,1
+5,3,-2,0.0,0.0,0.0,0.0,3.0,5.0,0.0,3.0,5.0,A,fibre_1crop,73-2,B0,5,0.008141799999975774,{},polyester_73,1
+4,3,-1,0.0,0.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,99-1,B0,5,0.009128599999712605,{},polyester_73,1
+2,92,90,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_003,B0,5,0.04791190000014467,{},Dove_men_acrylates_copolymer_microbeads_003,1
+2,68,66,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_007,B0,5,0.044357700000546174,{},Dove_men_acrylates_copolymer_microbeads_007,1
+2,62,60,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_012,B0,5,0.04565389999970648,{},Dove_men_acrylates_copolymer_microbeads_012,1
+1,111,110,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_016,B0,5,0.04108699999960663,{},Dove_men_acrylates_copolymer_microbeads_016,1
+4,48,44,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_019,B0,5,0.041378099999747064,{},Dove_men_acrylates_copolymer_microbeads_019,1
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_037,B0,5,0.043308499999511696,{},Dove_men_acrylates_copolymer_microbeads_037,1
+2,108,106,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_042,B0,5,0.04140460000053281,{},Dove_men_acrylates_copolymer_microbeads_042,1
+1,73,72,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_049,B0,5,0.04505310000058671,{},Dove_men_acrylates_copolymer_microbeads_049,1
+2,13,11,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_053,B0,5,0.042619000000740925,{},Dove_men_acrylates_copolymer_microbeads_053,1
+1,43,42,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_055,B0,5,0.04021240000020043,{},Dove_men_acrylates_copolymer_microbeads_055,1
+9,14,5,,,,,,,,,,B,fibre_1,polyester_53,B0,5,0.04359790000034991,{},polyester_53,1
+6,6,0,,,,,,,,,,B,fibre_1,polyester_73,B0,5,0.042415999999320775,{},polyester_73,1
+4,5,1,,,,,,,,,,B,fibre_1,polyester_99,B0,5,0.04457559999991645,{},polyester_73,1
+4,27,23,,,,,,,,,,B,fragment_1,Foam_No0009,B0,5,0.041969500000050175,{},Foam_No0009,1
+3,35,32,,,,,,,,,,B,fragment_1,Particle_2_No0007,B0,5,0.04918329999964044,{},Particle_2_No0007,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0008,B0,5,0.045717400000285124,{},Particle_2_No0008,1
+2,7,5,,,,,,,,,,B,fragment_1,Particle_2_No0009,B0,5,0.0448261999999886,{},Particle_2_No0009,1
+1,13,12,,,,,,,,,,B,fragment_1,Particle_2_No0010,B0,5,0.04922439999972994,{},Particle_2_No0010,1
+2,5,3,,,,,,,,,,B,fragment_1,Particle_2_No0013,B0,5,0.04083989999980986,{},Particle_2_No0013,1
+1,39,38,,,,,,,,,,B,fragment_1,Particle_No0003,B0,5,0.04639870000028168,{},Particle_No0003,1
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0009,B0,5,0.04131859999961307,{},Particle_No0009,1
+1,45,44,,,,,,,,,,B,fragment_1,Particle_No0011,B0,5,0.04530010000053153,{},Particle_No0003,1
+4,12,8,,,,,,,,,,B,fragment_1,Particle_No0017,B0,5,0.043358400000215624,{},Particle_No0017,1
+1,13,12,,,,,,,,,,B,fragment_1,Particle_No0024,B0,5,0.047232899999471556,{},Particle_No0024,1
+2,57,55,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0057,B0,5,0.039814900000237685,{},PS_Isopropyl_Alcohol_Suspension_0057,1
+1,80,79,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0062,B0,5,0.03989559999990888,{},PS_Isopropyl_Alcohol_Suspension_0062,1
+2,70,68,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0063,B0,5,0.047008200000163924,{},PS_Isopropyl_Alcohol_Suspension_0063,1
+2,103,101,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0064,B0,5,0.040916699999797856,{},PS_Isopropyl_Alcohol_Suspension_0064,1
+1,78,77,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0065,B0,5,0.038527100000465,{},PS_Isopropyl_Alcohol_Suspension_0065,1
+2,25,23,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0073,B0,5,0.04001810000045225,{},PS_Isopropyl_Alcohol_Suspension_0073,1
+2,46,44,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0088,B0,5,0.03927849999945465,{},PS_Isopropyl_Alcohol_Suspension_0088,1
+2,107,105,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0091,B0,5,0.07669469999927969,{},PS_Isopropyl_Alcohol_Suspension_0091,1
+3,5,2,0.0,0.0,0.5232774674115456,1.0,4.0,2.0,0.0,5.0,3.0,A,fibre_1crop,105-1,B0,2,0.011991200000011304,{},polyester_105,2
+3,8,5,1.0,0.0,0.684756584197925,1.0,7.0,2.0,0.0,8.0,3.0,A,fibre_1crop,107-1,B0,2,0.011603299999478622,{},polyester_105,2
+5,12,7,1.0,0.0,0.7232216679357869,3.0,9.0,2.0,1.0,11.0,4.0,A,fibre_1crop,107-2,B0,2,0.009373400000185939,{},polyester_105,2
+6,15,9,1.0,0.0,0.7406401282604363,3.0,12.0,3.0,1.0,14.0,5.0,A,fibre_1crop,109-1,B0,2,0.011638400000265392,{},polyester_105,2
+7,14,7,1.0,0.0,0.6497964336932589,4.0,10.0,3.0,1.0,13.0,6.0,A,fibre_1crop,109-2,B0,2,0.0108684999995603,{},polyester_105,2
+5,7,2,0.0,1.0,0.6339952540377469,2.0,5.0,3.0,0.0,7.0,5.0,A,fibre_1crop,111-1,B0,2,0.011681500000122469,{},polyester_105,2
+4,5,1,0.0,1.0,0.0,0.0,5.0,4.0,0.0,5.0,4.0,A,fibre_1crop,111-2,B0,2,0.012438300000212621,{},polyester_105,2
+3,5,2,0.0,1.0,0.0,0.0,5.0,3.0,0.0,5.0,3.0,A,fibre_1crop,113-1,B0,2,0.011481600000479375,{},polyester_105,2
+8,19,11,0.0,1.0,0.6741151931644664,5.0,14.0,3.0,1.0,18.0,7.0,A,fibre_1crop,55-1,B0,2,0.009094000000004598,{},polyester_55,2
+6,36,30,1.0,1.0,0.7073824761090679,2.0,34.0,4.0,0.0,36.0,6.0,A,fibre_1crop,55-2,B0,2,0.008399399999689194,{},polyester_55,2
+9,13,4,0.0,2.0,0.6199579048520575,3.0,10.0,6.0,0.0,13.0,9.0,A,fibre_1crop,57-1,B0,2,0.00847669999984646,{},polyester_55,2
+12,16,4,0.0,2.0,0.6552275714736295,4.0,12.0,8.0,0.0,16.0,12.0,A,fibre_1crop,57-2,B0,2,0.008879699999852164,{},polyester_55,2
+9,16,7,1.0,1.0,0.6274721647574282,4.0,12.0,5.0,0.0,16.0,9.0,A,fibre_1crop,59-1,B0,2,0.008659799999804818,{},polyester_55,2
+10,14,4,0.0,3.0,0.6009640407039044,3.0,11.0,7.0,0.0,14.0,10.0,A,fibre_1crop,59-2,B0,2,0.008817400000225462,{},polyester_55,2
+6,13,7,2.0,0.0,0.5687819638288087,3.0,10.0,3.0,0.0,13.0,6.0,A,fibre_1crop,61-1,B0,2,0.00899420000041573,{},polyester_55,2
+9,12,3,0.0,1.0,0.5902328197924315,3.0,9.0,6.0,0.0,12.0,9.0,A,fibre_1crop,61-2,B0,2,0.008314599999721395,{},polyester_55,2
+2,7,5,0.0,0.0,0.6072035124081372,2.0,5.0,0.0,0.0,7.0,2.0,A,fibre_1crop,63-1,B0,2,0.008516900000358874,{},polyester_55,2
+5,13,8,2.0,0.0,0.6222314724214919,2.0,11.0,3.0,0.0,13.0,5.0,A,fibre_1crop,63-2,B0,2,0.00832789999913075,{},polyester_55,2
+1,66,65,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_029,B0,2,0.041477499999928114,{},Dove_men_acrylates_copolymer_microbeads_029,2
+1,33,32,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_030,B0,2,0.040762800000266,{},Dove_men_acrylates_copolymer_microbeads_030,2
+1,329,328,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_034,B0,2,0.04244200000084675,{},Dove_men_acrylates_copolymer_microbeads_034,2
+1,22,21,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_043,B0,2,0.04419190000044182,{},Dove_men_acrylates_copolymer_microbeads_043,2
+2,63,61,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_048,B0,2,0.03882739999971818,{},Dove_men_acrylates_copolymer_microbeads_048,2
+1,39,38,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_052,B0,2,0.0440056999996159,{},Dove_men_acrylates_copolymer_microbeads_052,2
+1,20,19,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_054,B0,2,0.042212600000311795,{},Dove_men_acrylates_copolymer_microbeads_054,2
+2,71,69,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_061,B0,2,0.03929539999990084,{},Dove_men_acrylates_copolymer_microbeads_061,2
+1,59,58,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_062,B0,2,0.04090199999973265,{},Dove_men_acrylates_copolymer_microbeads_062,2
+2,39,37,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_063,B0,2,0.043184900000596826,{},Dove_men_acrylates_copolymer_microbeads_063,2
+3,12,9,,,,,,,,,,B,fibre_1,polyester_105,B0,2,0.05103400000007241,{},polyester_105,2
+6,20,14,,,,,,,,,,B,fibre_1,polyester_107,B0,2,0.06719609999981913,{},polyester_105,2
+7,23,16,,,,,,,,,,B,fibre_1,polyester_109,B0,2,0.03864179999982298,{},polyester_105,2
+5,14,9,,,,,,,,,,B,fibre_1,polyester_111,B0,2,0.05694210000001476,{},polyester_105,2
+3,11,8,,,,,,,,,,B,fibre_1,polyester_113,B0,2,0.03961819999949512,{},polyester_105,2
+9,71,62,,,,,,,,,,B,fibre_1,polyester_55,B0,2,0.03844959999969433,{},polyester_55,2
+10,31,21,,,,,,,,,,B,fibre_1,polyester_57,B0,2,0.03962909999972908,{},polyester_55,2
+12,40,28,,,,,,,,,,B,fibre_1,polyester_59,B0,2,0.039096299999982875,{},polyester_55,2
+9,37,28,,,,,,,,,,B,fibre_1,polyester_61,B0,2,0.04053360000034445,{},polyester_55,2
+6,23,17,,,,,,,,,,B,fibre_1,polyester_63,B0,2,0.03903759999957401,{},polyester_55,2
+8,32,24,,,,,,,,,,B,fragment_1,Foam_No0006,B0,2,0.04690570000002481,{},Foam_No0006,2
+1,30,29,,,,,,,,,,B,fragment_1,Foam_No0008,B0,2,0.03807959999994637,{},Foam_No0008,2
+1,42,41,,,,,,,,,,B,fragment_1,Particle_2_No0001,B0,2,0.04093150000062451,{},Particle_2_No0001,2
+2,19,17,,,,,,,,,,B,fragment_1,Particle_No0001,B0,2,0.04326619999937975,{},Particle_No0001,2
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0004,B0,2,0.04128049999962968,{},Particle_No0004,2
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0006,B0,2,0.040190200000324694,{},Particle_No0006,2
+1,41,40,,,,,,,,,,B,fragment_1,Particle_No0013,B0,2,0.04091139999945881,{},Particle_No0013,2
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0018,B0,2,0.04394060000049649,{},Particle_No0018,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_No0022,B0,2,0.03931480000028387,{},Particle_No0022,2
+2,21,19,,,,,,,,,,B,fragment_1,Particle_No0025,B0,2,0.03832020000027114,{},Particle_No0025,2
+4,33,29,,,,,,,,,,B,fragment_1,Particle_No0026,B0,2,0.04191090000040276,{},Particle_No0026,2
+2,15,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0053,B0,2,0.04538479999973788,{},PS_Isopropyl_Alcohol_Suspension_0053,2
+1,57,56,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0055,B0,2,0.045191000000158965,{},PS_Isopropyl_Alcohol_Suspension_0055,2
+1,18,17,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0058,B0,2,0.04491109999980836,{},PS_Isopropyl_Alcohol_Suspension_0058,2
+3,27,24,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0060,B0,2,0.04206439999961731,{},PS_Isopropyl_Alcohol_Suspension_0060,2
+2,6,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0071,B0,2,0.04234069999984058,{},PS_Isopropyl_Alcohol_Suspension_0071,2
+1,15,14,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0077,B0,2,0.047374699999636505,{},PS_Isopropyl_Alcohol_Suspension_0077,2
+2,12,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0092,B0,2,0.01913449999938166,{},PS_Isopropyl_Alcohol_Suspension_0092,2
+1,36,35,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0093,B0,2,0.043381200000112585,{},PS_Isopropyl_Alcohol_Suspension_0093,2
+2,4,2,0.0,0.0,0.0,0.0,4.0,2.0,0.0,4.0,2.0,A,fibre_1crop,115-1,B0,2,0.01685910000014701,{},polyester_115,3
+3,3,0,0.0,0.0,0.738569753810082,1.0,2.0,2.0,0.0,3.0,3.0,A,fibre_1crop,115-2,B0,2,0.019390399999792862,{},polyester_115,3
+4,5,1,0.0,1.0,0.6749481770515791,2.0,3.0,2.0,0.0,5.0,4.0,A,fibre_1crop,117-1,B0,2,0.013015200000154437,{},polyester_115,3
+2,5,3,0.0,0.0,0.5088710319038905,1.0,4.0,1.0,0.0,5.0,2.0,A,fibre_1crop,117-2,B0,2,0.010015300000304705,{},polyester_115,3
+5,12,7,0.0,1.0,0.7192760942760943,1.0,11.0,4.0,0.0,12.0,5.0,A,fibre_1crop,119-1,B0,2,0.008885100000043167,{},polyester_115,3
+6,11,5,0.0,0.0,0.6337380390201222,4.0,7.0,2.0,0.0,11.0,6.0,A,fibre_1crop,119-2,B0,2,0.008911499999157968,{},polyester_115,3
+3,10,7,0.0,1.0,0.5965745538284398,1.0,9.0,2.0,0.0,10.0,3.0,A,fibre_1crop,121-1,B0,2,0.00873909999972966,{},polyester_115,3
+4,14,10,0.0,1.0,0.0,0.0,14.0,4.0,0.0,14.0,4.0,A,fibre_1crop,121-2,B0,2,0.009355900000628026,{},polyester_115,3
+2,9,7,0.0,0.0,0.7441428652202711,2.0,7.0,0.0,1.0,8.0,1.0,A,fibre_1crop,123-1,B0,2,0.009328899999673013,{},polyester_115,3
+8,16,8,1.0,1.0,0.6506309263417953,2.0,14.0,6.0,0.0,16.0,8.0,A,fibre_1crop,127-1,B0,2,0.00907439999991766,{},polyester_127,3
+8,16,8,0.0,1.0,0.733678086619263,1.0,15.0,7.0,0.0,16.0,8.0,A,fibre_1crop,127-2,B0,2,0.00923490000059246,{},polyester_127,3
+6,17,11,0.0,1.0,0.5777071254909295,1.0,16.0,5.0,0.0,17.0,6.0,A,fibre_1crop,69-1,B0,2,0.009025499999552267,{},polyester_69,3
+8,16,8,1.0,0.0,0.729584553301847,3.0,13.0,5.0,1.0,15.0,7.0,A,fibre_1crop,69-2,B0,2,0.008771299999352777,{},polyester_69,3
+5,12,7,0.0,1.0,0.6756246527070889,2.0,10.0,3.0,0.0,12.0,5.0,A,fibre_1crop,71-1,B0,2,0.008388100000047416,{},polyester_69,3
+7,14,7,1.0,2.0,0.5998780735622841,1.0,13.0,6.0,0.0,14.0,7.0,A,fibre_1crop,71-2,B0,2,0.008611299999756739,{},polyester_69,3
+8,14,6,1.0,0.0,0.655808704318299,4.0,10.0,4.0,0.0,14.0,8.0,A,fibre_1crop,87-1,B0,2,0.009052100000189967,{},polyester_69,3
+7,14,7,0.0,0.0,0.6621554285120423,4.0,10.0,3.0,0.0,14.0,7.0,A,fibre_1crop,87-2,B0,2,0.008539800000107789,{},polyester_69,3
+1,73,72,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_002,B0,2,0.04345629999988887,{},Dove_men_acrylates_copolymer_microbeads_002,3
+1,71,70,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_004,B0,2,0.045789499999955297,{},Dove_men_acrylates_copolymer_microbeads_004,3
+2,97,95,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_018,B0,2,0.04483489999984158,{},Dove_men_acrylates_copolymer_microbeads_018,3
+2,159,157,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_041,B0,2,0.04206750000048487,{},Dove_men_acrylates_copolymer_microbeads_041,3
+1,33,32,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_045,B0,2,0.04115349999938189,{},Dove_men_acrylates_copolymer_microbeads_045,3
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_046,B0,2,0.04755269999986922,{},Dove_men_acrylates_copolymer_microbeads_046,3
+4,36,32,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_051,B0,2,0.04124119999960385,{},Dove_men_acrylates_copolymer_microbeads_051,3
+1,81,80,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_056,B0,2,0.038677999999890744,{},Dove_men_acrylates_copolymer_microbeads_056,3
+1,82,81,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_058,B0,2,0.04021169999941776,{},Dove_men_acrylates_copolymer_microbeads_058,3
+1,30,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_064,B0,2,0.03755820000060339,{},Dove_men_acrylates_copolymer_microbeads_064,3
+3,9,6,,,,,,,,,,B,fibre_1,polyester_115,B0,2,0.04420230000050651,{},polyester_115,3
+3,12,9,,,,,,,,,,B,fibre_1,polyester_117,B0,2,0.04355589999977383,{},polyester_115,3
+6,30,24,,,,,,,,,,B,fibre_1,polyester_119,B0,2,0.037996499999280786,{},polyester_115,3
+4,32,28,,,,,,,,,,B,fibre_1,polyester_121,B0,2,0.03957460000037827,{},polyester_115,3
+2,16,14,,,,,,,,,,B,fibre_1,polyester_123,B0,2,0.03692529999989347,{},polyester_115,3
+9,32,23,,,,,,,,,,B,fibre_1,polyester_127,B0,2,0.03907299999991665,{},polyester_127,3
+9,35,26,,,,,,,,,,B,fibre_1,polyester_69,B0,2,0.04178039999987959,{},polyester_69,3
+8,29,21,,,,,,,,,,B,fibre_1,polyester_71,B0,2,0.04131210000014107,{},polyester_69,3
+9,29,20,,,,,,,,,,B,fibre_1,polyester_87,B0,2,0.04675940000015544,{},polyester_69,3
+1,41,40,,,,,,,,,,B,fragment_1,Foam_No0001,B0,2,0.04080629999953089,{},Foam_No0001,3
+1,41,40,,,,,,,,,,B,fragment_1,Foam_No0002,B0,2,0.04375549999986106,{},Foam_No0002,3
+1,49,48,,,,,,,,,,B,fragment_1,Foam_No0010,B0,2,0.049950300000091374,{},Foam_No0010,3
+1,43,42,,,,,,,,,,B,fragment_1,Particle_2_No0002,B0,2,0.03943819999949483,{},Particle_2_No0002,3
+2,63,61,,,,,,,,,,B,fragment_1,Particle_2_No0005,B0,2,0.040574300000116637,{},Particle_2_No0005,3
+2,59,57,,,,,,,,,,B,fragment_1,Particle_2_No0011,B0,2,0.04244109999945067,{},Particle_2_No0011,3
+1,19,18,,,,,,,,,,B,fragment_1,Particle_No0010,B0,2,0.04165329999977985,{},Particle_No0010,3
+2,19,17,,,,,,,,,,B,fragment_1,Particle_No0014,B0,2,0.041716599999745085,{},Particle_No0014,3
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0019,B0,2,0.043472100000144565,{},Particle_No0019,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0027,B0,2,0.04070529999989958,{},Particle_No0027,3
+3,31,28,,,,,,,,,,B,fragment_1,Particle_No0028,B0,2,0.04094489999988582,{},Particle_No0028,3
+1,36,35,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0051,B0,2,0.04102430000057211,{},PS_Isopropyl_Alcohol_Suspension_0051,3
+1,3,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0056,B0,2,0.041367300000274554,{},PS_Isopropyl_Alcohol_Suspension_0056,3
+1,28,27,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0059,B0,2,0.04238140000052226,{},PS_Isopropyl_Alcohol_Suspension_0059,3
+2,38,36,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0069,B0,2,0.04425520000040706,{},PS_Isopropyl_Alcohol_Suspension_0069,3
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0078,B0,2,0.043988200000057986,{},PS_Isopropyl_Alcohol_Suspension_0078,3
+1,32,31,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0079,B0,2,0.042153399999733665,{},PS_Isopropyl_Alcohol_Suspension_0079,3
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0084,B0,2,0.04317009999977017,{},PS_Isopropyl_Alcohol_Suspension_0084,3
+1,22,21,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0087,B0,2,0.042780900000252586,{},PS_Isopropyl_Alcohol_Suspension_0087,3
+3,16,13,2.0,0.0,0.5743454239730963,1.0,15.0,2.0,0.0,16.0,3.0,A,fibre_1crop,125-1,B0,2,0.008895500000107859,{},polyester_125,4
+5,17,12,1.0,0.0,0.6463471811068073,3.0,14.0,2.0,0.0,17.0,5.0,A,fibre_1crop,125-2,B0,2,0.009218400000463589,{},polyester_125,4
+8,14,6,0.0,2.0,0.5494325338087122,2.0,12.0,6.0,0.0,14.0,8.0,A,fibre_1crop,129-1,B0,2,0.008900800000446907,{},polyester_129,4
+4,14,10,1.0,0.0,0.6161967485370887,2.0,12.0,2.0,0.0,14.0,4.0,A,fibre_1crop,129-2,B0,2,0.008948900000177673,{},polyester_129,4
+6,12,6,1.0,1.0,0.6068240727094081,2.0,10.0,4.0,0.0,12.0,6.0,A,fibre_1crop,131-1,B0,2,0.008533199999874341,{},polyester_129,4
+6,15,9,2.0,0.0,0.0,0.0,15.0,6.0,0.0,15.0,6.0,A,fibre_1crop,131-2,B0,2,0.009707799999887357,{},polyester_129,4
+6,19,13,0.0,0.0,0.5304010349288486,1.0,18.0,5.0,0.0,19.0,6.0,A,fibre_1crop,51-1,B0,2,0.00891589999991993,{},polyester_51,4
+5,20,15,0.0,0.0,0.6432903136251981,4.0,16.0,1.0,1.0,19.0,4.0,A,fibre_1crop,51-2,B0,2,0.009508799999821349,{},polyester_51,4
+7,15,8,1.0,1.0,0.7107964781254847,2.0,13.0,5.0,1.0,14.0,6.0,A,fibre_1crop,89-1,B0,2,0.009380200000123295,{},polyester_89,4
+6,7,1,0.0,1.0,0.736530901272746,3.0,4.0,3.0,0.0,7.0,6.0,A,fibre_1crop,89-2,B0,2,0.008506899999702,{},polyester_89,4
+6,16,10,1.0,0.0,0.7584910952996272,3.0,13.0,3.0,2.0,14.0,4.0,A,fibre_1crop,91-1,B0,2,0.008921100000407023,{},polyester_89,4
+8,17,9,2.0,0.0,0.6483015858616701,4.0,13.0,4.0,0.0,17.0,8.0,A,fibre_1crop,91-2,B0,2,0.009255300000404532,{},polyester_89,4
+2,20,18,0.0,0.0,0.7427338468108411,2.0,18.0,0.0,1.0,19.0,1.0,A,fibre_1crop,93-1,B0,2,0.00997189999998227,{},polyester_89,4
+6,14,8,1.0,1.0,0.7382056655521136,3.0,11.0,3.0,1.0,13.0,5.0,A,fibre_1crop,93-2,B0,2,0.008428699999967648,{},polyester_89,4
+2,24,22,0.0,0.0,0.7453136668108225,2.0,22.0,0.0,1.0,23.0,1.0,A,fibre_1crop,95-1,B0,2,0.009261199999855307,{},polyester_89,4
+2,22,20,0.0,0.0,0.7458899066034497,2.0,20.0,0.0,1.0,21.0,1.0,A,fibre_1crop,95-2,B0,2,0.008847799999784911,{},polyester_89,4
+3,18,15,0.0,0.0,0.7231469755909754,2.0,16.0,1.0,1.0,17.0,2.0,A,fibre_1crop,97-1,B0,2,0.009382000000186963,{},polyester_89,4
+1,169,168,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_008,B0,2,0.04433690000041679,{},Dove_men_acrylates_copolymer_microbeads_008,4
+1,23,22,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_009,B0,2,0.049101199999313394,{},Dove_men_acrylates_copolymer_microbeads_009,4
+2,213,211,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_015,B0,2,0.0433922000001985,{},Dove_men_acrylates_copolymer_microbeads_015,4
+1,150,149,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_022,B0,2,0.04247639999994135,{},Dove_men_acrylates_copolymer_microbeads_022,4
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_025,B0,2,0.04832570000053238,{},Dove_men_acrylates_copolymer_microbeads_025,4
+1,54,53,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_027,B0,2,0.04335160000027827,{},Dove_men_acrylates_copolymer_microbeads_027,4
+1,20,19,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_031,B0,2,0.042705199999545584,{},Dove_men_acrylates_copolymer_microbeads_031,4
+1,100,99,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_036,B0,2,0.040324100000361796,{},Dove_men_acrylates_copolymer_microbeads_036,4
+1,18,17,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_038,B0,2,0.03873870000006718,{},Dove_men_acrylates_copolymer_microbeads_038,4
+1,18,17,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_039,B0,2,0.03890440000031958,{},Dove_men_acrylates_copolymer_microbeads_039,4
+4,30,26,,,,,,,,,,B,fibre_1,polyester_125,B0,2,0.05002520000016375,{},polyester_125,4
+5,34,29,,,,,,,,,,B,fibre_1,polyester_129,B0,2,0.06791799999973591,{},polyester_129,4
+5,34,29,,,,,,,,,,B,fibre_1,polyester_131,B0,2,0.051810500000101456,{},polyester_129,4
+8,47,39,,,,,,,,,,B,fibre_1,polyester_51,B0,2,0.04388529999960156,{},polyester_51,4
+8,21,13,,,,,,,,,,B,fibre_1,polyester_89,B0,2,0.05345729999953619,{},polyester_89,4
+8,27,19,,,,,,,,,,B,fibre_1,polyester_91,B0,2,0.03918789999988803,{},polyester_89,4
+6,38,32,,,,,,,,,,B,fibre_1,polyester_93,B0,2,0.039511599999968894,{},polyester_89,4
+3,34,31,,,,,,,,,,B,fibre_1,polyester_95,B0,2,0.03751560000000609,{},polyester_89,4
+3,26,23,,,,,,,,,,B,fibre_1,polyester_97,B0,2,0.042567200000121375,{},polyester_89,4
+1,9,8,,,,,,,,,,B,fragment_1,Foam_No0004,B0,2,0.040182800000366115,{},Foam_No0004,4
+1,63,62,,,,,,,,,,B,fragment_1,Foam_No0005,B0,2,0.0455603999998857,{},Foam_No0005,4
+1,5,4,,,,,,,,,,B,fragment_1,Foam_No0007,B0,2,0.04083020000052784,{},Foam_No0007,4
+1,82,81,,,,,,,,,,B,fragment_1,Foam_No0012,B0,2,0.057719299999916984,{},Foam_No0012,4
+1,21,20,,,,,,,,,,B,fragment_1,Foam_No0013,B0,2,0.074149000000034,{},Foam_No0013,4
+4,51,47,,,,,,,,,,B,fragment_1,Particle_2_No0004,B0,2,0.04056300000047486,{},Particle_2_No0004,4
+1,12,11,,,,,,,,,,B,fragment_1,Particle_No0005,B0,2,0.03740829999969719,{},Particle_No0005,4
+1,14,13,,,,,,,,,,B,fragment_1,Particle_No0007,B0,2,0.04438850000042294,{},Particle_No0007,4
+2,14,12,,,,,,,,,,B,fragment_1,Particle_No0008,B0,2,0.0398814999998649,{},Particle_No0008,4
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0021,B0,2,0.038093600000138395,{},Particle_No0021,4
+1,102,101,,,,,,,,,,B,fragment_1,Particle_No0023,B0,2,0.04099549999955343,{},Particle_No0023,4
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0052,B0,2,0.048370400000749214,{},PS_Isopropyl_Alcohol_Suspension_0052,4
+2,20,18,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0066,B0,2,0.04647229999955016,{},PS_Isopropyl_Alcohol_Suspension_0066,4
+1,11,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0070,B0,2,0.04648600000018632,{},PS_Isopropyl_Alcohol_Suspension_0070,4
+2,27,25,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0075,B0,2,0.04182929999933549,{},PS_Isopropyl_Alcohol_Suspension_0075,4
+2,25,23,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0080,B0,2,0.039926500000547094,{},PS_Isopropyl_Alcohol_Suspension_0080,4
+3,44,41,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0083,B0,2,0.04730509999990318,{},PS_Isopropyl_Alcohol_Suspension_0083,4
+1,23,22,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0085,B0,2,0.04156480000074225,{},PS_Isopropyl_Alcohol_Suspension_0085,4
+2,36,34,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0086,B0,2,0.04529430000002321,{},PS_Isopropyl_Alcohol_Suspension_0086,4
+3,2,-1,0.0,1.0,0.7547445255474453,1.0,1.0,2.0,1.0,1.0,2.0,A,fibre_1crop,101-1,B1,0,0.0020617000000129337,{},polyester_101,0
+4,4,0,0.0,1.0,0.7706864564007421,1.0,3.0,3.0,1.0,3.0,3.0,A,fibre_1crop,101-2,B1,0,0.0023148000000219326,{},polyester_101,0
+3,2,-1,0.0,1.0,0.7762452107279694,1.0,1.0,2.0,1.0,1.0,2.0,A,fibre_1crop,103-1,B1,0,0.002612799999951676,{},polyester_101,0
+4,3,-1,0.0,1.0,0.8656719955789052,2.0,1.0,2.0,2.0,1.0,2.0,A,fibre_1crop,103-2,B1,0,0.002118200000040815,{},polyester_101,0
+5,6,1,0.0,1.0,0.8391320613542835,1.0,5.0,4.0,1.0,5.0,4.0,A,fibre_1crop,65-1,B1,0,0.0030963999997766223,{},polyester_101,0
+6,6,0,0.0,1.0,0.7531120331950207,1.0,5.0,5.0,1.0,5.0,5.0,A,fibre_1crop,65-2,B1,0,0.003230199999961769,{},polyester_101,0
+5,6,1,0.0,1.0,0.7529083294555607,1.0,5.0,4.0,1.0,5.0,4.0,A,fibre_1crop,67-1,B1,0,0.0036162999995212886,{},polyester_101,0
+6,4,-2,0.0,1.0,0.7193167974374047,2.0,2.0,4.0,1.0,3.0,5.0,A,fibre_1crop,67-2,B1,0,0.003241399999751593,{},polyester_101,0
+5,4,-1,0.0,1.0,0.6776695596571174,3.0,1.0,2.0,1.0,3.0,4.0,A,fibre_1crop,75-1,B1,0,0.0021587999999610474,{},polyester_101,0
+5,5,0,0.0,1.0,0.7913982962809059,1.0,4.0,4.0,1.0,4.0,4.0,A,fibre_1crop,75-2,B1,0,0.0030317999999169842,{},polyester_101,0
+5,4,-1,0.0,1.0,0.8066245734911289,4.0,0.0,1.0,3.0,1.0,2.0,A,fibre_1crop,77-1,B1,0,0.0020685999998022453,{},polyester_101,0
+4,3,-1,0.0,0.0,0.7868016424318297,3.0,0.0,1.0,2.0,1.0,2.0,A,fibre_1crop,77-2,B1,0,0.0019410000004427275,{},polyester_101,0
+7,3,-4,0.0,1.0,0.8561993395376764,1.0,2.0,6.0,1.0,2.0,6.0,A,fibre_1crop,79-1,B1,0,0.0021476000001712237,{},polyester_101,0
+6,2,-4,0.0,1.0,0.8011263639563534,1.0,1.0,5.0,1.0,1.0,5.0,A,fibre_1crop,79-2,B1,0,0.0022867999996378785,{},polyester_101,0
+6,1,-5,0.0,1.0,0.0,0.0,1.0,6.0,0.0,1.0,6.0,A,fibre_1crop,81-1,B1,0,0.0020116000005145906,{},polyester_101,0
+5,3,-2,0.0,1.0,0.9012345679012346,1.0,2.0,4.0,1.0,2.0,4.0,A,fibre_1crop,81-2,B1,0,0.002033599999776925,{},polyester_101,0
+4,4,0,0.0,2.0,0.5085217391304347,1.0,3.0,3.0,0.0,4.0,4.0,A,fibre_1crop,83-1,B1,0,0.0019862999997712905,{},polyester_101,0
+2,1,-1,0.0,1.0,0.5518581491377217,1.0,0.0,1.0,0.0,1.0,2.0,A,fibre_1crop,83-2,B1,0,0.003691499999149528,{},polyester_101,0
+5,4,-1,1.0,1.0,0.8262032085561497,1.0,3.0,4.0,1.0,3.0,4.0,A,fibre_1crop,85-1,B1,0,0.002972599999338854,{},polyester_101,0
+4,3,-1,0.0,1.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,85-2,B1,0,0.0029560000002675224,{},polyester_101,0
+1,10,9,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_006,B1,0,0.014995099999396189,{},Dove_men_acrylates_copolymer_microbeads_006,0
+1,22,21,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_021,B1,0,0.018961200000376266,{},Dove_men_acrylates_copolymer_microbeads_021,0
+1,7,6,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_023,B1,0,0.015014399999927264,{},Dove_men_acrylates_copolymer_microbeads_023,0
+1,11,10,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_028,B1,0,0.014094099999965692,{},Dove_men_acrylates_copolymer_microbeads_028,0
+1,70,69,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_035,B1,0,0.01717389999976149,{},Dove_men_acrylates_copolymer_microbeads_035,0
+2,44,42,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_040,B1,0,0.01932169999963662,{},Dove_men_acrylates_copolymer_microbeads_040,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_044,B1,0,0.014539100000547478,{},Dove_men_acrylates_copolymer_microbeads_044,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_047,B1,0,0.015377299999272509,{},Dove_men_acrylates_copolymer_microbeads_047,0
+1,27,26,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_050,B1,0,0.013150100000530074,{},Dove_men_acrylates_copolymer_microbeads_050,0
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_059,B1,0,0.021891999999752443,{},Dove_men_acrylates_copolymer_microbeads_059,0
+1,37,36,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_060,B1,0,0.015867600000092352,{},Dove_men_acrylates_copolymer_microbeads_060,0
+5,8,3,,,,,,,,,,B,fibre_1,polyester_101,B1,0,0.012820400000236987,{},polyester_101,0
+5,8,3,,,,,,,,,,B,fibre_1,polyester_103,B1,0,0.01464639999994688,{},polyester_101,0
+6,9,3,,,,,,,,,,B,fibre_1,polyester_65,B1,0,0.011561100000108127,{},polyester_101,0
+6,7,1,,,,,,,,,,B,fibre_1,polyester_67,B1,0,0.013207099999817729,{},polyester_101,0
+7,8,1,,,,,,,,,,B,fibre_1,polyester_75,B1,0,0.007969500000399421,{},polyester_101,0
+6,8,2,,,,,,,,,,B,fibre_1,polyester_77,B1,0,0.008850700000039069,{},polyester_101,0
+6,3,-3,,,,,,,,,,B,fibre_1,polyester_79,B1,0,0.009391499999765074,{},polyester_101,0
+6,1,-5,,,,,,,,,,B,fibre_1,polyester_81,B1,0,0.02030159999958414,{},polyester_101,0
+4,3,-1,,,,,,,,,,B,fibre_1,polyester_83,B1,0,0.012386900000819878,{},polyester_101,0
+5,5,0,,,,,,,,,,B,fibre_1,polyester_85,B1,0,0.01437309999982972,{},polyester_101,0
+4,33,29,,,,,,,,,,B,fragment_1,Foam_No0011,B1,0,0.01419889999942825,{},Foam_No0011,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_2_No0003,B1,0,0.015126600000257895,{},Particle_2_No0003,0
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0006,B1,0,0.010237800000140851,{},Particle_2_No0006,0
+2,3,1,,,,,,,,,,B,fragment_1,Particle_2_No0012,B1,0,0.013789099999485188,{},Particle_2_No0012,0
+4,5,1,,,,,,,,,,B,fragment_1,Particle_2_No0014,B1,0,0.01517489999969257,{},Particle_2_No0014,0
+4,5,1,,,,,,,,,,B,fragment_1,Particle_2_No0015,B1,0,0.008311200000207464,{},Particle_2_No0014,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0002,B1,0,0.009943199999725039,{},Particle_No0002,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0012,B1,0,0.008140300000377465,{},Particle_No0012,0
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0015,B1,0,0.016901899999538728,{},Particle_No0015,0
+2,5,3,,,,,,,,,,B,fragment_1,Particle_No0016,B1,0,0.014504699999633885,{},Particle_No0016,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0020,B1,0,0.015293199999177887,{},Particle_No0020,0
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0050,B1,0,0.014747299999726238,{},PS_Isopropyl_Alcohol_Suspension_0050,0
+1,5,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0061,B1,0,0.014041100000213191,{},PS_Isopropyl_Alcohol_Suspension_0061,0
+2,5,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0067,B1,0,0.014596899999560264,{},PS_Isopropyl_Alcohol_Suspension_0067,0
+1,3,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0068,B1,0,0.008316600000398466,{},PS_Isopropyl_Alcohol_Suspension_0068,0
+1,17,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0072,B1,0,0.014660700000604265,{},PS_Isopropyl_Alcohol_Suspension_0072,0
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0074,B1,0,0.015608099999553815,{},PS_Isopropyl_Alcohol_Suspension_0074,0
+1,20,19,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0081,B1,0,0.030915500000446627,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0082,B1,0,0.005363299999771698,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+2,2,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0089,B1,0,0.01994490000015503,{},PS_Isopropyl_Alcohol_Suspension_0089,0
+11,5,-6,0.0,1.0,0.5109699769053118,1.0,4.0,10.0,0.0,5.0,11.0,A,fibre_1crop,13-1,B1,0,0.0034510000004956964,{},polyester_13,1
+8,3,-5,0.0,1.0,0.5325,1.0,2.0,7.0,0.0,3.0,8.0,A,fibre_1crop,13-2,B1,0,0.00313929999992979,{},polyester_13,1
+13,7,-6,0.0,1.0,0.7890295358649789,1.0,6.0,12.0,1.0,6.0,12.0,A,fibre_1crop,13-3,B1,0,0.003515299999889976,{},polyester_13,1
+11,2,-9,0.0,1.0,0.5037783375314862,1.0,1.0,10.0,0.0,2.0,11.0,A,fibre_1crop,13-4,B1,0,0.003276499999628868,{},polyester_13,1
+7,3,-4,0.0,1.0,0.5498795180722892,1.0,2.0,6.0,0.0,3.0,7.0,A,fibre_1crop,15-1,B1,0,0.003130300000520947,{},polyester_13,1
+10,5,-5,0.0,1.0,0.0,0.0,5.0,10.0,0.0,5.0,10.0,A,fibre_1crop,15-2,B1,0,0.0037198999998508953,{},polyester_13,1
+9,5,-4,0.0,1.0,0.0,0.0,5.0,9.0,0.0,5.0,9.0,A,fibre_1crop,15-3,B1,0,0.003453100000115228,{},polyester_13,1
+16,9,-7,0.0,1.0,0.0,0.0,9.0,16.0,0.0,9.0,16.0,A,fibre_1crop,15-4,B1,0,0.0033540000003995374,{},polyester_13,1
+2,3,1,0.0,1.0,0.0,0.0,3.0,2.0,0.0,3.0,2.0,A,fibre_1crop,17-1,B1,0,0.003006999999342952,{},polyester_13,1
+7,11,4,0.0,2.0,0.8954563731403297,1.0,10.0,6.0,1.0,10.0,6.0,A,fibre_1crop,17-2,B1,0,0.003528399999595422,{},polyester_13,1
+6,2,-4,0.0,1.0,0.8147699757869249,1.0,1.0,5.0,1.0,1.0,5.0,A,fibre_1crop,17-3,B1,0,0.0020377999999254826,{},polyester_13,1
+11,3,-8,0.0,1.0,0.0,0.0,3.0,11.0,0.0,3.0,11.0,A,fibre_1crop,17-4,B1,0,0.003226400000130525,{},polyester_13,1
+9,12,3,0.0,2.0,0.689630469411265,3.0,9.0,6.0,1.0,11.0,8.0,A,fibre_1crop,19-1,B1,0,0.0032255000005534384,{},polyester_13,1
+10,4,-6,0.0,2.0,0.7415417274777764,1.0,3.0,9.0,0.0,4.0,10.0,A,fibre_1crop,19-2,B1,0,0.0032095999995362945,{},polyester_13,1
+12,5,-7,0.0,1.0,0.8562211981566821,1.0,4.0,11.0,1.0,4.0,11.0,A,fibre_1crop,19-3,B1,0,0.003412899999602814,{},polyester_13,1
+8,5,-3,0.0,1.0,0.8505739118067075,2.0,3.0,6.0,2.0,3.0,6.0,A,fibre_1crop,19-4,B1,0,0.003265800000008312,{},polyester_13,1
+12,5,-7,0.0,2.0,0.5647575334264617,1.0,4.0,11.0,0.0,5.0,12.0,A,fibre_1crop,21-1,B1,0,0.0030160999995132443,{},polyester_13,1
+3,6,3,0.0,0.0,0.8263009357974818,2.0,4.0,1.0,2.0,4.0,1.0,A,fibre_1crop,21-2,B1,0,0.0031868999994912883,{},polyester_13,1
+8,4,-4,0.0,1.0,0.8674033149171271,1.0,3.0,7.0,1.0,3.0,7.0,A,fibre_1crop,21-3,B1,0,0.0032410000003437744,{},polyester_13,1
+2,5,3,0.0,0.0,0.8390423387875184,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,21-4,B1,0,0.0031336000001829234,{},polyester_13,1
+8,3,-5,0.0,1.0,0.0,0.0,3.0,8.0,0.0,3.0,8.0,A,fibre_1crop,23-1,B1,0,0.0019886999998561805,{},polyester_13,1
+2,4,2,0.0,1.0,0.5585922292299307,1.0,3.0,1.0,0.0,4.0,2.0,A,fibre_1crop,23-2,B1,0,0.0036559999998644344,{},polyester_13,1
+11,4,-7,0.0,1.0,0.0,0.0,4.0,11.0,0.0,4.0,11.0,A,fibre_1crop,23-3,B1,0,0.002064299999801733,{},polyester_13,1
+3,3,0,0.0,1.0,0.5344464864331271,2.0,1.0,1.0,0.0,3.0,3.0,A,fibre_1crop,23-4,B1,0,0.0033745000000635628,{},polyester_13,1
+9,6,-3,0.0,1.0,0.5266084193804607,1.0,5.0,8.0,0.0,6.0,9.0,A,fibre_1crop,53-1,B1,0,0.0031433000003744382,{},polyester_53,1
+4,7,3,0.0,1.0,0.0,0.0,7.0,4.0,0.0,7.0,4.0,A,fibre_1crop,53-2,B1,0,0.003136399999675632,{},polyester_53,1
+3,5,2,0.0,1.0,0.8408472012102874,1.0,4.0,2.0,1.0,4.0,2.0,A,fibre_1crop,73-1,B1,0,0.002926899999692978,{},polyester_73,1
+5,8,3,0.0,1.0,0.8407026044821321,1.0,7.0,4.0,1.0,7.0,4.0,A,fibre_1crop,73-2,B1,0,0.003451399999903515,{},polyester_73,1
+4,5,1,0.0,1.0,0.7080618980584532,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,99-1,B1,0,0.002972799999952258,{},polyester_73,1
+2,27,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_003,B1,0,0.018079999999827123,{},Dove_men_acrylates_copolymer_microbeads_003,1
+2,25,23,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_007,B1,0,0.01996309999958612,{},Dove_men_acrylates_copolymer_microbeads_007,1
+2,54,52,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_012,B1,0,0.016755100000409584,{},Dove_men_acrylates_copolymer_microbeads_012,1
+1,42,41,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_016,B1,0,0.01698949999990873,{},Dove_men_acrylates_copolymer_microbeads_016,1
+4,22,18,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_019,B1,0,0.015265099999851373,{},Dove_men_acrylates_copolymer_microbeads_019,1
+1,27,26,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_037,B1,0,0.0128751000002012,{},Dove_men_acrylates_copolymer_microbeads_037,1
+2,27,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_042,B1,0,0.014503299999887531,{},Dove_men_acrylates_copolymer_microbeads_042,1
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_049,B1,0,0.01564070000040374,{},Dove_men_acrylates_copolymer_microbeads_049,1
+2,15,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_053,B1,0,0.013474099999257305,{},Dove_men_acrylates_copolymer_microbeads_053,1
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_055,B1,0,0.01361570000062784,{},Dove_men_acrylates_copolymer_microbeads_055,1
+9,40,31,,,,,,,,,,B,fibre_1,polyester_53,B1,0,0.01638870000078896,{},polyester_53,1
+6,11,5,,,,,,,,,,B,fibre_1,polyester_73,B1,0,0.013136000000486092,{},polyester_73,1
+4,13,9,,,,,,,,,,B,fibre_1,polyester_99,B1,0,0.0133083999999144,{},polyester_73,1
+4,5,1,,,,,,,,,,B,fragment_1,Foam_No0009,B1,0,0.014637199999924633,{},Foam_No0009,1
+3,4,1,,,,,,,,,,B,fragment_1,Particle_2_No0007,B1,0,0.013436399999591231,{},Particle_2_No0007,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0008,B1,0,0.014380999999957567,{},Particle_2_No0008,1
+2,9,7,,,,,,,,,,B,fragment_1,Particle_2_No0009,B1,0,0.014322600000014063,{},Particle_2_No0009,1
+1,2,1,,,,,,,,,,B,fragment_1,Particle_2_No0010,B1,0,0.01418310000008205,{},Particle_2_No0010,1
+2,4,2,,,,,,,,,,B,fragment_1,Particle_2_No0013,B1,0,0.015077299999575189,{},Particle_2_No0013,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0003,B1,0,0.01403180000033899,{},Particle_No0003,1
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0009,B1,0,0.012929800000165415,{},Particle_No0009,1
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0011,B1,0,0.008240699999987555,{},Particle_No0003,1
+4,7,3,,,,,,,,,,B,fragment_1,Particle_No0017,B1,0,0.013483099999575643,{},Particle_No0017,1
+1,1,0,,,,,,,,,,B,fragment_1,Particle_No0024,B1,0,0.014432200000555895,{},Particle_No0024,1
+2,4,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0057,B1,0,0.014379500000359258,{},PS_Isopropyl_Alcohol_Suspension_0057,1
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0062,B1,0,0.013152399999853515,{},PS_Isopropyl_Alcohol_Suspension_0062,1
+2,49,47,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0063,B1,0,0.017790200000490586,{},PS_Isopropyl_Alcohol_Suspension_0063,1
+2,64,62,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0064,B1,0,0.01630289999957313,{},PS_Isopropyl_Alcohol_Suspension_0064,1
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0065,B1,0,0.013733899999351706,{},PS_Isopropyl_Alcohol_Suspension_0065,1
+2,6,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0073,B1,0,0.01504300000033254,{},PS_Isopropyl_Alcohol_Suspension_0073,1
+2,13,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0088,B1,0,0.014567000000170083,{},PS_Isopropyl_Alcohol_Suspension_0088,1
+2,28,26,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0091,B1,0,0.018870299999434792,{},PS_Isopropyl_Alcohol_Suspension_0091,1
+3,2,-1,0.0,0.0,0.7216100226576037,2.0,0.0,1.0,1.0,1.0,2.0,A,fibre_1crop,105-1,B1,0,0.002059999999801221,{},polyester_105,2
+3,3,0,0.0,0.0,0.7876104466979384,3.0,0.0,0.0,2.0,1.0,1.0,A,fibre_1crop,107-1,B1,0,0.002181900000323367,{},polyester_105,2
+5,3,-2,0.0,1.0,0.8784218201455412,2.0,1.0,3.0,2.0,1.0,3.0,A,fibre_1crop,107-2,B1,0,0.003437699999267352,{},polyester_105,2
+6,3,-3,0.0,2.0,0.8898286223013576,1.0,2.0,5.0,1.0,2.0,5.0,A,fibre_1crop,109-1,B1,0,0.0021002000003136345,{},polyester_105,2
+7,4,-3,0.0,2.0,0.6676020009455604,3.0,1.0,4.0,1.0,3.0,6.0,A,fibre_1crop,109-2,B1,0,0.0022199000004547997,{},polyester_105,2
+5,3,-2,0.0,2.0,0.6315886303008003,1.0,2.0,4.0,0.0,3.0,5.0,A,fibre_1crop,111-1,B1,0,0.002311600000211911,{},polyester_105,2
+4,3,-1,0.0,1.0,0.6883863305275741,2.0,1.0,2.0,0.0,3.0,4.0,A,fibre_1crop,111-2,B1,0,0.003391199999896344,{},polyester_105,2
+3,2,-1,0.0,1.0,0.5965435041716329,1.0,1.0,2.0,0.0,2.0,3.0,A,fibre_1crop,113-1,B1,0,0.0052363999993758625,{},polyester_105,2
+8,10,2,0.0,2.0,0.759246438397861,2.0,8.0,6.0,1.0,9.0,7.0,A,fibre_1crop,55-1,B1,0,0.0031106999995245133,{},polyester_55,2
+6,11,5,0.0,1.0,0.6589049248623717,2.0,9.0,4.0,0.0,11.0,6.0,A,fibre_1crop,55-2,B1,0,0.003287800000180141,{},polyester_55,2
+9,7,-2,0.0,1.0,0.0,0.0,7.0,9.0,0.0,7.0,9.0,A,fibre_1crop,57-1,B1,0,0.0030374999996638508,{},polyester_55,2
+12,6,-6,0.0,2.0,0.7506870567375887,2.0,4.0,10.0,1.0,5.0,11.0,A,fibre_1crop,57-2,B1,0,0.0031115000001591397,{},polyester_55,2
+9,11,2,0.0,2.0,0.6584874481498052,3.0,8.0,6.0,1.0,10.0,8.0,A,fibre_1crop,59-1,B1,0,0.0030370000004040776,{},polyester_55,2
+10,9,-1,0.0,2.0,0.6132345652184655,3.0,6.0,7.0,0.0,9.0,10.0,A,fibre_1crop,59-2,B1,0,0.003251799999816285,{},polyester_55,2
+6,7,1,0.0,2.0,0.7124177666445699,2.0,5.0,4.0,1.0,6.0,5.0,A,fibre_1crop,61-1,B1,0,0.0030753000000913744,{},polyester_55,2
+9,8,-1,0.0,3.0,0.6320940570102187,2.0,6.0,7.0,0.0,8.0,9.0,A,fibre_1crop,61-2,B1,0,0.003055099999983213,{},polyester_55,2
+2,4,2,0.0,0.0,0.8504655833485485,1.0,3.0,1.0,1.0,3.0,1.0,A,fibre_1crop,63-1,B1,0,0.0029291999999259133,{},polyester_55,2
+5,7,2,0.0,1.0,0.6845524194061839,3.0,4.0,2.0,1.0,6.0,4.0,A,fibre_1crop,63-2,B1,0,0.0032658999998602667,{},polyester_55,2
+1,28,27,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_029,B1,0,0.015481600000384788,{},Dove_men_acrylates_copolymer_microbeads_029,2
+1,20,19,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_030,B1,0,0.013711799999327923,{},Dove_men_acrylates_copolymer_microbeads_030,2
+1,30,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_034,B1,0,0.013856100000339211,{},Dove_men_acrylates_copolymer_microbeads_034,2
+1,8,7,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_043,B1,0,0.016565500000069733,{},Dove_men_acrylates_copolymer_microbeads_043,2
+2,9,7,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_048,B1,0,0.015573800000311167,{},Dove_men_acrylates_copolymer_microbeads_048,2
+1,40,39,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_052,B1,0,0.017943199999535864,{},Dove_men_acrylates_copolymer_microbeads_052,2
+1,3,2,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_054,B1,0,0.014157999999952153,{},Dove_men_acrylates_copolymer_microbeads_054,2
+2,25,23,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_061,B1,0,0.016656699999657576,{},Dove_men_acrylates_copolymer_microbeads_061,2
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_062,B1,0,0.015202799999315175,{},Dove_men_acrylates_copolymer_microbeads_062,2
+2,29,27,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_063,B1,0,0.01634620000004361,{},Dove_men_acrylates_copolymer_microbeads_063,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_105,B1,0,0.008095899999716494,{},polyester_105,2
+6,5,-1,,,,,,,,,,B,fibre_1,polyester_107,B1,0,0.02063559999987774,{},polyester_105,2
+7,8,1,,,,,,,,,,B,fibre_1,polyester_109,B1,0,0.021833499999956985,{},polyester_105,2
+5,8,3,,,,,,,,,,B,fibre_1,polyester_111,B1,0,0.008119500000248081,{},polyester_105,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_113,B1,0,0.008963299999777519,{},polyester_105,2
+9,27,18,,,,,,,,,,B,fibre_1,polyester_55,B1,0,0.013808900000185531,{},polyester_55,2
+10,14,4,,,,,,,,,,B,fibre_1,polyester_57,B1,0,0.01329379999970115,{},polyester_55,2
+12,13,1,,,,,,,,,,B,fibre_1,polyester_59,B1,0,0.012229500000103144,{},polyester_55,2
+9,9,0,,,,,,,,,,B,fibre_1,polyester_61,B1,0,0.013239099999736936,{},polyester_55,2
+6,7,1,,,,,,,,,,B,fibre_1,polyester_63,B1,0,0.014181499999722291,{},polyester_55,2
+8,11,3,,,,,,,,,,B,fragment_1,Foam_No0006,B1,0,0.014236500000151864,{},Foam_No0006,2
+1,3,2,,,,,,,,,,B,fragment_1,Foam_No0008,B1,0,0.017533500000354252,{},Foam_No0008,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0001,B1,0,0.008017300000574323,{},Particle_2_No0001,2
+2,8,6,,,,,,,,,,B,fragment_1,Particle_No0001,B1,0,0.01642199999969307,{},Particle_No0001,2
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0004,B1,0,0.015214199999718403,{},Particle_No0004,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0006,B1,0,0.014501900000141177,{},Particle_No0006,2
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0013,B1,0,0.015159600000515638,{},Particle_No0013,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0018,B1,0,0.01424330000008922,{},Particle_No0018,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_No0022,B1,0,0.008514800000739342,{},Particle_No0022,2
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0025,B1,0,0.008031400000618305,{},Particle_No0025,2
+4,5,1,,,,,,,,,,B,fragment_1,Particle_No0026,B1,0,0.015960600000653358,{},Particle_No0026,2
+2,3,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0053,B1,0,0.014967000000069675,{},PS_Isopropyl_Alcohol_Suspension_0053,2
+1,2,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0055,B1,0,0.013454599999931816,{},PS_Isopropyl_Alcohol_Suspension_0055,2
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0058,B1,0,0.014445299999351846,{},PS_Isopropyl_Alcohol_Suspension_0058,2
+3,7,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0060,B1,0,0.015393099999528204,{},PS_Isopropyl_Alcohol_Suspension_0060,2
+2,2,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0071,B1,0,0.008908200000405486,{},PS_Isopropyl_Alcohol_Suspension_0071,2
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0077,B1,0,0.014693099999931292,{},PS_Isopropyl_Alcohol_Suspension_0077,2
+2,9,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0092,B1,0,0.005549800000153482,{},PS_Isopropyl_Alcohol_Suspension_0092,2
+1,7,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0093,B1,0,0.013342899999770452,{},PS_Isopropyl_Alcohol_Suspension_0093,2
+2,1,-1,0.0,1.0,0.5330040839585906,1.0,0.0,1.0,0.0,1.0,2.0,A,fibre_1crop,115-1,B1,0,0.006589900000108173,{},polyester_115,3
+3,3,0,0.0,0.0,0.8356308638246361,2.0,1.0,1.0,2.0,1.0,1.0,A,fibre_1crop,115-2,B1,0,0.005586000000221247,{},polyester_115,3
+4,4,0,0.0,0.0,0.6243704693759771,3.0,1.0,1.0,0.0,4.0,4.0,A,fibre_1crop,117-1,B1,0,0.003515700000207289,{},polyester_115,3
+2,3,1,0.0,1.0,0.6082919050745709,1.0,2.0,1.0,0.0,3.0,2.0,A,fibre_1crop,117-2,B1,0,0.005029199999626144,{},polyester_115,3
+5,3,-2,0.0,1.0,0.927710843373494,1.0,2.0,4.0,1.0,2.0,4.0,A,fibre_1crop,119-1,B1,0,0.0038609000002907123,{},polyester_115,3
+6,5,-1,0.0,1.0,0.8014863276463761,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,119-2,B1,0,0.0033061000003726804,{},polyester_115,3
+3,3,0,0.0,1.0,0.6256668190824569,1.0,2.0,2.0,0.0,3.0,3.0,A,fibre_1crop,121-1,B1,0,0.001939999999194697,{},polyester_115,3
+4,3,-1,0.0,1.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,121-2,B1,0,0.0020245000005161273,{},polyester_115,3
+2,3,1,0.0,0.0,0.8283077901613236,2.0,1.0,0.0,2.0,1.0,0.0,A,fibre_1crop,123-1,B1,0,0.002004099999794562,{},polyester_115,3
+8,8,0,0.0,1.0,0.6811072030886491,2.0,6.0,6.0,1.0,7.0,7.0,A,fibre_1crop,127-1,B1,0,0.0036003000004711794,{},polyester_127,3
+8,11,3,1.0,1.0,0.6976462254732843,3.0,8.0,5.0,1.0,10.0,7.0,A,fibre_1crop,127-2,B1,0,0.00360499999987951,{},polyester_127,3
+6,9,3,0.0,0.0,0.6699095022624434,1.0,8.0,5.0,0.0,9.0,6.0,A,fibre_1crop,69-1,B1,0,0.003070599999773549,{},polyester_69,3
+8,9,1,0.0,1.0,0.6954221778863919,3.0,6.0,5.0,1.0,8.0,7.0,A,fibre_1crop,69-2,B1,0,0.0030537000002368586,{},polyester_69,3
+5,5,0,0.0,1.0,0.7734647994331485,2.0,3.0,3.0,1.0,4.0,4.0,A,fibre_1crop,71-1,B1,0,0.003108599999904982,{},polyester_69,3
+7,7,0,0.0,1.0,0.6562050790608529,1.0,6.0,6.0,0.0,7.0,7.0,A,fibre_1crop,71-2,B1,0,0.003040999999939231,{},polyester_69,3
+8,5,-3,0.0,1.0,0.699472684361683,3.0,2.0,5.0,1.0,4.0,7.0,A,fibre_1crop,87-1,B1,0,0.00304489999962243,{},polyester_69,3
+7,6,-1,0.0,1.0,0.6907708305764877,4.0,2.0,3.0,1.0,5.0,6.0,A,fibre_1crop,87-2,B1,0,0.003120399999716028,{},polyester_69,3
+1,28,27,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_002,B1,0,0.017125499999565363,{},Dove_men_acrylates_copolymer_microbeads_002,3
+1,48,47,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_004,B1,0,0.017321199999969394,{},Dove_men_acrylates_copolymer_microbeads_004,3
+2,95,93,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_018,B1,0,0.016011799999432696,{},Dove_men_acrylates_copolymer_microbeads_018,3
+2,168,166,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_041,B1,0,0.01658469999983936,{},Dove_men_acrylates_copolymer_microbeads_041,3
+1,5,4,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_045,B1,0,0.00888790000044537,{},Dove_men_acrylates_copolymer_microbeads_045,3
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_046,B1,0,0.008530699999937497,{},Dove_men_acrylates_copolymer_microbeads_046,3
+4,26,22,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_051,B1,0,0.017463000000134343,{},Dove_men_acrylates_copolymer_microbeads_051,3
+1,51,50,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_056,B1,0,0.01573629999984405,{},Dove_men_acrylates_copolymer_microbeads_056,3
+1,38,37,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_058,B1,0,0.01870350000081089,{},Dove_men_acrylates_copolymer_microbeads_058,3
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_064,B1,0,0.014796599999499449,{},Dove_men_acrylates_copolymer_microbeads_064,3
+3,3,0,,,,,,,,,,B,fibre_1,polyester_115,B1,0,0.014359200000399142,{},polyester_115,3
+3,6,3,,,,,,,,,,B,fibre_1,polyester_117,B1,0,0.008689999999660358,{},polyester_115,3
+6,7,1,,,,,,,,,,B,fibre_1,polyester_119,B1,0,0.01661569999942003,{},polyester_115,3
+4,5,1,,,,,,,,,,B,fibre_1,polyester_121,B1,0,0.013184599999476632,{},polyester_115,3
+2,4,2,,,,,,,,,,B,fibre_1,polyester_123,B1,0,0.007981199999449018,{},polyester_115,3
+9,16,7,,,,,,,,,,B,fibre_1,polyester_127,B1,0,0.013962400000309572,{},polyester_127,3
+9,13,4,,,,,,,,,,B,fibre_1,polyester_69,B1,0,0.019334900000103517,{},polyester_69,3
+8,18,10,,,,,,,,,,B,fibre_1,polyester_71,B1,0,0.01913909999984753,{},polyester_69,3
+9,9,0,,,,,,,,,,B,fibre_1,polyester_87,B1,0,0.018790299999636773,{},polyester_69,3
+1,12,11,,,,,,,,,,B,fragment_1,Foam_No0001,B1,0,0.014946699999200064,{},Foam_No0001,3
+1,7,6,,,,,,,,,,B,fragment_1,Foam_No0002,B1,0,0.01750590000028751,{},Foam_No0002,3
+1,18,17,,,,,,,,,,B,fragment_1,Foam_No0010,B1,0,0.0230504999999539,{},Foam_No0010,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0002,B1,0,0.013439999999718566,{},Particle_2_No0002,3
+2,2,0,,,,,,,,,,B,fragment_1,Particle_2_No0005,B1,0,0.014325499999358726,{},Particle_2_No0005,3
+2,5,3,,,,,,,,,,B,fragment_1,Particle_2_No0011,B1,0,0.014440200000535697,{},Particle_2_No0011,3
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0010,B1,0,0.014817299999776878,{},Particle_No0010,3
+2,8,6,,,,,,,,,,B,fragment_1,Particle_No0014,B1,0,0.015615600000273844,{},Particle_No0014,3
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0019,B1,0,0.015797400000337802,{},Particle_No0019,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0027,B1,0,0.008338100000401028,{},Particle_No0027,3
+3,5,2,,,,,,,,,,B,fragment_1,Particle_No0028,B1,0,0.011953000000175962,{},Particle_No0028,3
+1,3,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0051,B1,0,0.008346999999957916,{},PS_Isopropyl_Alcohol_Suspension_0051,3
+1,5,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0056,B1,0,0.0076369999997041305,{},PS_Isopropyl_Alcohol_Suspension_0056,3
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0059,B1,0,0.013990600000397535,{},PS_Isopropyl_Alcohol_Suspension_0059,3
+2,41,39,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0069,B1,0,0.015618000000358734,{},PS_Isopropyl_Alcohol_Suspension_0069,3
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0078,B1,0,0.01539260000026843,{},PS_Isopropyl_Alcohol_Suspension_0078,3
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0079,B1,0,0.015160500000092725,{},PS_Isopropyl_Alcohol_Suspension_0079,3
+1,39,38,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0084,B1,0,0.013704200000574929,{},PS_Isopropyl_Alcohol_Suspension_0084,3
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0087,B1,0,0.016916500000661472,{},PS_Isopropyl_Alcohol_Suspension_0087,3
+3,10,7,1.0,0.0,0.5512536443148688,1.0,9.0,2.0,0.0,10.0,3.0,A,fibre_1crop,125-1,B1,0,0.0032555999996475293,{},polyester_125,4
+5,7,2,1.0,0.0,0.6826574072799695,4.0,3.0,1.0,2.0,5.0,3.0,A,fibre_1crop,125-2,B1,0,0.0033551999995324877,{},polyester_125,4
+8,7,-1,0.0,2.0,0.7047760266967772,3.0,4.0,5.0,0.0,7.0,8.0,A,fibre_1crop,129-1,B1,0,0.0032502000003660214,{},polyester_129,4
+4,8,4,1.0,0.0,0.5174869061046616,2.0,6.0,2.0,0.0,8.0,4.0,A,fibre_1crop,129-2,B1,0,0.003181399999448331,{},polyester_129,4
+6,10,4,2.0,0.0,0.5449935372225562,3.0,7.0,3.0,0.0,10.0,6.0,A,fibre_1crop,131-1,B1,0,0.004595799999151495,{},polyester_129,4
+6,8,2,1.0,0.0,0.6451887084425463,2.0,6.0,4.0,1.0,7.0,5.0,A,fibre_1crop,131-2,B1,0,0.001913799999783805,{},polyester_129,4
+6,3,-3,0.0,3.0,0.0,0.0,3.0,6.0,0.0,3.0,6.0,A,fibre_1crop,51-1,B1,0,0.0020201999996061204,{},polyester_51,4
+5,9,4,0.0,0.0,0.682611328860106,3.0,6.0,2.0,0.0,9.0,5.0,A,fibre_1crop,51-2,B1,0,0.0033953000001929468,{},polyester_51,4
+7,7,0,0.0,1.0,0.9048165137614679,1.0,6.0,6.0,1.0,6.0,6.0,A,fibre_1crop,89-1,B1,0,0.0018822000001819106,{},polyester_89,4
+6,3,-3,0.0,1.0,0.772970745776679,1.0,2.0,5.0,1.0,2.0,5.0,A,fibre_1crop,89-2,B1,0,0.00201660000038828,{},polyester_89,4
+6,9,3,0.0,0.0,0.8605690512884167,3.0,6.0,3.0,3.0,6.0,3.0,A,fibre_1crop,91-1,B1,0,0.0030544999999619904,{},polyester_89,4
+8,9,1,0.0,1.0,0.7190652756823395,2.0,7.0,6.0,1.0,8.0,7.0,A,fibre_1crop,91-2,B1,0,0.0029177000005802256,{},polyester_89,4
+2,5,3,0.0,0.0,0.8514482564584728,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,93-1,B1,0,0.0019461000001683715,{},polyester_89,4
+6,6,0,0.0,0.0,0.7780920841040944,3.0,3.0,3.0,2.0,4.0,4.0,A,fibre_1crop,93-2,B1,0,0.002920799999628798,{},polyester_89,4
+2,7,5,0.0,0.0,0.7305232024944974,2.0,5.0,0.0,1.0,6.0,1.0,A,fibre_1crop,95-1,B1,0,0.003122899999652873,{},polyester_89,4
+2,6,4,0.0,0.0,0.7554366853351263,2.0,4.0,0.0,1.0,5.0,1.0,A,fibre_1crop,95-2,B1,0,0.0020205999999234336,{},polyester_89,4
+3,5,2,0.0,0.0,0.7172331215866801,3.0,2.0,0.0,1.0,4.0,2.0,A,fibre_1crop,97-1,B1,0,0.003016500000740052,{},polyester_89,4
+1,30,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_008,B1,0,0.016899299999749928,{},Dove_men_acrylates_copolymer_microbeads_008,4
+1,105,104,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_009,B1,0,0.01740200000040204,{},Dove_men_acrylates_copolymer_microbeads_009,4
+2,77,75,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_015,B1,0,0.017756199999894307,{},Dove_men_acrylates_copolymer_microbeads_015,4
+1,3,2,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_022,B1,0,0.015640999999959604,{},Dove_men_acrylates_copolymer_microbeads_022,4
+1,16,15,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_025,B1,0,0.01649879999968107,{},Dove_men_acrylates_copolymer_microbeads_025,4
+1,23,22,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_027,B1,0,0.015364099999715108,{},Dove_men_acrylates_copolymer_microbeads_027,4
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_031,B1,0,0.014961000000766944,{},Dove_men_acrylates_copolymer_microbeads_031,4
+1,82,81,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_036,B1,0,0.016668899999785936,{},Dove_men_acrylates_copolymer_microbeads_036,4
+1,95,94,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_038,B1,0,0.015495099999498052,{},Dove_men_acrylates_copolymer_microbeads_038,4
+1,86,85,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_039,B1,0,0.016074400000434252,{},Dove_men_acrylates_copolymer_microbeads_039,4
+4,10,6,,,,,,,,,,B,fibre_1,polyester_125,B1,0,0.015228600000227743,{},polyester_125,4
+5,12,7,,,,,,,,,,B,fibre_1,polyester_129,B1,0,0.020947300000443647,{},polyester_129,4
+5,13,8,,,,,,,,,,B,fibre_1,polyester_131,B1,0,0.013741900000241003,{},polyester_129,4
+8,33,25,,,,,,,,,,B,fibre_1,polyester_51,B1,0,0.02329009999994014,{},polyester_51,4
+8,8,0,,,,,,,,,,B,fibre_1,polyester_89,B1,0,0.019103399999949033,{},polyester_89,4
+8,12,4,,,,,,,,,,B,fibre_1,polyester_91,B1,0,0.014861100000416627,{},polyester_89,4
+6,14,8,,,,,,,,,,B,fibre_1,polyester_93,B1,0,0.015152400000260968,{},polyester_89,4
+3,13,10,,,,,,,,,,B,fibre_1,polyester_95,B1,0,0.013434499999675609,{},polyester_89,4
+3,9,6,,,,,,,,,,B,fibre_1,polyester_97,B1,0,0.015059000000292144,{},polyester_89,4
+1,4,3,,,,,,,,,,B,fragment_1,Foam_No0004,B1,0,0.014955300000110583,{},Foam_No0004,4
+1,2,1,,,,,,,,,,B,fragment_1,Foam_No0005,B1,0,0.0155016999997315,{},Foam_No0005,4
+1,4,3,,,,,,,,,,B,fragment_1,Foam_No0007,B1,0,0.015234200000122655,{},Foam_No0007,4
+1,1,0,,,,,,,,,,B,fragment_1,Foam_No0012,B1,0,0.023091100000783626,{},Foam_No0012,4
+1,1,0,,,,,,,,,,B,fragment_1,Foam_No0013,B1,0,0.011240599999837286,{},Foam_No0013,4
+4,5,1,,,,,,,,,,B,fragment_1,Particle_2_No0004,B1,0,0.013556799999605573,{},Particle_2_No0004,4
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0005,B1,0,0.012932499999806168,{},Particle_No0005,4
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0007,B1,0,0.013146899999810557,{},Particle_No0007,4
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0008,B1,0,0.007560699999885401,{},Particle_No0008,4
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0021,B1,0,0.009914799999933166,{},Particle_No0021,4
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0023,B1,0,0.012726099999781582,{},Particle_No0023,4
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0052,B1,0,0.015005999999630149,{},PS_Isopropyl_Alcohol_Suspension_0052,4
+2,11,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0066,B1,0,0.015014099999461905,{},PS_Isopropyl_Alcohol_Suspension_0066,4
+1,1,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0070,B1,0,0.008119099999930768,{},PS_Isopropyl_Alcohol_Suspension_0070,4
+2,9,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0075,B1,0,0.015940100000079838,{},PS_Isopropyl_Alcohol_Suspension_0075,4
+2,10,8,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0080,B1,0,0.015113000000383181,{},PS_Isopropyl_Alcohol_Suspension_0080,4
+3,7,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0083,B1,0,0.016726500000004307,{},PS_Isopropyl_Alcohol_Suspension_0083,4
+1,5,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0085,B1,0,0.018767900000057125,{},PS_Isopropyl_Alcohol_Suspension_0085,4
+2,4,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0086,B1,0,0.015925699999570497,{},PS_Isopropyl_Alcohol_Suspension_0086,4
+3,2,-1,0.0,1.0,0.7547445255474453,1.0,1.0,2.0,1.0,1.0,2.0,A,fibre_1crop,101-1,B2,4,0.09483769999951619,{},polyester_101,0
+4,4,0,0.0,1.0,0.7706864564007421,1.0,3.0,3.0,1.0,3.0,3.0,A,fibre_1crop,101-2,B2,4,0.09755609999956505,{},polyester_101,0
+3,2,-1,0.0,1.0,0.7762452107279694,1.0,1.0,2.0,1.0,1.0,2.0,A,fibre_1crop,103-1,B2,4,0.0972990000000209,{},polyester_101,0
+4,3,-1,0.0,1.0,0.8656719955789052,2.0,1.0,2.0,2.0,1.0,2.0,A,fibre_1crop,103-2,B2,4,0.09796970000024885,{},polyester_101,0
+5,8,3,0.0,1.0,0.8391320613542835,1.0,7.0,4.0,1.0,7.0,4.0,A,fibre_1crop,65-1,B2,4,0.05712229999971896,{},polyester_101,0
+6,9,3,0.0,1.0,0.6487309862208397,2.0,7.0,4.0,1.0,8.0,5.0,A,fibre_1crop,65-2,B2,4,0.07832549999966432,{},polyester_101,0
+5,7,2,0.0,1.0,0.7529083294555607,1.0,6.0,4.0,1.0,6.0,4.0,A,fibre_1crop,67-1,B2,4,0.07684679999965738,{},polyester_101,0
+6,4,-2,0.0,1.0,0.7193167974374047,2.0,2.0,4.0,1.0,3.0,5.0,A,fibre_1crop,67-2,B2,4,0.06927300000006653,{},polyester_101,0
+5,4,-1,0.0,1.0,0.6776695596571174,3.0,1.0,2.0,1.0,3.0,4.0,A,fibre_1crop,75-1,B2,4,0.06915990000015881,{},polyester_101,0
+5,7,2,0.0,1.0,0.7913982962809059,1.0,6.0,4.0,1.0,6.0,4.0,A,fibre_1crop,75-2,B2,4,0.07700939999995171,{},polyester_101,0
+5,5,0,1.0,1.0,0.7779732173870857,4.0,1.0,1.0,2.0,3.0,3.0,A,fibre_1crop,77-1,B2,4,0.06887629999982892,{},polyester_101,0
+4,3,-1,0.0,0.0,0.7868016424318297,3.0,0.0,1.0,2.0,1.0,2.0,A,fibre_1crop,77-2,B2,4,0.07273910000003525,{},polyester_101,0
+7,5,-2,0.0,2.0,0.6787821710967457,3.0,2.0,4.0,1.0,4.0,6.0,A,fibre_1crop,79-1,B2,4,0.07435629999963567,{},polyester_101,0
+6,5,-1,0.0,1.0,0.7054492468335667,2.0,3.0,4.0,1.0,4.0,5.0,A,fibre_1crop,79-2,B2,4,0.07539330000054179,{},polyester_101,0
+6,3,-3,0.0,1.0,0.5633254317643075,1.0,2.0,5.0,0.0,3.0,6.0,A,fibre_1crop,81-1,B2,4,0.07169270000031247,{},polyester_101,0
+5,5,0,0.0,0.0,0.7606966034844365,4.0,1.0,1.0,2.0,3.0,3.0,A,fibre_1crop,81-2,B2,4,0.07091570000011416,{},polyester_101,0
+4,6,2,0.0,2.0,0.5692682989857225,2.0,4.0,2.0,0.0,6.0,4.0,A,fibre_1crop,83-1,B2,4,0.06684109999969223,{},polyester_101,0
+2,1,-1,0.0,1.0,0.5518581491377217,1.0,0.0,1.0,0.0,1.0,2.0,A,fibre_1crop,83-2,B2,4,0.06802150000021356,{},polyester_101,0
+5,5,0,1.0,1.0,0.8262032085561497,1.0,4.0,4.0,1.0,4.0,4.0,A,fibre_1crop,85-1,B2,4,0.07032650000019203,{},polyester_101,0
+4,3,-1,0.0,1.0,0.0,0.0,3.0,4.0,0.0,3.0,4.0,A,fibre_1crop,85-2,B2,4,0.06789220000064233,{},polyester_101,0
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_006,B2,4,0.6150115999998889,{},Dove_men_acrylates_copolymer_microbeads_006,0
+1,44,43,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_021,B2,4,0.6240756000006513,{},Dove_men_acrylates_copolymer_microbeads_021,0
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_023,B2,4,0.49496999999973923,{},Dove_men_acrylates_copolymer_microbeads_023,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_028,B2,4,0.4451704000002792,{},Dove_men_acrylates_copolymer_microbeads_028,0
+1,99,98,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_035,B2,4,0.7134124999993219,{},Dove_men_acrylates_copolymer_microbeads_035,0
+2,88,86,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_040,B2,4,0.7147117000004073,{},Dove_men_acrylates_copolymer_microbeads_040,0
+1,17,16,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_044,B2,4,0.45135819999995874,{},Dove_men_acrylates_copolymer_microbeads_044,0
+1,19,18,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_047,B2,4,0.5480027000003247,{},Dove_men_acrylates_copolymer_microbeads_047,0
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_050,B2,4,0.5315618000004179,{},Dove_men_acrylates_copolymer_microbeads_050,0
+1,55,54,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_059,B2,4,0.4571539999997185,{},Dove_men_acrylates_copolymer_microbeads_059,0
+1,59,58,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_060,B2,4,0.5458105000006981,{},Dove_men_acrylates_copolymer_microbeads_060,0
+5,10,5,,,,,,,,,,B,fibre_1,polyester_101,B2,4,0.4649494000004779,{},polyester_101,0
+5,10,5,,,,,,,,,,B,fibre_1,polyester_103,B2,4,0.5884509000006801,{},polyester_101,0
+6,14,8,,,,,,,,,,B,fibre_1,polyester_65,B2,4,0.41534760000013193,{},polyester_101,0
+6,10,4,,,,,,,,,,B,fibre_1,polyester_67,B2,4,0.5449296999995568,{},polyester_101,0
+7,13,6,,,,,,,,,,B,fibre_1,polyester_75,B2,4,0.44463619999987714,{},polyester_101,0
+6,10,4,,,,,,,,,,B,fibre_1,polyester_77,B2,4,0.4715603000004194,{},polyester_101,0
+6,11,5,,,,,,,,,,B,fibre_1,polyester_79,B2,4,0.44503070000064326,{},polyester_101,0
+6,4,-2,,,,,,,,,,B,fibre_1,polyester_81,B2,4,0.436741799999254,{},polyester_101,0
+4,4,0,,,,,,,,,,B,fibre_1,polyester_83,B2,4,0.6965682000000015,{},polyester_101,0
+5,5,0,,,,,,,,,,B,fibre_1,polyester_85,B2,4,0.6022069000000556,{},polyester_101,0
+4,37,33,,,,,,,,,,B,fragment_1,Foam_No0011,B2,4,0.7094436999996105,{},Foam_No0011,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_2_No0003,B2,4,0.47878470000068774,{},Particle_2_No0003,0
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0006,B2,4,0.4792114000001675,{},Particle_2_No0006,0
+2,3,1,,,,,,,,,,B,fragment_1,Particle_2_No0012,B2,4,0.47337749999951484,{},Particle_2_No0012,0
+4,7,3,,,,,,,,,,B,fragment_1,Particle_2_No0014,B2,4,0.40872979999949166,{},Particle_2_No0014,0
+4,6,2,,,,,,,,,,B,fragment_1,Particle_2_No0015,B2,4,0.5439500000002226,{},Particle_2_No0014,0
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0002,B2,4,0.39414039999974193,{},Particle_No0002,0
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0012,B2,4,0.46461530000033235,{},Particle_No0012,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0015,B2,4,0.49282579999999143,{},Particle_No0015,0
+2,7,5,,,,,,,,,,B,fragment_1,Particle_No0016,B2,4,0.4260865999995076,{},Particle_No0016,0
+1,9,8,,,,,,,,,,B,fragment_1,Particle_No0020,B2,4,0.5291142000005493,{},Particle_No0020,0
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0050,B2,4,0.532421400000203,{},PS_Isopropyl_Alcohol_Suspension_0050,0
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0061,B2,4,0.5643944000003103,{},PS_Isopropyl_Alcohol_Suspension_0061,0
+2,5,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0067,B2,4,0.4206975999995848,{},PS_Isopropyl_Alcohol_Suspension_0067,0
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0068,B2,4,0.47419669999999314,{},PS_Isopropyl_Alcohol_Suspension_0068,0
+1,21,20,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0072,B2,4,0.49809579999964626,{},PS_Isopropyl_Alcohol_Suspension_0072,0
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0074,B2,4,0.4961619999994582,{},PS_Isopropyl_Alcohol_Suspension_0074,0
+1,32,31,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0081,B2,4,0.5006178000003274,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0082,B2,4,0.13472879999972065,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+2,5,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0089,B2,4,0.5747745999997278,{},PS_Isopropyl_Alcohol_Suspension_0089,0
+11,8,-3,0.0,2.0,0.6372513702190377,2.0,6.0,9.0,1.0,7.0,10.0,A,fibre_1crop,13-1,B2,4,0.0799602999995841,{},polyester_13,1
+8,8,0,2.0,1.0,0.5573736805821934,3.0,5.0,5.0,0.0,8.0,8.0,A,fibre_1crop,13-2,B2,4,0.07785119999971357,{},polyester_13,1
+13,13,0,0.0,2.0,0.7890295358649789,1.0,12.0,12.0,1.0,12.0,12.0,A,fibre_1crop,13-3,B2,4,0.08459149999998772,{},polyester_13,1
+11,13,2,0.0,0.0,0.5303652605112401,2.0,11.0,9.0,0.0,13.0,11.0,A,fibre_1crop,13-4,B2,4,0.08247230000051786,{},polyester_13,1
+7,8,1,0.0,1.0,0.6435944780369716,4.0,4.0,3.0,1.0,7.0,6.0,A,fibre_1crop,15-1,B2,4,0.08074140000007901,{},polyester_13,1
+10,10,0,0.0,2.0,0.5023598820058998,1.0,9.0,9.0,0.0,10.0,10.0,A,fibre_1crop,15-2,B2,4,0.07995310000023892,{},polyester_13,1
+9,9,0,0.0,2.0,0.0,0.0,9.0,9.0,0.0,9.0,9.0,A,fibre_1crop,15-3,B2,4,0.07996890000049461,{},polyester_13,1
+16,15,-1,0.0,3.0,0.0,0.0,15.0,16.0,0.0,15.0,16.0,A,fibre_1crop,15-4,B2,4,0.08647480000036012,{},polyester_13,1
+2,4,2,0.0,0.0,0.5614000782166602,1.0,3.0,1.0,0.0,4.0,2.0,A,fibre_1crop,17-1,B2,4,0.06911820000004809,{},polyester_13,1
+7,14,7,0.0,2.0,0.7552561287134916,2.0,12.0,5.0,1.0,13.0,6.0,A,fibre_1crop,17-2,B2,4,0.07600579999962065,{},polyester_13,1
+6,6,0,0.0,1.0,0.8450732409055106,2.0,4.0,4.0,2.0,4.0,4.0,A,fibre_1crop,17-3,B2,4,0.07210399999985384,{},polyester_13,1
+11,8,-3,0.0,2.0,0.0,0.0,8.0,11.0,0.0,8.0,11.0,A,fibre_1crop,17-4,B2,4,0.07875020000028599,{},polyester_13,1
+9,12,3,0.0,2.0,0.689630469411265,3.0,9.0,6.0,1.0,11.0,8.0,A,fibre_1crop,19-1,B2,4,0.0721560000001773,{},polyester_13,1
+10,7,-3,0.0,3.0,0.7415417274777764,1.0,6.0,9.0,0.0,7.0,10.0,A,fibre_1crop,19-2,B2,4,0.07621870000002673,{},polyester_13,1
+12,10,-2,0.0,2.0,0.7090395852328744,2.0,8.0,10.0,1.0,9.0,11.0,A,fibre_1crop,19-3,B2,4,0.08198319999974046,{},polyester_13,1
+8,6,-2,0.0,2.0,0.7455956577781387,4.0,2.0,4.0,2.0,4.0,6.0,A,fibre_1crop,19-4,B2,4,0.07573469999988447,{},polyester_13,1
+12,8,-4,0.0,2.0,0.6779294440585721,2.0,6.0,10.0,1.0,7.0,11.0,A,fibre_1crop,21-1,B2,4,0.07677230000081181,{},polyester_13,1
+3,6,3,0.0,0.0,0.8263009357974818,2.0,4.0,1.0,2.0,4.0,1.0,A,fibre_1crop,21-2,B2,4,0.0667051000000356,{},polyester_13,1
+8,6,-2,0.0,2.0,0.7760081116674804,2.0,4.0,6.0,1.0,5.0,7.0,A,fibre_1crop,21-3,B2,4,0.07265459999962331,{},polyester_13,1
+2,5,3,0.0,0.0,0.8390423387875184,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,21-4,B2,4,0.0672458999997616,{},polyester_13,1
+8,9,1,2.0,2.0,0.7220977976857036,1.0,8.0,7.0,0.0,9.0,8.0,A,fibre_1crop,23-1,B2,4,0.0745693000008032,{},polyester_13,1
+2,5,3,0.0,1.0,0.5587227414330218,1.0,4.0,1.0,0.0,5.0,2.0,A,fibre_1crop,23-2,B2,4,0.0750926000000618,{},polyester_13,1
+11,12,1,1.0,0.0,0.0,0.0,12.0,11.0,0.0,12.0,11.0,A,fibre_1crop,23-3,B2,4,0.0706692000003386,{},polyester_13,1
+3,4,1,0.0,1.0,0.5344464864331271,2.0,2.0,1.0,0.0,4.0,3.0,A,fibre_1crop,23-4,B2,4,0.06982659999994212,{},polyester_13,1
+9,10,1,0.0,2.0,0.5887741691447088,2.0,8.0,7.0,0.0,10.0,9.0,A,fibre_1crop,53-1,B2,4,0.07627589999992779,{},polyester_53,1
+4,17,13,0.0,1.0,0.0,0.0,17.0,4.0,0.0,17.0,4.0,A,fibre_1crop,53-2,B2,4,0.08311580000008689,{},polyester_53,1
+3,5,2,0.0,1.0,0.8408472012102874,1.0,4.0,2.0,1.0,4.0,2.0,A,fibre_1crop,73-1,B2,4,0.07001369999943563,{},polyester_73,1
+5,9,4,0.0,1.0,0.7013193088038223,2.0,7.0,3.0,1.0,8.0,4.0,A,fibre_1crop,73-2,B2,4,0.07152940000014496,{},polyester_73,1
+4,5,1,0.0,1.0,0.7080618980584532,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,99-1,B2,4,0.06975579999925685,{},polyester_73,1
+2,60,58,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_003,B2,4,0.7063115999999354,{},Dove_men_acrylates_copolymer_microbeads_003,1
+2,40,38,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_007,B2,4,0.5879170999996859,{},Dove_men_acrylates_copolymer_microbeads_007,1
+2,90,88,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_012,B2,4,0.5590985999997429,{},Dove_men_acrylates_copolymer_microbeads_012,1
+1,65,64,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_016,B2,4,0.6441797999996197,{},Dove_men_acrylates_copolymer_microbeads_016,1
+4,34,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_019,B2,4,0.47844789999999193,{},Dove_men_acrylates_copolymer_microbeads_019,1
+1,38,37,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_037,B2,4,0.43443519999982527,{},Dove_men_acrylates_copolymer_microbeads_037,1
+2,67,65,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_042,B2,4,0.45345329999963724,{},Dove_men_acrylates_copolymer_microbeads_042,1
+1,7,6,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_049,B2,4,0.48002619999988383,{},Dove_men_acrylates_copolymer_microbeads_049,1
+2,18,16,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_053,B2,4,0.44342459999916173,{},Dove_men_acrylates_copolymer_microbeads_053,1
+1,4,3,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_055,B2,4,0.39701489999970363,{},Dove_men_acrylates_copolymer_microbeads_055,1
+9,52,43,,,,,,,,,,B,fibre_1,polyester_53,B2,4,0.43871690000014496,{},polyester_53,1
+6,13,7,,,,,,,,,,B,fibre_1,polyester_73,B2,4,0.49744709999959014,{},polyester_73,1
+4,14,10,,,,,,,,,,B,fibre_1,polyester_99,B2,4,0.41957209999964107,{},polyester_73,1
+4,17,13,,,,,,,,,,B,fragment_1,Foam_No0009,B2,4,0.4974959000001036,{},Foam_No0009,1
+3,4,1,,,,,,,,,,B,fragment_1,Particle_2_No0007,B2,4,0.3980765000005704,{},Particle_2_No0007,1
+1,8,7,,,,,,,,,,B,fragment_1,Particle_2_No0008,B2,4,0.43738589999975375,{},Particle_2_No0008,1
+2,13,11,,,,,,,,,,B,fragment_1,Particle_2_No0009,B2,4,0.5814448000000993,{},Particle_2_No0009,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0010,B2,4,0.4526744000004328,{},Particle_2_No0010,1
+2,14,12,,,,,,,,,,B,fragment_1,Particle_2_No0013,B2,4,0.5209727999999814,{},Particle_2_No0013,1
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0003,B2,4,0.39311699999962,{},Particle_No0003,1
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0009,B2,4,0.5095615999998699,{},Particle_No0009,1
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0011,B2,4,0.4515547000000879,{},Particle_No0003,1
+4,11,7,,,,,,,,,,B,fragment_1,Particle_No0017,B2,4,0.4920978999998624,{},Particle_No0017,1
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0024,B2,4,0.44727920000059385,{},Particle_No0024,1
+2,8,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0057,B2,4,0.4810120000001916,{},PS_Isopropyl_Alcohol_Suspension_0057,1
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0062,B2,4,0.4410137999993822,{},PS_Isopropyl_Alcohol_Suspension_0062,1
+2,83,81,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0063,B2,4,0.6306801000000632,{},PS_Isopropyl_Alcohol_Suspension_0063,1
+2,98,96,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0064,B2,4,0.550592599999618,{},PS_Isopropyl_Alcohol_Suspension_0064,1
+1,27,26,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0065,B2,4,0.4465658999997686,{},PS_Isopropyl_Alcohol_Suspension_0065,1
+2,11,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0073,B2,4,0.5662568000007013,{},PS_Isopropyl_Alcohol_Suspension_0073,1
+2,21,19,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0088,B2,4,0.5429845999997269,{},PS_Isopropyl_Alcohol_Suspension_0088,1
+2,40,38,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0091,B2,4,0.6188555999997334,{},PS_Isopropyl_Alcohol_Suspension_0091,1
+3,7,4,1.0,0.0,0.6360655737704918,1.0,6.0,2.0,0.0,7.0,3.0,A,fibre_1crop,105-1,B2,4,0.09252489999926183,{},polyester_105,2
+3,9,6,1.0,0.0,0.7438193609280093,2.0,7.0,1.0,1.0,8.0,2.0,A,fibre_1crop,107-1,B2,4,0.08989199999996345,{},polyester_105,2
+5,15,10,2.0,1.0,0.7015165749563816,1.0,14.0,4.0,0.0,15.0,5.0,A,fibre_1crop,107-2,B2,4,0.09747820000029606,{},polyester_105,2
+6,5,-1,0.0,2.0,0.7134835653363714,2.0,3.0,4.0,1.0,4.0,5.0,A,fibre_1crop,109-1,B2,4,0.09750929999972868,{},polyester_105,2
+7,7,0,0.0,1.0,0.7394320174297666,2.0,5.0,5.0,1.0,6.0,6.0,A,fibre_1crop,109-2,B2,4,0.08036690000062663,{},polyester_105,2
+5,4,-1,0.0,2.0,0.6022683210546723,1.0,3.0,4.0,0.0,4.0,5.0,A,fibre_1crop,111-1,B2,4,0.08313220000036381,{},polyester_105,2
+4,4,0,0.0,1.0,0.6883863305275741,2.0,2.0,2.0,0.0,4.0,4.0,A,fibre_1crop,111-2,B2,4,0.10797069999989617,{},polyester_105,2
+3,3,0,1.0,1.0,0.0,0.0,3.0,3.0,0.0,3.0,3.0,A,fibre_1crop,113-1,B2,4,0.09729019999940647,{},polyester_105,2
+8,20,12,1.0,1.0,0.6887675534435828,3.0,17.0,5.0,1.0,19.0,7.0,A,fibre_1crop,55-1,B2,4,0.07303270000011253,{},polyester_55,2
+6,42,36,1.0,0.0,0.6589049248623717,2.0,40.0,4.0,0.0,42.0,6.0,A,fibre_1crop,55-2,B2,4,0.07620200000019395,{},polyester_55,2
+9,13,4,0.0,2.0,0.0,0.0,13.0,9.0,0.0,13.0,9.0,A,fibre_1crop,57-1,B2,4,0.07348669999919366,{},polyester_55,2
+12,12,0,1.0,2.0,0.6956205472732829,3.0,9.0,9.0,1.0,11.0,11.0,A,fibre_1crop,57-2,B2,4,0.07587729999977455,{},polyester_55,2
+9,13,4,0.0,1.0,0.6588573115822846,3.0,10.0,6.0,1.0,12.0,8.0,A,fibre_1crop,59-1,B2,4,0.08177040000009583,{},polyester_55,2
+10,11,1,0.0,2.0,0.6134041211659893,3.0,8.0,7.0,0.0,11.0,10.0,A,fibre_1crop,59-2,B2,4,0.07494260000021313,{},polyester_55,2
+6,7,1,0.0,2.0,0.7124177666445699,2.0,5.0,4.0,1.0,6.0,5.0,A,fibre_1crop,61-1,B2,4,0.07116300000052433,{},polyester_55,2
+9,11,2,0.0,3.0,0.6320940570102187,2.0,9.0,7.0,0.0,11.0,9.0,A,fibre_1crop,61-2,B2,4,0.07464410000011412,{},polyester_55,2
+2,4,2,0.0,0.0,0.8504655833485485,1.0,3.0,1.0,1.0,3.0,1.0,A,fibre_1crop,63-1,B2,4,0.06632790000003297,{},polyester_55,2
+5,12,7,0.0,1.0,0.7123833578350593,3.0,9.0,2.0,1.0,11.0,4.0,A,fibre_1crop,63-2,B2,4,0.07231839999985823,{},polyester_55,2
+1,263,262,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_029,B2,4,0.5278455999996368,{},Dove_men_acrylates_copolymer_microbeads_029,2
+1,190,189,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_030,B2,4,0.48808589999953256,{},Dove_men_acrylates_copolymer_microbeads_030,2
+1,72,71,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_034,B2,4,0.446765100000448,{},Dove_men_acrylates_copolymer_microbeads_034,2
+1,52,51,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_043,B2,4,0.4025252999999793,{},Dove_men_acrylates_copolymer_microbeads_043,2
+2,28,26,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_048,B2,4,0.49353679999967426,{},Dove_men_acrylates_copolymer_microbeads_048,2
+1,307,306,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_052,B2,4,0.5233711000000767,{},Dove_men_acrylates_copolymer_microbeads_052,2
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_054,B2,4,0.46005460000014864,{},Dove_men_acrylates_copolymer_microbeads_054,2
+2,800,798,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_061,B2,4,0.7583117000003767,{},Dove_men_acrylates_copolymer_microbeads_061,2
+1,220,219,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_062,B2,4,0.5286587999999028,{},Dove_men_acrylates_copolymer_microbeads_062,2
+2,151,149,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_063,B2,4,0.5285690000000614,{},Dove_men_acrylates_copolymer_microbeads_063,2
+3,9,6,,,,,,,,,,B,fibre_1,polyester_105,B2,4,0.6276526999999987,{},polyester_105,2
+6,12,6,,,,,,,,,,B,fibre_1,polyester_107,B2,4,0.5805918000005477,{},polyester_105,2
+7,25,18,,,,,,,,,,B,fibre_1,polyester_109,B2,4,0.6314643000005162,{},polyester_105,2
+5,9,4,,,,,,,,,,B,fibre_1,polyester_111,B2,4,0.7332437999993999,{},polyester_105,2
+3,7,4,,,,,,,,,,B,fibre_1,polyester_113,B2,4,0.5731968999998571,{},polyester_105,2
+9,78,69,,,,,,,,,,B,fibre_1,polyester_55,B2,4,0.5460379999994984,{},polyester_55,2
+10,31,21,,,,,,,,,,B,fibre_1,polyester_57,B2,4,0.47510930000044027,{},polyester_55,2
+12,28,16,,,,,,,,,,B,fibre_1,polyester_59,B2,4,0.4904801000002408,{},polyester_55,2
+9,15,6,,,,,,,,,,B,fibre_1,polyester_61,B2,4,0.4535439999999653,{},polyester_55,2
+6,9,3,,,,,,,,,,B,fibre_1,polyester_63,B2,4,0.46735960000023624,{},polyester_55,2
+8,17,9,,,,,,,,,,B,fragment_1,Foam_No0006,B2,4,0.4949579999993148,{},Foam_No0006,2
+1,11,10,,,,,,,,,,B,fragment_1,Foam_No0008,B2,4,0.5473090999994383,{},Foam_No0008,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0001,B2,4,0.6260396999996374,{},Particle_2_No0001,2
+2,14,12,,,,,,,,,,B,fragment_1,Particle_No0001,B2,4,0.5096125000000029,{},Particle_No0001,2
+1,77,76,,,,,,,,,,B,fragment_1,Particle_No0004,B2,4,0.484483199999886,{},Particle_No0004,2
+1,45,44,,,,,,,,,,B,fragment_1,Particle_No0006,B2,4,0.44561570000041684,{},Particle_No0006,2
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0013,B2,4,0.561211700000058,{},Particle_No0013,2
+1,15,14,,,,,,,,,,B,fragment_1,Particle_No0018,B2,4,0.44875819999924715,{},Particle_No0018,2
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0022,B2,4,0.4410648000002766,{},Particle_No0022,2
+2,3,1,,,,,,,,,,B,fragment_1,Particle_No0025,B2,4,0.49198189999970054,{},Particle_No0025,2
+4,6,2,,,,,,,,,,B,fragment_1,Particle_No0026,B2,4,0.39706759999990027,{},Particle_No0026,2
+2,18,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0053,B2,4,0.4296027000000322,{},PS_Isopropyl_Alcohol_Suspension_0053,2
+1,2,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0055,B2,4,0.41751300000032643,{},PS_Isopropyl_Alcohol_Suspension_0055,2
+1,20,19,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0058,B2,4,0.4174042000004192,{},PS_Isopropyl_Alcohol_Suspension_0058,2
+3,12,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0060,B2,4,0.6285190999997212,{},PS_Isopropyl_Alcohol_Suspension_0060,2
+2,3,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0071,B2,4,0.4565860000002431,{},PS_Isopropyl_Alcohol_Suspension_0071,2
+1,33,32,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0077,B2,4,0.5481159000000844,{},PS_Isopropyl_Alcohol_Suspension_0077,2
+2,30,28,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0092,B2,4,0.1815044000004491,{},PS_Isopropyl_Alcohol_Suspension_0092,2
+1,25,24,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0093,B2,4,0.563186900000801,{},PS_Isopropyl_Alcohol_Suspension_0093,2
+2,1,-1,0.0,1.0,0.5330040839585906,1.0,0.0,1.0,0.0,1.0,2.0,A,fibre_1crop,115-1,B2,4,0.09228840000014316,{},polyester_115,3
+3,3,0,0.0,0.0,0.8356308638246361,2.0,1.0,1.0,2.0,1.0,1.0,A,fibre_1crop,115-2,B2,4,0.09317490000012185,{},polyester_115,3
+4,4,0,0.0,0.0,0.6243704693759771,3.0,1.0,1.0,0.0,4.0,4.0,A,fibre_1crop,117-1,B2,4,0.09542689999943832,{},polyester_115,3
+2,3,1,0.0,1.0,0.6082919050745709,1.0,2.0,1.0,0.0,3.0,2.0,A,fibre_1crop,117-2,B2,4,0.08290549999946961,{},polyester_115,3
+5,4,-1,0.0,1.0,0.927710843373494,1.0,3.0,4.0,1.0,3.0,4.0,A,fibre_1crop,119-1,B2,4,0.07186989999991056,{},polyester_115,3
+6,5,-1,0.0,1.0,0.8014863276463761,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,119-2,B2,4,0.07506159999957163,{},polyester_115,3
+3,3,0,0.0,1.0,0.6256668190824569,1.0,2.0,2.0,0.0,3.0,3.0,A,fibre_1crop,121-1,B2,4,0.06967940000049566,{},polyester_115,3
+4,4,0,0.0,1.0,0.5379110426669083,1.0,3.0,3.0,0.0,4.0,4.0,A,fibre_1crop,121-2,B2,4,0.07272809999994934,{},polyester_115,3
+2,21,19,1.0,0.0,0.7680995475113123,1.0,20.0,1.0,1.0,20.0,1.0,A,fibre_1crop,123-1,B2,4,0.0715213000003132,{},polyester_115,3
+8,9,1,0.0,1.0,0.6811072030886491,2.0,7.0,6.0,1.0,8.0,7.0,A,fibre_1crop,127-1,B2,4,0.0755247999995845,{},polyester_127,3
+8,11,3,1.0,1.0,0.6976462254732843,3.0,8.0,5.0,1.0,10.0,7.0,A,fibre_1crop,127-2,B2,4,0.07134450000012293,{},polyester_127,3
+6,9,3,0.0,0.0,0.6699095022624434,1.0,8.0,5.0,0.0,9.0,6.0,A,fibre_1crop,69-1,B2,4,0.07241909999993368,{},polyester_69,3
+8,9,1,0.0,1.0,0.6954221778863919,3.0,6.0,5.0,1.0,8.0,7.0,A,fibre_1crop,69-2,B2,4,0.06862639999962994,{},polyester_69,3
+5,9,4,1.0,0.0,0.742698013923491,3.0,6.0,2.0,1.0,8.0,4.0,A,fibre_1crop,71-1,B2,4,0.07099060000018653,{},polyester_69,3
+7,8,1,0.0,0.0,0.6562050790608529,1.0,7.0,6.0,0.0,8.0,7.0,A,fibre_1crop,71-2,B2,4,0.07030140000006213,{},polyester_69,3
+8,5,-3,0.0,1.0,0.699472684361683,3.0,2.0,5.0,1.0,4.0,7.0,A,fibre_1crop,87-1,B2,4,0.07114910000018426,{},polyester_69,3
+7,6,-1,0.0,1.0,0.6907708305764877,4.0,2.0,3.0,1.0,5.0,6.0,A,fibre_1crop,87-2,B2,4,0.0713169000000562,{},polyester_69,3
+1,35,34,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_002,B2,4,0.5605141999994885,{},Dove_men_acrylates_copolymer_microbeads_002,3
+1,78,77,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_004,B2,4,0.6691236000006029,{},Dove_men_acrylates_copolymer_microbeads_004,3
+2,115,113,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_018,B2,4,0.6141754999998739,{},Dove_men_acrylates_copolymer_microbeads_018,3
+2,220,218,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_041,B2,4,0.517223699999704,{},Dove_men_acrylates_copolymer_microbeads_041,3
+1,8,7,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_045,B2,4,0.6703027999992628,{},Dove_men_acrylates_copolymer_microbeads_045,3
+1,3,2,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_046,B2,4,0.506063499999982,{},Dove_men_acrylates_copolymer_microbeads_046,3
+4,32,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_051,B2,4,0.499026600000434,{},Dove_men_acrylates_copolymer_microbeads_051,3
+1,62,61,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_056,B2,4,0.6096938999999111,{},Dove_men_acrylates_copolymer_microbeads_056,3
+1,53,52,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_058,B2,4,0.6144173000002411,{},Dove_men_acrylates_copolymer_microbeads_058,3
+1,16,15,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_064,B2,4,0.43208509999931266,{},Dove_men_acrylates_copolymer_microbeads_064,3
+3,3,0,,,,,,,,,,B,fibre_1,polyester_115,B2,4,0.5377020999994784,{},polyester_115,3
+3,6,3,,,,,,,,,,B,fibre_1,polyester_117,B2,4,0.5058565999997882,{},polyester_115,3
+6,11,5,,,,,,,,,,B,fibre_1,polyester_119,B2,4,0.514788899999985,{},polyester_115,3
+4,7,3,,,,,,,,,,B,fibre_1,polyester_121,B2,4,0.6309719000000769,{},polyester_115,3
+2,6,4,,,,,,,,,,B,fibre_1,polyester_123,B2,4,0.5133267000001069,{},polyester_115,3
+9,21,12,,,,,,,,,,B,fibre_1,polyester_127,B2,4,0.5969740000000456,{},polyester_127,3
+9,19,10,,,,,,,,,,B,fibre_1,polyester_69,B2,4,0.5339526000007027,{},polyester_69,3
+8,24,16,,,,,,,,,,B,fibre_1,polyester_71,B2,4,0.4255619999994451,{},polyester_69,3
+9,10,1,,,,,,,,,,B,fibre_1,polyester_87,B2,4,0.5122498000000633,{},polyester_69,3
+1,18,17,,,,,,,,,,B,fragment_1,Foam_No0001,B2,4,0.519362000000001,{},Foam_No0001,3
+1,10,9,,,,,,,,,,B,fragment_1,Foam_No0002,B2,4,0.4549459999998362,{},Foam_No0002,3
+1,30,29,,,,,,,,,,B,fragment_1,Foam_No0010,B2,4,0.5097618999998303,{},Foam_No0010,3
+1,5,4,,,,,,,,,,B,fragment_1,Particle_2_No0002,B2,4,0.4757363000007899,{},Particle_2_No0002,3
+2,2,0,,,,,,,,,,B,fragment_1,Particle_2_No0005,B2,4,0.439622099999724,{},Particle_2_No0005,3
+2,8,6,,,,,,,,,,B,fragment_1,Particle_2_No0011,B2,4,0.44194319999951404,{},Particle_2_No0011,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0010,B2,4,0.4113317999999708,{},Particle_No0010,3
+2,9,7,,,,,,,,,,B,fragment_1,Particle_No0014,B2,4,0.5278790000002118,{},Particle_No0014,3
+1,18,17,,,,,,,,,,B,fragment_1,Particle_No0019,B2,4,0.46309409999958007,{},Particle_No0019,3
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0027,B2,4,0.4787900000001173,{},Particle_No0027,3
+3,5,2,,,,,,,,,,B,fragment_1,Particle_No0028,B2,4,0.49721049999971,{},Particle_No0028,3
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0051,B2,4,0.5675106999997297,{},PS_Isopropyl_Alcohol_Suspension_0051,3
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0056,B2,4,0.44246750000002066,{},PS_Isopropyl_Alcohol_Suspension_0056,3
+1,11,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0059,B2,4,0.6772047000004022,{},PS_Isopropyl_Alcohol_Suspension_0059,3
+2,49,47,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0069,B2,4,0.6103827999995701,{},PS_Isopropyl_Alcohol_Suspension_0069,3
+1,13,12,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0078,B2,4,0.5823030000001381,{},PS_Isopropyl_Alcohol_Suspension_0078,3
+1,23,22,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0079,B2,4,0.4578183999992689,{},PS_Isopropyl_Alcohol_Suspension_0079,3
+1,44,43,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0084,B2,4,0.47836129999996047,{},PS_Isopropyl_Alcohol_Suspension_0084,3
+1,13,12,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0087,B2,4,0.4039036000003762,{},PS_Isopropyl_Alcohol_Suspension_0087,3
+3,10,7,1.0,0.0,0.5512536443148688,1.0,9.0,2.0,0.0,10.0,3.0,A,fibre_1crop,125-1,B2,4,0.07191189999957714,{},polyester_125,4
+5,10,5,2.0,0.0,0.6349325379758802,3.0,7.0,2.0,1.0,9.0,4.0,A,fibre_1crop,125-2,B2,4,0.07145839999975578,{},polyester_125,4
+8,8,0,1.0,2.0,0.6879683853251436,3.0,5.0,5.0,0.0,8.0,8.0,A,fibre_1crop,129-1,B2,4,0.07919210000000021,{},polyester_129,4
+4,8,4,1.0,0.0,0.5174869061046616,2.0,6.0,2.0,0.0,8.0,4.0,A,fibre_1crop,129-2,B2,4,0.07156390000000101,{},polyester_129,4
+6,10,4,2.0,0.0,0.5449935372225562,3.0,7.0,3.0,0.0,10.0,6.0,A,fibre_1crop,131-1,B2,4,0.0708875000000262,{},polyester_129,4
+6,8,2,1.0,0.0,0.6451887084425463,2.0,6.0,4.0,1.0,7.0,5.0,A,fibre_1crop,131-2,B2,4,0.07734470000013971,{},polyester_129,4
+6,3,-3,0.0,3.0,0.0,0.0,3.0,6.0,0.0,3.0,6.0,A,fibre_1crop,51-1,B2,4,0.07438000000001921,{},polyester_51,4
+5,14,9,0.0,0.0,0.6472471944337773,4.0,10.0,1.0,0.0,14.0,5.0,A,fibre_1crop,51-2,B2,4,0.07538139999996929,{},polyester_51,4
+7,7,0,0.0,1.0,0.9048165137614679,1.0,6.0,6.0,1.0,6.0,6.0,A,fibre_1crop,89-1,B2,4,0.07281500000044616,{},polyester_89,4
+6,4,-2,0.0,1.0,0.772970745776679,1.0,3.0,5.0,1.0,3.0,5.0,A,fibre_1crop,89-2,B2,4,0.07231259999934991,{},polyester_89,4
+6,9,3,0.0,0.0,0.8605690512884167,3.0,6.0,3.0,3.0,6.0,3.0,A,fibre_1crop,91-1,B2,4,0.07377840000026481,{},polyester_89,4
+8,11,3,1.0,0.0,0.6536715805032196,4.0,7.0,4.0,1.0,10.0,7.0,A,fibre_1crop,91-2,B2,4,0.06914710000000923,{},polyester_89,4
+2,5,3,0.0,0.0,0.8514482564584728,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,93-1,B2,4,0.07059489999937796,{},polyester_89,4
+6,6,0,0.0,0.0,0.7780920841040944,3.0,3.0,3.0,2.0,4.0,4.0,A,fibre_1crop,93-2,B2,4,0.06813820000024862,{},polyester_89,4
+2,8,6,0.0,0.0,0.7305232024944974,2.0,6.0,0.0,1.0,7.0,1.0,A,fibre_1crop,95-1,B2,4,0.07026229999974021,{},polyester_89,4
+2,6,4,0.0,0.0,0.7554366853351263,2.0,4.0,0.0,1.0,5.0,1.0,A,fibre_1crop,95-2,B2,4,0.0698683999999048,{},polyester_89,4
+3,5,2,0.0,0.0,0.7172331215866801,3.0,2.0,0.0,1.0,4.0,2.0,A,fibre_1crop,97-1,B2,4,0.0704782000002524,{},polyester_89,4
+1,69,68,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_008,B2,4,0.6179372999995394,{},Dove_men_acrylates_copolymer_microbeads_008,4
+1,132,131,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_009,B2,4,0.5296300999998493,{},Dove_men_acrylates_copolymer_microbeads_009,4
+2,111,109,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_015,B2,4,0.5231906999997591,{},Dove_men_acrylates_copolymer_microbeads_015,4
+1,5,4,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_022,B2,4,0.5787372000004325,{},Dove_men_acrylates_copolymer_microbeads_022,4
+1,28,27,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_025,B2,4,0.46538479999981064,{},Dove_men_acrylates_copolymer_microbeads_025,4
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_027,B2,4,0.4254350000001068,{},Dove_men_acrylates_copolymer_microbeads_027,4
+1,15,14,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_031,B2,4,0.4819655999999668,{},Dove_men_acrylates_copolymer_microbeads_031,4
+1,118,117,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_036,B2,4,0.5659863999999288,{},Dove_men_acrylates_copolymer_microbeads_036,4
+1,135,134,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_038,B2,4,0.49964970000019093,{},Dove_men_acrylates_copolymer_microbeads_038,4
+1,93,92,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_039,B2,4,0.5046363000001293,{},Dove_men_acrylates_copolymer_microbeads_039,4
+4,12,8,,,,,,,,,,B,fibre_1,polyester_125,B2,4,0.45192620000034367,{},polyester_125,4
+5,17,12,,,,,,,,,,B,fibre_1,polyester_129,B2,4,0.6117519999997967,{},polyester_129,4
+5,14,9,,,,,,,,,,B,fibre_1,polyester_131,B2,4,0.4958267000001797,{},polyester_129,4
+8,40,32,,,,,,,,,,B,fibre_1,polyester_51,B2,4,0.46710429999984626,{},polyester_51,4
+8,11,3,,,,,,,,,,B,fibre_1,polyester_89,B2,4,0.4283292000000074,{},polyester_89,4
+8,13,5,,,,,,,,,,B,fibre_1,polyester_91,B2,4,0.4854045000001861,{},polyester_89,4
+6,14,8,,,,,,,,,,B,fibre_1,polyester_93,B2,4,0.4443670000000566,{},polyester_89,4
+3,16,13,,,,,,,,,,B,fibre_1,polyester_95,B2,4,0.43086479999965377,{},polyester_89,4
+3,10,7,,,,,,,,,,B,fibre_1,polyester_97,B2,4,0.41825190000054135,{},polyester_89,4
+1,8,7,,,,,,,,,,B,fragment_1,Foam_No0004,B2,4,0.5367237000000387,{},Foam_No0004,4
+1,13,12,,,,,,,,,,B,fragment_1,Foam_No0005,B2,4,0.5721112000001085,{},Foam_No0005,4
+1,8,7,,,,,,,,,,B,fragment_1,Foam_No0007,B2,4,0.4531013999994684,{},Foam_No0007,4
+1,5,4,,,,,,,,,,B,fragment_1,Foam_No0012,B2,4,0.6491753000000244,{},Foam_No0012,4
+1,7,6,,,,,,,,,,B,fragment_1,Foam_No0013,B2,4,0.6008577000002333,{},Foam_No0013,4
+4,6,2,,,,,,,,,,B,fragment_1,Particle_2_No0004,B2,4,0.46481950000088545,{},Particle_2_No0004,4
+1,15,14,,,,,,,,,,B,fragment_1,Particle_No0005,B2,4,0.4504936000002999,{},Particle_No0005,4
+1,13,12,,,,,,,,,,B,fragment_1,Particle_No0007,B2,4,0.5524392999996053,{},Particle_No0007,4
+2,6,4,,,,,,,,,,B,fragment_1,Particle_No0008,B2,4,0.49915339999915886,{},Particle_No0008,4
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0021,B2,4,0.5194568999995681,{},Particle_No0021,4
+1,11,10,,,,,,,,,,B,fragment_1,Particle_No0023,B2,4,0.47133469999971567,{},Particle_No0023,4
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0052,B2,4,0.4910498999997799,{},PS_Isopropyl_Alcohol_Suspension_0052,4
+2,18,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0066,B2,4,0.5666425999997955,{},PS_Isopropyl_Alcohol_Suspension_0066,4
+1,1,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0070,B2,4,0.5374472000003152,{},PS_Isopropyl_Alcohol_Suspension_0070,4
+2,15,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0075,B2,4,0.633790200000476,{},PS_Isopropyl_Alcohol_Suspension_0075,4
+2,16,14,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0080,B2,4,0.5075034000001324,{},PS_Isopropyl_Alcohol_Suspension_0080,4
+3,16,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0083,B2,4,0.4441045000003214,{},PS_Isopropyl_Alcohol_Suspension_0083,4
+1,29,28,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0085,B2,4,0.46550050000041665,{},PS_Isopropyl_Alcohol_Suspension_0085,4
+2,15,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0086,B2,4,0.4728186000002097,{},PS_Isopropyl_Alcohol_Suspension_0086,4
+3,3,0,0.0,0.0,0.7496474516391539,3.0,0.0,0.0,1.0,2.0,2.0,A,fibre_1crop,101-1,B3,11,0.0292022999992696,{},polyester_101,0
+4,5,1,0.0,0.0,0.7727037635785897,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,101-2,B3,11,0.04775599999993574,{},polyester_101,0
+3,3,0,0.0,0.0,0.7560006662746753,3.0,0.0,0.0,1.0,2.0,2.0,A,fibre_1crop,103-1,B3,11,0.04877630000009958,{},polyester_101,0
+4,4,0,0.0,0.0,0.8047747191752116,4.0,0.0,0.0,2.0,2.0,2.0,A,fibre_1crop,103-2,B3,11,0.048672500000066066,{},polyester_101,0
+5,11,6,1.0,0.0,0.7113310989593062,2.0,9.0,3.0,1.0,10.0,4.0,A,fibre_1crop,65-1,B3,11,0.08577379999951518,{},polyester_101,0
+6,13,7,1.0,0.0,0.6085670500460963,3.0,10.0,3.0,1.0,12.0,5.0,A,fibre_1crop,65-2,B3,11,0.08373870000013994,{},polyester_101,0
+5,12,7,3.0,0.0,0.7529083294555607,1.0,11.0,4.0,1.0,11.0,4.0,A,fibre_1crop,67-1,B3,11,0.07214510000085284,{},polyester_101,0
+6,5,-1,1.0,1.0,0.8257575757575758,1.0,4.0,5.0,1.0,4.0,5.0,A,fibre_1crop,67-2,B3,11,0.05063160000008793,{},polyester_101,0
+5,5,0,0.0,0.0,0.7300624846758965,5.0,0.0,0.0,3.0,2.0,2.0,A,fibre_1crop,75-1,B3,11,0.04632599999968079,{},polyester_101,0
+5,6,1,1.0,1.0,0.6745507792367214,2.0,4.0,3.0,1.0,5.0,4.0,A,fibre_1crop,75-2,B3,11,0.08326910000050702,{},polyester_101,0
+5,5,0,0.0,0.0,0.8342470783309073,5.0,0.0,0.0,5.0,0.0,0.0,A,fibre_1crop,77-1,B3,11,0.021589299999504874,{},polyester_101,0
+4,3,-1,0.0,0.0,0.7868016424318297,3.0,0.0,1.0,2.0,1.0,2.0,A,fibre_1crop,77-2,B3,11,0.03070359999946959,{},polyester_101,0
+7,5,-2,0.0,2.0,0.7427011150664858,3.0,2.0,4.0,2.0,3.0,5.0,A,fibre_1crop,79-1,B3,11,0.05647919999955775,{},polyester_101,0
+6,6,0,0.0,0.0,0.6982486710211114,3.0,3.0,3.0,1.0,5.0,5.0,A,fibre_1crop,79-2,B3,11,0.055743999999322114,{},polyester_101,0
+6,5,-1,0.0,1.0,0.5521442429916613,3.0,2.0,3.0,0.0,5.0,6.0,A,fibre_1crop,81-1,B3,11,0.05554649999976391,{},polyester_101,0
+5,6,1,1.0,1.0,0.8289905260638821,2.0,4.0,3.0,2.0,4.0,3.0,A,fibre_1crop,81-2,B3,11,0.047762999999577005,{},polyester_101,0
+4,5,1,0.0,2.0,0.0,0.0,5.0,4.0,0.0,5.0,4.0,A,fibre_1crop,83-1,B3,11,0.02743789999931323,{},polyester_101,0
+2,2,0,0.0,0.0,0.7160730944027509,2.0,0.0,0.0,0.0,2.0,2.0,A,fibre_1crop,83-2,B3,11,0.02519849999953294,{},polyester_101,0
+5,7,2,2.0,0.0,0.7145428294878,3.0,4.0,2.0,1.0,6.0,4.0,A,fibre_1crop,85-1,B3,11,0.043763200000284996,{},polyester_101,0
+4,5,1,1.0,0.0,0.7324514151110731,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,85-2,B3,11,0.06532500000048458,{},polyester_101,0
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_006,B3,11,0.2915483000006134,{},Dove_men_acrylates_copolymer_microbeads_006,0
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_021,B3,11,0.8872626000002128,{},Dove_men_acrylates_copolymer_microbeads_021,0
+1,10,9,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_023,B3,11,0.2871514999997089,{},Dove_men_acrylates_copolymer_microbeads_023,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_028,B3,11,0.20311609999953362,{},Dove_men_acrylates_copolymer_microbeads_028,0
+1,89,88,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_035,B3,11,1.1010133999998288,{},Dove_men_acrylates_copolymer_microbeads_035,0
+2,66,64,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_040,B3,11,0.9845067999995081,{},Dove_men_acrylates_copolymer_microbeads_040,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_044,B3,11,0.2668647999998939,{},Dove_men_acrylates_copolymer_microbeads_044,0
+1,17,16,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_047,B3,11,0.33977279999999155,{},Dove_men_acrylates_copolymer_microbeads_047,0
+1,26,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_050,B3,11,0.28961189999972703,{},Dove_men_acrylates_copolymer_microbeads_050,0
+1,53,52,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_059,B3,11,0.6073032000003877,{},Dove_men_acrylates_copolymer_microbeads_059,0
+1,47,46,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_060,B3,11,0.5896967999997287,{},Dove_men_acrylates_copolymer_microbeads_060,0
+5,9,4,,,,,,,,,,B,fibre_1,polyester_101,B3,11,0.1011993000001894,{},polyester_101,0
+5,8,3,,,,,,,,,,B,fibre_1,polyester_103,B3,11,0.07447589999992488,{},polyester_101,0
+6,16,10,,,,,,,,,,B,fibre_1,polyester_65,B3,11,0.43281879999995,{},polyester_101,0
+6,13,7,,,,,,,,,,B,fibre_1,polyester_67,B3,11,0.338611199999832,{},polyester_101,0
+7,10,3,,,,,,,,,,B,fibre_1,polyester_75,B3,11,0.24498850000054517,{},polyester_101,0
+6,8,2,,,,,,,,,,B,fibre_1,polyester_77,B3,11,0.15954249999958847,{},polyester_101,0
+6,7,1,,,,,,,,,,B,fibre_1,polyester_79,B3,11,0.2401225000003251,{},polyester_101,0
+6,7,1,,,,,,,,,,B,fibre_1,polyester_81,B3,11,0.35127120000015566,{},polyester_101,0
+4,5,1,,,,,,,,,,B,fibre_1,polyester_83,B3,11,0.16093589999945834,{},polyester_101,0
+5,7,2,,,,,,,,,,B,fibre_1,polyester_85,B3,11,0.195377400000325,{},polyester_101,0
+4,40,36,,,,,,,,,,B,fragment_1,Foam_No0011,B3,11,0.21232560000044032,{},Foam_No0011,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_2_No0003,B3,11,0.28083280000009836,{},Particle_2_No0003,0
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0006,B3,11,0.0782032999995863,{},Particle_2_No0006,0
+2,3,1,,,,,,,,,,B,fragment_1,Particle_2_No0012,B3,11,0.15863790000003064,{},Particle_2_No0012,0
+4,5,1,,,,,,,,,,B,fragment_1,Particle_2_No0014,B3,11,0.1205950000003213,{},Particle_2_No0014,0
+4,6,2,,,,,,,,,,B,fragment_1,Particle_2_No0015,B3,11,0.11609210000005987,{},Particle_2_No0014,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0002,B3,11,0.09079730000030395,{},Particle_No0002,0
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0012,B3,11,0.14854790000026696,{},Particle_No0012,0
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0015,B3,11,0.31352830000014364,{},Particle_No0015,0
+2,6,4,,,,,,,,,,B,fragment_1,Particle_No0016,B3,11,0.16727009999976872,{},Particle_No0016,0
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0020,B3,11,0.5689587000006213,{},Particle_No0020,0
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0050,B3,11,0.25116829999933543,{},PS_Isopropyl_Alcohol_Suspension_0050,0
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0061,B3,11,0.20566950000011275,{},PS_Isopropyl_Alcohol_Suspension_0061,0
+2,6,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0067,B3,11,0.13935399999991205,{},PS_Isopropyl_Alcohol_Suspension_0067,0
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0068,B3,11,0.162492000000384,{},PS_Isopropyl_Alcohol_Suspension_0068,0
+1,17,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0072,B3,11,0.301060900000266,{},PS_Isopropyl_Alcohol_Suspension_0072,0
+1,15,14,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0074,B3,11,0.30396159999963857,{},PS_Isopropyl_Alcohol_Suspension_0074,0
+1,29,28,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0081,B3,11,0.36938499999996566,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0082,B3,11,0.07174899999972695,{},PS_Isopropyl_Alcohol_Suspension_0081,0
+2,2,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0089,B3,11,0.18078580000019429,{},PS_Isopropyl_Alcohol_Suspension_0089,0
+11,15,4,2.0,1.0,0.6582153434927837,6.0,9.0,5.0,1.0,14.0,10.0,A,fibre_1crop,13-1,B3,11,0.07988099999965925,{},polyester_13,1
+8,8,0,0.0,2.0,0.587686724650701,3.0,5.0,5.0,0.0,8.0,8.0,A,fibre_1crop,13-2,B3,11,0.05547829999977694,{},polyester_13,1
+13,16,3,1.0,1.0,0.6695801076362317,3.0,13.0,10.0,1.0,15.0,12.0,A,fibre_1crop,13-3,B3,11,0.08062199999949371,{},polyester_13,1
+11,14,3,0.0,1.0,0.587214997090322,5.0,9.0,6.0,0.0,14.0,11.0,A,fibre_1crop,13-4,B3,11,0.06937230000039563,{},polyester_13,1
+7,8,1,0.0,0.0,0.6695276698845504,6.0,2.0,1.0,1.0,7.0,6.0,A,fibre_1crop,15-1,B3,11,0.06408350000037899,{},polyester_13,1
+10,18,8,0.0,1.0,0.6998081375183758,3.0,15.0,7.0,0.0,18.0,10.0,A,fibre_1crop,15-2,B3,11,0.06911119999949733,{},polyester_13,1
+9,13,4,3.0,0.0,0.6862307640386411,5.0,8.0,4.0,0.0,13.0,9.0,A,fibre_1crop,15-3,B3,11,0.0650206000000253,{},polyester_13,1
+16,20,4,0.0,2.0,0.7509009695477227,4.0,16.0,12.0,3.0,17.0,13.0,A,fibre_1crop,15-4,B3,11,0.09661300000061601,{},polyester_13,1
+2,4,2,0.0,0.0,0.7340245223980928,2.0,2.0,0.0,1.0,3.0,1.0,A,fibre_1crop,17-1,B3,11,0.03641109999989567,{},polyester_13,1
+7,17,10,2.0,0.0,0.6784393944820799,3.0,14.0,4.0,1.0,16.0,6.0,A,fibre_1crop,17-2,B3,11,0.07743620000019291,{},polyester_13,1
+6,6,0,0.0,0.0,0.7278853598123698,6.0,0.0,0.0,3.0,3.0,3.0,A,fibre_1crop,17-3,B3,11,0.05605490000016289,{},polyester_13,1
+11,17,6,2.0,0.0,0.6024824531999838,5.0,12.0,6.0,0.0,17.0,11.0,A,fibre_1crop,17-4,B3,11,0.06750040000042645,{},polyester_13,1
+9,16,7,1.0,0.0,0.6894368754352902,5.0,11.0,4.0,1.0,15.0,8.0,A,fibre_1crop,19-1,B3,11,0.07616959999995743,{},polyester_13,1
+10,11,1,0.0,1.0,0.6933176364133367,3.0,8.0,7.0,1.0,10.0,9.0,A,fibre_1crop,19-2,B3,11,0.05234629999995377,{},polyester_13,1
+12,16,4,1.0,1.0,0.7934841255929348,5.0,11.0,7.0,4.0,12.0,8.0,A,fibre_1crop,19-3,B3,11,0.07978100000036648,{},polyester_13,1
+8,6,-2,0.0,1.0,0.8327174483634768,3.0,3.0,5.0,3.0,3.0,5.0,A,fibre_1crop,19-4,B3,11,0.03796710000005987,{},polyester_13,1
+12,13,1,0.0,1.0,0.7060042987399159,6.0,7.0,6.0,3.0,10.0,9.0,A,fibre_1crop,21-1,B3,11,0.056740400000308,{},polyester_13,1
+3,6,3,0.0,0.0,0.8263009357974818,2.0,4.0,1.0,2.0,4.0,1.0,A,fibre_1crop,21-2,B3,11,0.014880199999424804,{},polyester_13,1
+8,8,0,0.0,0.0,0.6798081255797529,4.0,4.0,4.0,2.0,6.0,6.0,A,fibre_1crop,21-3,B3,11,0.04334759999983362,{},polyester_13,1
+2,5,3,0.0,0.0,0.8390423387875184,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,21-4,B3,11,0.014025999999830674,{},polyester_13,1
+8,7,-1,0.0,2.0,0.6678650289981581,3.0,4.0,5.0,0.0,7.0,8.0,A,fibre_1crop,23-1,B3,11,0.07513050000034127,{},polyester_13,1
+2,4,2,0.0,1.0,0.5585922292299307,1.0,3.0,1.0,0.0,4.0,2.0,A,fibre_1crop,23-2,B3,11,0.028562600000441307,{},polyester_13,1
+11,16,5,1.0,0.0,0.6514678079639249,3.0,13.0,8.0,0.0,16.0,11.0,A,fibre_1crop,23-3,B3,11,0.08493799999996554,{},polyester_13,1
+3,4,1,1.0,0.0,0.6448379912467708,3.0,1.0,0.0,1.0,3.0,2.0,A,fibre_1crop,23-4,B3,11,0.04826020000018616,{},polyester_13,1
+9,12,3,1.0,1.0,0.613478558559292,3.0,9.0,6.0,0.0,12.0,9.0,A,fibre_1crop,53-1,B3,11,0.05490009999994072,{},polyester_53,1
+4,16,12,0.0,1.0,0.7289562289562289,1.0,15.0,3.0,0.0,16.0,4.0,A,fibre_1crop,53-2,B3,11,0.07086669999989681,{},polyester_53,1
+3,8,5,1.0,0.0,0.7726297790177066,3.0,5.0,0.0,2.0,6.0,1.0,A,fibre_1crop,73-1,B3,11,0.02394060000005993,{},polyester_73,1
+5,8,3,0.0,1.0,0.7665786970499645,3.0,5.0,2.0,2.0,6.0,3.0,A,fibre_1crop,73-2,B3,11,0.04487630000039644,{},polyester_73,1
+4,8,4,0.0,0.0,0.745080478962479,4.0,4.0,0.0,2.0,6.0,2.0,A,fibre_1crop,99-1,B3,11,0.018702700000176264,{},polyester_73,1
+2,39,37,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_003,B3,11,0.7450512000004892,{},Dove_men_acrylates_copolymer_microbeads_003,1
+2,35,33,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_007,B3,11,0.6015570000008665,{},Dove_men_acrylates_copolymer_microbeads_007,1
+2,62,60,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_012,B3,11,0.8077180999998745,{},Dove_men_acrylates_copolymer_microbeads_012,1
+1,48,47,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_016,B3,11,0.6662641000002623,{},Dove_men_acrylates_copolymer_microbeads_016,1
+4,29,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_019,B3,11,0.3198695000000953,{},Dove_men_acrylates_copolymer_microbeads_019,1
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_037,B3,11,0.25898359999973763,{},Dove_men_acrylates_copolymer_microbeads_037,1
+2,40,38,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_042,B3,11,0.5602374000000054,{},Dove_men_acrylates_copolymer_microbeads_042,1
+1,4,3,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_049,B3,11,0.3783628999999564,{},Dove_men_acrylates_copolymer_microbeads_049,1
+2,15,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_053,B3,11,0.11853710000013962,{},Dove_men_acrylates_copolymer_microbeads_053,1
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_055,B3,11,0.1668493999995917,{},Dove_men_acrylates_copolymer_microbeads_055,1
+9,49,40,,,,,,,,,,B,fibre_1,polyester_53,B3,11,0.39242840000042634,{},polyester_53,1
+6,14,8,,,,,,,,,,B,fibre_1,polyester_73,B3,11,0.1926164999995308,{},polyester_73,1
+4,15,11,,,,,,,,,,B,fibre_1,polyester_99,B3,11,0.07964080000056128,{},polyester_73,1
+4,14,10,,,,,,,,,,B,fragment_1,Foam_No0009,B3,11,0.20763140000053681,{},Foam_No0009,1
+3,4,1,,,,,,,,,,B,fragment_1,Particle_2_No0007,B3,11,0.13751959999990504,{},Particle_2_No0007,1
+1,2,1,,,,,,,,,,B,fragment_1,Particle_2_No0008,B3,11,0.2700983000004271,{},Particle_2_No0008,1
+2,9,7,,,,,,,,,,B,fragment_1,Particle_2_No0009,B3,11,0.21035100000062812,{},Particle_2_No0009,1
+1,2,1,,,,,,,,,,B,fragment_1,Particle_2_No0010,B3,11,0.15986720000000787,{},Particle_2_No0010,1
+2,5,3,,,,,,,,,,B,fragment_1,Particle_2_No0013,B3,11,0.2294779000003473,{},Particle_2_No0013,1
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0003,B3,11,0.14604710000003251,{},Particle_No0003,1
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0009,B3,11,0.1750608000002103,{},Particle_No0009,1
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0011,B3,11,0.10115469999982452,{},Particle_No0003,1
+4,11,7,,,,,,,,,,B,fragment_1,Particle_No0017,B3,11,0.22529080000003887,{},Particle_No0017,1
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0024,B3,11,0.15095490000021528,{},Particle_No0024,1
+2,6,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0057,B3,11,0.26216980000026524,{},PS_Isopropyl_Alcohol_Suspension_0057,1
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0062,B3,11,0.19332630000008066,{},PS_Isopropyl_Alcohol_Suspension_0062,1
+2,61,59,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0063,B3,11,0.7788441000002422,{},PS_Isopropyl_Alcohol_Suspension_0063,1
+2,74,72,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0064,B3,11,0.6446455000004789,{},PS_Isopropyl_Alcohol_Suspension_0064,1
+1,17,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0065,B3,11,0.23466999999982363,{},PS_Isopropyl_Alcohol_Suspension_0065,1
+2,9,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0073,B3,11,0.2833048999991661,{},PS_Isopropyl_Alcohol_Suspension_0073,1
+2,19,17,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0088,B3,11,0.8042134999996051,{},PS_Isopropyl_Alcohol_Suspension_0088,1
+2,32,30,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0091,B3,11,0.460334999999759,{},PS_Isopropyl_Alcohol_Suspension_0091,1
+3,2,-1,0.0,0.0,0.7216100226576037,2.0,0.0,1.0,1.0,1.0,2.0,A,fibre_1crop,105-1,B3,11,0.014242400000512134,{},polyester_105,2
+3,3,0,0.0,0.0,0.7876104466979384,3.0,0.0,0.0,2.0,1.0,1.0,A,fibre_1crop,107-1,B3,11,0.014351499999975204,{},polyester_105,2
+5,3,-2,0.0,1.0,0.8784218201455412,2.0,1.0,3.0,2.0,1.0,3.0,A,fibre_1crop,107-2,B3,11,0.022601399999985006,{},polyester_105,2
+6,5,-1,0.0,1.0,0.7943973556038647,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,109-1,B3,11,0.04582879999998113,{},polyester_105,2
+7,6,-1,0.0,1.0,0.7360419923708754,4.0,2.0,3.0,1.0,5.0,6.0,A,fibre_1crop,109-2,B3,11,0.04963339999994787,{},polyester_105,2
+5,5,0,0.0,1.0,0.7757591584676822,2.0,3.0,3.0,1.0,4.0,4.0,A,fibre_1crop,111-1,B3,11,0.060185700000147335,{},polyester_105,2
+4,3,-1,0.0,1.0,0.6883863305275741,2.0,1.0,2.0,0.0,3.0,4.0,A,fibre_1crop,111-2,B3,11,0.023312100000111968,{},polyester_105,2
+3,2,-1,0.0,1.0,0.5965435041716329,1.0,1.0,2.0,0.0,2.0,3.0,A,fibre_1crop,113-1,B3,11,0.019378400000277907,{},polyester_105,2
+8,13,5,0.0,0.0,0.667911344069221,5.0,8.0,3.0,2.0,11.0,6.0,A,fibre_1crop,55-1,B3,11,0.05466580000029353,{},polyester_55,2
+6,17,11,0.0,0.0,0.6012489497444334,4.0,13.0,2.0,0.0,17.0,6.0,A,fibre_1crop,55-2,B3,11,0.08219060000010359,{},polyester_55,2
+9,11,2,0.0,0.0,0.7430167597765364,1.0,10.0,8.0,0.0,11.0,9.0,A,fibre_1crop,57-1,B3,11,0.07132369999999355,{},polyester_55,2
+12,11,-1,0.0,2.0,0.6713117013813517,5.0,6.0,7.0,1.0,10.0,11.0,A,fibre_1crop,57-2,B3,11,0.05277029999979277,{},polyester_55,2
+9,15,6,0.0,0.0,0.6955643612030631,3.0,12.0,6.0,1.0,14.0,8.0,A,fibre_1crop,59-1,B3,11,0.048565899999630346,{},polyester_55,2
+10,13,3,0.0,0.0,0.6132345652184655,3.0,10.0,7.0,0.0,13.0,10.0,A,fibre_1crop,59-2,B3,11,0.055341799999951036,{},polyester_55,2
+6,11,5,0.0,0.0,0.6572106590935315,4.0,7.0,2.0,2.0,9.0,4.0,A,fibre_1crop,61-1,B3,11,0.05465660000027128,{},polyester_55,2
+9,12,3,0.0,1.0,0.6951991587781885,2.0,10.0,7.0,0.0,12.0,9.0,A,fibre_1crop,61-2,B3,11,0.06973689999995258,{},polyester_55,2
+2,2,0,0.0,0.0,0.8504655833485485,1.0,1.0,1.0,1.0,1.0,1.0,A,fibre_1crop,63-1,B3,11,0.028604999999515712,{},polyester_55,2
+5,9,4,0.0,0.0,0.7473144120316341,3.0,6.0,2.0,1.0,8.0,4.0,A,fibre_1crop,63-2,B3,11,0.04708840000057535,{},polyester_55,2
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_029,B3,11,0.5846367000003738,{},Dove_men_acrylates_copolymer_microbeads_029,2
+1,21,20,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_030,B3,11,0.3732869000004939,{},Dove_men_acrylates_copolymer_microbeads_030,2
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_034,B3,11,0.31171570000060456,{},Dove_men_acrylates_copolymer_microbeads_034,2
+1,9,8,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_043,B3,11,0.16453379999984463,{},Dove_men_acrylates_copolymer_microbeads_043,2
+2,9,7,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_048,B3,11,0.27244569999948,{},Dove_men_acrylates_copolymer_microbeads_048,2
+1,47,46,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_052,B3,11,0.4782332000004317,{},Dove_men_acrylates_copolymer_microbeads_052,2
+1,4,3,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_054,B3,11,0.31680580000011105,{},Dove_men_acrylates_copolymer_microbeads_054,2
+2,37,35,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_061,B3,11,1.6868505000002187,{},Dove_men_acrylates_copolymer_microbeads_061,2
+1,34,33,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_062,B3,11,0.49643399999968096,{},Dove_men_acrylates_copolymer_microbeads_062,2
+2,33,31,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_063,B3,11,0.37076319999960106,{},Dove_men_acrylates_copolymer_microbeads_063,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_105,B3,11,0.057574100000238104,{},polyester_105,2
+6,6,0,,,,,,,,,,B,fibre_1,polyester_107,B3,11,0.07803429999967193,{},polyester_105,2
+7,10,3,,,,,,,,,,B,fibre_1,polyester_109,B3,11,0.20991700000013225,{},polyester_105,2
+5,9,4,,,,,,,,,,B,fibre_1,polyester_111,B3,11,0.14879179999934422,{},polyester_105,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_113,B3,11,0.07526879999932135,{},polyester_105,2
+9,42,33,,,,,,,,,,B,fibre_1,polyester_55,B3,11,0.2626108000004024,{},polyester_55,2
+10,21,11,,,,,,,,,,B,fibre_1,polyester_57,B3,11,0.30345820000002277,{},polyester_55,2
+12,21,9,,,,,,,,,,B,fibre_1,polyester_59,B3,11,0.32425720000082947,{},polyester_55,2
+9,16,7,,,,,,,,,,B,fibre_1,polyester_61,B3,11,0.2762079000003723,{},polyester_55,2
+6,11,5,,,,,,,,,,B,fibre_1,polyester_63,B3,11,0.12881149999975605,{},polyester_55,2
+8,19,11,,,,,,,,,,B,fragment_1,Foam_No0006,B3,11,0.15779290000045876,{},Foam_No0006,2
+1,4,3,,,,,,,,,,B,fragment_1,Foam_No0008,B3,11,0.30629139999928157,{},Foam_No0008,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_2_No0001,B3,11,0.521753500000159,{},Particle_2_No0001,2
+2,9,7,,,,,,,,,,B,fragment_1,Particle_No0001,B3,11,0.227110900000298,{},Particle_No0001,2
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0004,B3,11,0.23482380000041303,{},Particle_No0004,2
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0006,B3,11,0.2808866000004855,{},Particle_No0006,2
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0013,B3,11,0.15190670000083628,{},Particle_No0013,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0018,B3,11,0.18787459999930434,{},Particle_No0018,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0022,B3,11,0.1656431999999768,{},Particle_No0022,2
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0025,B3,11,0.13479840000036347,{},Particle_No0025,2
+4,5,1,,,,,,,,,,B,fragment_1,Particle_No0026,B3,11,0.09577600000011444,{},Particle_No0026,2
+2,3,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0053,B3,11,0.21376819999932195,{},PS_Isopropyl_Alcohol_Suspension_0053,2
+1,2,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0055,B3,11,0.08811969999987923,{},PS_Isopropyl_Alcohol_Suspension_0055,2
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0058,B3,11,0.14567469999929017,{},PS_Isopropyl_Alcohol_Suspension_0058,2
+3,8,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0060,B3,11,0.2054296999995131,{},PS_Isopropyl_Alcohol_Suspension_0060,2
+2,3,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0071,B3,11,0.15669179999986227,{},PS_Isopropyl_Alcohol_Suspension_0071,2
+1,13,12,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0077,B3,11,0.2315096000002086,{},PS_Isopropyl_Alcohol_Suspension_0077,2
+2,12,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0092,B3,11,0.18894580000051064,{},PS_Isopropyl_Alcohol_Suspension_0092,2
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0093,B3,11,0.2848911000000953,{},PS_Isopropyl_Alcohol_Suspension_0093,2
+2,2,0,0.0,0.0,0.7970644212519306,2.0,0.0,0.0,2.0,0.0,0.0,A,fibre_1crop,115-1,B3,11,0.04992290000063804,{},polyester_115,3
+3,3,0,0.0,0.0,0.8356308638246361,2.0,1.0,1.0,2.0,1.0,1.0,A,fibre_1crop,115-2,B3,11,0.02607369999986986,{},polyester_115,3
+4,5,1,1.0,0.0,0.7022332190070367,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,117-1,B3,11,0.03733449999981531,{},polyester_115,3
+2,4,2,1.0,0.0,0.6708151993331328,2.0,2.0,0.0,1.0,3.0,1.0,A,fibre_1crop,117-2,B3,11,0.03429200000027777,{},polyester_115,3
+5,6,1,0.0,1.0,0.8732121468329458,2.0,4.0,3.0,2.0,4.0,3.0,A,fibre_1crop,119-1,B3,11,0.03562099999999191,{},polyester_115,3
+6,5,-1,0.0,1.0,0.8014863276463761,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,119-2,B3,11,0.01954100000057224,{},polyester_115,3
+3,4,1,0.0,0.0,0.6648451812528374,2.0,2.0,1.0,0.0,4.0,3.0,A,fibre_1crop,121-1,B3,11,0.02088240000011865,{},polyester_115,3
+4,6,2,0.0,1.0,0.7772251308900524,1.0,5.0,3.0,1.0,5.0,3.0,A,fibre_1crop,121-2,B3,11,0.04009920000044076,{},polyester_115,3
+2,3,1,0.0,0.0,0.8283077901613236,2.0,1.0,0.0,2.0,1.0,0.0,A,fibre_1crop,123-1,B3,11,0.014809000000241213,{},polyester_115,3
+8,12,4,0.0,1.0,0.680554858936665,2.0,10.0,6.0,1.0,11.0,7.0,A,fibre_1crop,127-1,B3,11,0.054570399999647634,{},polyester_127,3
+8,12,4,1.0,1.0,0.7309437334997565,3.0,9.0,5.0,2.0,10.0,6.0,A,fibre_1crop,127-2,B3,11,0.02607999999963795,{},polyester_127,3
+6,11,5,0.0,0.0,0.6699095022624434,1.0,10.0,5.0,0.0,11.0,6.0,A,fibre_1crop,69-1,B3,11,0.06208080000033078,{},polyester_69,3
+8,11,3,0.0,0.0,0.7196263464449367,3.0,8.0,5.0,2.0,9.0,6.0,A,fibre_1crop,69-2,B3,11,0.06008769999971264,{},polyester_69,3
+5,7,2,0.0,1.0,0.7734647994331485,2.0,5.0,3.0,1.0,6.0,4.0,A,fibre_1crop,71-1,B3,11,0.03443960000004154,{},polyester_69,3
+7,7,0,0.0,1.0,0.6562050790608529,1.0,6.0,6.0,0.0,7.0,7.0,A,fibre_1crop,71-2,B3,11,0.05315749999954278,{},polyester_69,3
+8,5,-3,0.0,1.0,0.7468588322246859,1.0,4.0,7.0,0.0,5.0,8.0,A,fibre_1crop,87-1,B3,11,0.03933560000041325,{},polyester_69,3
+7,6,-1,0.0,1.0,0.6900817871029803,2.0,4.0,5.0,1.0,5.0,6.0,A,fibre_1crop,87-2,B3,11,0.0409127000002627,{},polyester_69,3
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_002,B3,11,0.3038559000005989,{},Dove_men_acrylates_copolymer_microbeads_002,3
+1,63,62,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_004,B3,11,0.503555199999937,{},Dove_men_acrylates_copolymer_microbeads_004,3
+2,102,100,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_018,B3,11,0.39445400000022346,{},Dove_men_acrylates_copolymer_microbeads_018,3
+2,191,189,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_041,B3,11,0.7058765000001586,{},Dove_men_acrylates_copolymer_microbeads_041,3
+1,5,4,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_045,B3,11,0.3381035000002157,{},Dove_men_acrylates_copolymer_microbeads_045,3
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_046,B3,11,0.24823430000014923,{},Dove_men_acrylates_copolymer_microbeads_046,3
+4,29,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_051,B3,11,0.3204808000000412,{},Dove_men_acrylates_copolymer_microbeads_051,3
+1,56,55,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_056,B3,11,0.5306454999999914,{},Dove_men_acrylates_copolymer_microbeads_056,3
+1,45,44,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_058,B3,11,0.8202350000001388,{},Dove_men_acrylates_copolymer_microbeads_058,3
+1,12,11,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_064,B3,11,0.23061330000018643,{},Dove_men_acrylates_copolymer_microbeads_064,3
+3,4,1,,,,,,,,,,B,fibre_1,polyester_115,B3,11,0.15413129999978992,{},polyester_115,3
+3,7,4,,,,,,,,,,B,fibre_1,polyester_117,B3,11,0.20000220000019908,{},polyester_115,3
+6,11,5,,,,,,,,,,B,fibre_1,polyester_119,B3,11,0.15653610000026674,{},polyester_115,3
+4,10,6,,,,,,,,,,B,fibre_1,polyester_121,B3,11,0.14291360000061104,{},polyester_115,3
+2,6,4,,,,,,,,,,B,fibre_1,polyester_123,B3,11,0.05877839999993739,{},polyester_115,3
+9,22,13,,,,,,,,,,B,fibre_1,polyester_127,B3,11,0.3571053999994547,{},polyester_127,3
+9,19,10,,,,,,,,,,B,fibre_1,polyester_69,B3,11,0.3150220999996236,{},polyester_69,3
+8,22,14,,,,,,,,,,B,fibre_1,polyester_71,B3,11,0.25312770000073215,{},polyester_69,3
+9,11,2,,,,,,,,,,B,fibre_1,polyester_87,B3,11,0.17917539999962173,{},polyester_69,3
+1,17,16,,,,,,,,,,B,fragment_1,Foam_No0001,B3,11,0.37743200000022625,{},Foam_No0001,3
+1,8,7,,,,,,,,,,B,fragment_1,Foam_No0002,B3,11,0.19141679999938788,{},Foam_No0002,3
+1,23,22,,,,,,,,,,B,fragment_1,Foam_No0010,B3,11,0.35090169999966747,{},Foam_No0010,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0002,B3,11,0.30714179999995395,{},Particle_2_No0002,3
+2,2,0,,,,,,,,,,B,fragment_1,Particle_2_No0005,B3,11,0.3281689000004917,{},Particle_2_No0005,3
+2,6,4,,,,,,,,,,B,fragment_1,Particle_2_No0011,B3,11,0.13766209999994317,{},Particle_2_No0011,3
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0010,B3,11,0.12972720000016125,{},Particle_No0010,3
+2,10,8,,,,,,,,,,B,fragment_1,Particle_No0014,B3,11,0.20650919999934558,{},Particle_No0014,3
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0019,B3,11,0.34445489999961865,{},Particle_No0019,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0027,B3,11,0.19956719999936468,{},Particle_No0027,3
+3,5,2,,,,,,,,,,B,fragment_1,Particle_No0028,B3,11,0.1008099000000584,{},Particle_No0028,3
+1,7,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0051,B3,11,0.2506369000002451,{},PS_Isopropyl_Alcohol_Suspension_0051,3
+1,7,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0056,B3,11,0.08668129999932717,{},PS_Isopropyl_Alcohol_Suspension_0056,3
+1,9,8,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0059,B3,11,0.48271849999946426,{},PS_Isopropyl_Alcohol_Suspension_0059,3
+2,45,43,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0069,B3,11,0.9526795000001584,{},PS_Isopropyl_Alcohol_Suspension_0069,3
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0078,B3,11,0.27403550000053656,{},PS_Isopropyl_Alcohol_Suspension_0078,3
+1,17,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0079,B3,11,0.20288040000014007,{},PS_Isopropyl_Alcohol_Suspension_0079,3
+1,46,45,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0084,B3,11,0.29053010000006907,{},PS_Isopropyl_Alcohol_Suspension_0084,3
+1,11,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0087,B3,11,0.3034842999995817,{},PS_Isopropyl_Alcohol_Suspension_0087,3
+3,10,7,2.0,0.0,0.7249728387397175,1.0,9.0,2.0,0.0,10.0,3.0,A,fibre_1crop,125-1,B3,11,0.0481735999992452,{},polyester_125,4
+5,9,4,0.0,0.0,0.7175596352592829,4.0,5.0,1.0,2.0,7.0,3.0,A,fibre_1crop,125-2,B3,11,0.05708070000036969,{},polyester_125,4
+8,10,2,0.0,2.0,0.6980849582240393,4.0,6.0,4.0,1.0,9.0,7.0,A,fibre_1crop,129-1,B3,11,0.05550360000052024,{},polyester_129,4
+4,10,6,1.0,0.0,0.6327214380971545,2.0,8.0,2.0,0.0,10.0,4.0,A,fibre_1crop,129-2,B3,11,0.05175320000034844,{},polyester_129,4
+6,12,6,2.0,0.0,0.5617759491103774,3.0,9.0,3.0,0.0,12.0,6.0,A,fibre_1crop,131-1,B3,11,0.03068959999927756,{},polyester_129,4
+6,11,5,1.0,0.0,0.670559723938009,3.0,8.0,3.0,1.0,10.0,5.0,A,fibre_1crop,131-2,B3,11,0.0279923999996754,{},polyester_129,4
+6,9,3,3.0,1.0,0.5664086722292841,2.0,7.0,4.0,0.0,9.0,6.0,A,fibre_1crop,51-1,B3,11,0.055236900000636524,{},polyester_51,4
+5,11,6,0.0,0.0,0.657920035106618,4.0,7.0,1.0,0.0,11.0,5.0,A,fibre_1crop,51-2,B3,11,0.04593380000005709,{},polyester_51,4
+7,8,1,0.0,1.0,0.7462943152410859,2.0,6.0,5.0,1.0,7.0,6.0,A,fibre_1crop,89-1,B3,11,0.040037600000687235,{},polyester_89,4
+6,5,-1,0.0,1.0,0.772970745776679,1.0,4.0,5.0,1.0,4.0,5.0,A,fibre_1crop,89-2,B3,11,0.04471029999967868,{},polyester_89,4
+6,10,4,0.0,0.0,0.8605690512884167,3.0,7.0,3.0,3.0,7.0,3.0,A,fibre_1crop,91-1,B3,11,0.024690499999451276,{},polyester_89,4
+8,11,3,0.0,1.0,0.7119352651374679,4.0,7.0,4.0,2.0,9.0,6.0,A,fibre_1crop,91-2,B3,11,0.02828120000049239,{},polyester_89,4
+2,5,3,0.0,0.0,0.8514482564584728,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,93-1,B3,11,0.029284999999617867,{},polyester_89,4
+6,6,0,0.0,0.0,0.7780920841040944,3.0,3.0,3.0,2.0,4.0,4.0,A,fibre_1crop,93-2,B3,11,0.025002999999742315,{},polyester_89,4
+2,9,7,0.0,0.0,0.7501711910002445,2.0,7.0,0.0,1.0,8.0,1.0,A,fibre_1crop,95-1,B3,11,0.02795590000005177,{},polyester_89,4
+2,8,6,0.0,0.0,0.7686423880722644,2.0,6.0,0.0,1.0,7.0,1.0,A,fibre_1crop,95-2,B3,11,0.021727700000155892,{},polyester_89,4
+3,7,4,1.0,0.0,0.7428350718314718,2.0,5.0,1.0,1.0,6.0,2.0,A,fibre_1crop,97-1,B3,11,0.01922249999915948,{},polyester_89,4
+1,44,43,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_008,B3,11,0.7478417000002082,{},Dove_men_acrylates_copolymer_microbeads_008,4
+1,108,107,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_009,B3,11,0.5233790000002045,{},Dove_men_acrylates_copolymer_microbeads_009,4
+2,81,79,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_015,B3,11,0.5937083999997412,{},Dove_men_acrylates_copolymer_microbeads_015,4
+1,5,4,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_022,B3,11,0.2471494999999777,{},Dove_men_acrylates_copolymer_microbeads_022,4
+1,19,18,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_025,B3,11,0.37293900000076974,{},Dove_men_acrylates_copolymer_microbeads_025,4
+1,24,23,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_027,B3,11,0.3412592999993649,{},Dove_men_acrylates_copolymer_microbeads_027,4
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_031,B3,11,0.41085370000018884,{},Dove_men_acrylates_copolymer_microbeads_031,4
+1,96,95,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_036,B3,11,0.8979584999997314,{},Dove_men_acrylates_copolymer_microbeads_036,4
+1,122,121,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_038,B3,11,0.5591446999997061,{},Dove_men_acrylates_copolymer_microbeads_038,4
+1,91,90,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_039,B3,11,0.38753150000047754,{},Dove_men_acrylates_copolymer_microbeads_039,4
+4,12,8,,,,,,,,,,B,fibre_1,polyester_125,B3,11,0.15332959999977902,{},polyester_125,4
+5,15,10,,,,,,,,,,B,fibre_1,polyester_129,B3,11,0.3961580999994112,{},polyester_129,4
+5,15,10,,,,,,,,,,B,fibre_1,polyester_131,B3,11,0.28093059999991965,{},polyester_129,4
+8,43,35,,,,,,,,,,B,fibre_1,polyester_51,B3,11,0.35566930000004504,{},polyester_51,4
+8,12,4,,,,,,,,,,B,fibre_1,polyester_89,B3,11,0.1996368000000075,{},polyester_89,4
+8,16,8,,,,,,,,,,B,fibre_1,polyester_91,B3,11,0.13470710000001418,{},polyester_89,4
+6,16,10,,,,,,,,,,B,fibre_1,polyester_93,B3,11,0.1680450000003475,{},polyester_89,4
+3,15,12,,,,,,,,,,B,fibre_1,polyester_95,B3,11,0.14739920000010898,{},polyester_89,4
+3,11,8,,,,,,,,,,B,fibre_1,polyester_97,B3,11,0.0791244000001825,{},polyester_89,4
+1,6,5,,,,,,,,,,B,fragment_1,Foam_No0004,B3,11,0.1939914000004137,{},Foam_No0004,4
+1,8,7,,,,,,,,,,B,fragment_1,Foam_No0005,B3,11,0.24492740000005142,{},Foam_No0005,4
+1,6,5,,,,,,,,,,B,fragment_1,Foam_No0007,B3,11,0.1441238000006706,{},Foam_No0007,4
+1,6,5,,,,,,,,,,B,fragment_1,Foam_No0012,B3,11,0.20071480000024167,{},Foam_No0012,4
+1,8,7,,,,,,,,,,B,fragment_1,Foam_No0013,B3,11,0.148371500000394,{},Foam_No0013,4
+4,6,2,,,,,,,,,,B,fragment_1,Particle_2_No0004,B3,11,0.13957349999964208,{},Particle_2_No0004,4
+1,9,8,,,,,,,,,,B,fragment_1,Particle_No0005,B3,11,0.24729780000052415,{},Particle_No0005,4
+1,11,10,,,,,,,,,,B,fragment_1,Particle_No0007,B3,11,0.2044387000005372,{},Particle_No0007,4
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0008,B3,11,0.13704979999965872,{},Particle_No0008,4
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0021,B3,11,0.4288527000007889,{},Particle_No0021,4
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0023,B3,11,0.12990999999965425,{},Particle_No0023,4
+1,9,8,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0052,B3,11,0.21767280000040046,{},PS_Isopropyl_Alcohol_Suspension_0052,4
+2,15,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0066,B3,11,0.20363929999984975,{},PS_Isopropyl_Alcohol_Suspension_0066,4
+1,1,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0070,B3,11,0.0857573000002958,{},PS_Isopropyl_Alcohol_Suspension_0070,4
+2,12,10,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0075,B3,11,0.3399634999996124,{},PS_Isopropyl_Alcohol_Suspension_0075,4
+2,13,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0080,B3,11,0.4222324000002118,{},PS_Isopropyl_Alcohol_Suspension_0080,4
+3,10,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0083,B3,11,0.23058660000060627,{},PS_Isopropyl_Alcohol_Suspension_0083,4
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0085,B3,11,0.6627512000004572,{},PS_Isopropyl_Alcohol_Suspension_0085,4
+2,7,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0086,B3,11,1.429142399999364,{},PS_Isopropyl_Alcohol_Suspension_0086,4
+3,3,0,0.0,0.0,0.7496474516391539,3.0,0.0,0.0,1.0,2.0,2.0,A,fibre_1crop,101-1,B4,47,0.058931000000484346,"{""keep_fibre"": 1, ""untangle"": 1}",polyester_101,0
+4,6,2,0.0,0.0,0.7727037635785897,3.0,3.0,1.0,1.0,5.0,3.0,A,fibre_1crop,101-2,B4,47,0.08983740000076068,"{""untangle"": 2, ""keep_small"": 2}",polyester_101,0
+3,3,0,0.0,0.0,0.7560006662746753,3.0,0.0,0.0,1.0,2.0,2.0,A,fibre_1crop,103-1,B4,47,0.07091270000000804,"{""keep_fibre"": 1, ""untangle"": 1}",polyester_101,0
+4,4,0,0.0,0.0,0.8047747191752116,4.0,0.0,0.0,2.0,2.0,2.0,A,fibre_1crop,103-2,B4,47,0.07337889999962499,"{""watershed"": 1, ""untangle"": 2}",polyester_101,0
+5,12,7,1.0,0.0,0.7113310989593062,2.0,10.0,3.0,1.0,11.0,4.0,A,fibre_1crop,65-1,B4,47,0.13185450000037235,"{""untangle"": 3, ""watershed"": 1, ""keep_fibre"": 1, ""keep"": 1}",polyester_101,0
+6,14,8,1.0,0.0,0.6085670500460963,3.0,11.0,3.0,1.0,13.0,5.0,A,fibre_1crop,65-2,B4,47,0.12267119999978604,"{""untangle"": 2, ""keep_small"": 1, ""watershed"": 1, ""keep_fibre"": 2}",polyester_101,0
+5,12,7,3.0,0.0,0.7529083294555607,1.0,11.0,4.0,1.0,11.0,4.0,A,fibre_1crop,67-1,B4,47,0.1207392999995136,"{""untangle"": 3, ""watershed"": 1, ""keep_fibre"": 2}",polyester_101,0
+6,5,-1,1.0,1.0,0.8257575757575758,1.0,4.0,5.0,1.0,4.0,5.0,A,fibre_1crop,67-2,B4,47,0.0997455999995509,"{""watershed"": 1, ""untangle"": 1, ""keep_fibre"": 2}",polyester_101,0
+5,5,0,0.0,0.0,0.7300624846758965,5.0,0.0,0.0,3.0,2.0,2.0,A,fibre_1crop,75-1,B4,47,0.09409670000059123,"{""untangle"": 2, ""keep_fibre"": 1, ""watershed"": 1}",polyester_101,0
+5,7,2,0.0,1.0,0.6745507792367214,2.0,5.0,3.0,1.0,6.0,4.0,A,fibre_1crop,75-2,B4,47,0.1475749999999607,"{""untangle"": 3, ""keep_small"": 1, ""keep_fibre"": 1}",polyester_101,0
+5,5,0,0.0,0.0,0.8342470783309073,5.0,0.0,0.0,5.0,0.0,0.0,A,fibre_1crop,77-1,B4,47,0.058776599999873724,"{""untangle"": 3, ""keep"": 1}",polyester_101,0
+4,3,-1,0.0,0.0,0.7868016424318297,3.0,0.0,1.0,2.0,1.0,2.0,A,fibre_1crop,77-2,B4,47,0.0909430000001521,"{""untangle"": 1, ""keep_fibre"": 2}",polyester_101,0
+7,5,-2,0.0,2.0,0.7427011150664858,3.0,2.0,4.0,2.0,3.0,5.0,A,fibre_1crop,79-1,B4,47,0.12047309999979916,"{""untangle"": 2, ""watershed"": 1}",polyester_101,0
+6,6,0,0.0,0.0,0.6982486710211114,3.0,3.0,3.0,1.0,5.0,5.0,A,fibre_1crop,79-2,B4,47,0.11666630000036093,"{""untangle"": 1, ""keep_fibre"": 1}",polyester_101,0
+6,5,-1,0.0,1.0,0.5521442429916613,3.0,2.0,3.0,0.0,5.0,6.0,A,fibre_1crop,81-1,B4,47,0.12907059999997728,"{""untangle"": 1}",polyester_101,0
+5,6,1,1.0,1.0,0.8289905260638821,2.0,4.0,3.0,2.0,4.0,3.0,A,fibre_1crop,81-2,B4,47,0.10447190000013507,"{""untangle"": 2, ""keep_fibre"": 1}",polyester_101,0
+4,5,1,0.0,2.0,0.0,0.0,5.0,4.0,0.0,5.0,4.0,A,fibre_1crop,83-1,B4,47,0.07136220000029425,"{""untangle"": 2, ""keep_fibre"": 1, ""keep_small"": 1}",polyester_101,0
+2,2,0,0.0,0.0,0.7160730944027509,2.0,0.0,0.0,0.0,2.0,2.0,A,fibre_1crop,83-2,B4,47,0.05881809999937104,"{""untangle"": 1}",polyester_101,0
+5,7,2,2.0,0.0,0.7145428294878,3.0,4.0,2.0,1.0,6.0,4.0,A,fibre_1crop,85-1,B4,47,0.0925678000003245,"{""keep"": 1, ""keep_fibre"": 2, ""untangle"": 1}",polyester_101,0
+4,6,2,1.0,0.0,0.7300589811833694,3.0,3.0,1.0,1.0,5.0,3.0,A,fibre_1crop,85-2,B4,47,0.09231220000037865,"{""keep_fibre"": 1, ""untangle"": 1, ""keep_small"": 1}",polyester_101,0
+1,10,9,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_006,B4,47,0.6258858999999575,"{""keep_fibre"": 1, ""watershed"": 6, ""keep_small"": 3}",Dove_men_acrylates_copolymer_microbeads_006,0
+1,22,21,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_021,B4,47,1.1800658999991356,"{""watershed"": 14, ""keep_small"": 8}",Dove_men_acrylates_copolymer_microbeads_021,0
+1,7,6,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_023,B4,47,0.4473877000000357,"{""keep_small"": 4, ""watershed"": 2, ""untangle"": 1}",Dove_men_acrylates_copolymer_microbeads_023,0
+1,11,10,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_028,B4,47,0.34685970000009547,"{""keep_small"": 3, ""watershed"": 8}",Dove_men_acrylates_copolymer_microbeads_028,0
+1,73,72,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_035,B4,47,1.540726000000177,"{""watershed"": 30, ""keep_small"": 36, ""keep"": 2, ""keep_fibre"": 2}",Dove_men_acrylates_copolymer_microbeads_035,0
+2,44,42,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_040,B4,47,1.2956317999996827,"{""watershed"": 23, ""keep_small"": 18, ""keep"": 2, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_040,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_044,B4,47,0.4311054999998305,"{""watershed"": 8, ""keep_small"": 6}",Dove_men_acrylates_copolymer_microbeads_044,0
+1,14,13,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_047,B4,47,0.5360594000003402,"{""keep_small"": 4, ""keep_fibre"": 2, ""watershed"": 7, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_047,0
+1,28,27,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_050,B4,47,0.5083494999998948,"{""watershed"": 7, ""keep_small"": 17, ""untangle"": 2, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_050,0
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_059,B4,47,1.3564648999999918,"{""watershed"": 11, ""keep_small"": 15, ""keep_fibre"": 5}",Dove_men_acrylates_copolymer_microbeads_059,0
+1,37,36,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_060,B4,47,1.1562125000000378,"{""watershed"": 21, ""keep_small"": 14, ""untangle"": 1, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_060,0
+5,9,4,,,,,,,,,,B,fibre_1,polyester_101,B4,47,0.3044157999993331,"{""keep_small"": 3, ""untangle"": 2, ""keep_fibre"": 1, ""watershed"": 2}",polyester_101,0
+5,9,4,,,,,,,,,,B,fibre_1,polyester_103,B4,47,0.20160109999960696,"{""keep_fibre"": 4, ""watershed"": 2, ""untangle"": 1, ""keep_small"": 1}",polyester_101,0
+6,17,11,,,,,,,,,,B,fibre_1,polyester_65,B4,47,0.6173457000004419,"{""untangle"": 3, ""watershed"": 2, ""keep_small"": 3, ""keep_fibre"": 1}",polyester_101,0
+6,14,8,,,,,,,,,,B,fibre_1,polyester_67,B4,47,0.7043819999998959,"{""untangle"": 1, ""watershed"": 1, ""keep_small"": 3, ""keep_fibre"": 2}",polyester_101,0
+7,11,4,,,,,,,,,,B,fibre_1,polyester_75,B4,47,0.5928527999994913,"{""untangle"": 1, ""keep_small"": 2, ""keep_fibre"": 2, ""watershed"": 2, ""keep"": 1}",polyester_101,0
+6,8,2,,,,,,,,,,B,fibre_1,polyester_77,B4,47,0.4076941999992414,"{""untangle"": 3, ""keep_fibre"": 1, ""watershed"": 2, ""keep_small"": 1, ""keep"": 1}",polyester_101,0
+6,7,1,,,,,,,,,,B,fibre_1,polyester_79,B4,47,0.5122053999994023,"{""untangle"": 2, ""keep_fibre"": 1}",polyester_101,0
+6,7,1,,,,,,,,,,B,fibre_1,polyester_81,B4,47,0.4761404999999286,"{""untangle"": 1}",polyester_101,0
+4,5,1,,,,,,,,,,B,fibre_1,polyester_83,B4,47,0.3263745000003837,"{""untangle"": 1, ""watershed"": 1, ""keep_small"": 1}",polyester_101,0
+5,7,2,,,,,,,,,,B,fibre_1,polyester_85,B4,47,0.422185399999762,"{""keep"": 1, ""keep_fibre"": 1, ""watershed"": 1, ""keep_small"": 1, ""untangle"": 1}",polyester_101,0
+4,33,29,,,,,,,,,,B,fragment_1,Foam_No0011,B4,47,0.48437730000023294,"{""watershed"": 21, ""keep_small"": 10, ""keep_fibre"": 2}",Foam_No0011,0
+1,5,4,,,,,,,,,,B,fragment_1,Particle_2_No0003,B4,47,0.47759039999982633,"{""watershed"": 4}",Particle_2_No0003,0
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0006,B4,47,0.30236149999927875,"{""watershed"": 1}",Particle_2_No0006,0
+2,3,1,,,,,,,,,,B,fragment_1,Particle_2_No0012,B4,47,0.39091520000056335,"{""watershed"": 3}",Particle_2_No0012,0
+4,6,2,,,,,,,,,,B,fragment_1,Particle_2_No0014,B4,47,0.33331010000074457,"{""watershed"": 4, ""keep_fibre"": 1}",Particle_2_No0014,0
+4,5,1,,,,,,,,,,B,fragment_1,Particle_2_No0015,B4,47,0.343212400000084,"{""watershed"": 4, ""keep_fibre"": 1}",Particle_2_No0014,0
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0002,B4,47,0.29241799999999785,"{""watershed"": 1, ""keep"": 3}",Particle_No0002,0
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0012,B4,47,0.3549591999999393,"{""keep"": 1, ""watershed"": 3}",Particle_No0012,0
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0015,B4,47,0.6191632999998546,"{""keep_small"": 1, ""watershed"": 1, ""keep"": 1}",Particle_No0015,0
+2,6,4,,,,,,,,,,B,fragment_1,Particle_No0016,B4,47,0.3655193999993571,"{""watershed"": 2, ""keep_small"": 2, ""keep_fibre"": 1}",Particle_No0016,0
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0020,B4,47,0.866883499999858,"{""watershed"": 3, ""keep_small"": 1}",Particle_No0020,0
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0050,B4,47,0.594069099999615,"{""watershed"": 2, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0050,0
+1,5,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0061,B4,47,0.44902730000012525,"{""keep_small"": 3, ""watershed"": 2}",PS_Isopropyl_Alcohol_Suspension_0061,0
+2,5,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0067,B4,47,0.3537013000004663,"{""watershed"": 4, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0067,0
+1,3,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0068,B4,47,0.3495692999995299,"{""watershed"": 2, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0068,0
+1,17,16,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0072,B4,47,0.4668025000000853,"{""watershed"": 11, ""keep_small"": 6}",PS_Isopropyl_Alcohol_Suspension_0072,0
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0074,B4,47,0.47324140000000625,"{""watershed"": 10, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0074,0
+1,20,19,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0081,B4,47,0.6728737000003093,"{""watershed"": 7, ""keep_small"": 13}",PS_Isopropyl_Alcohol_Suspension_0081,0
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0082,B4,47,0.19091949999983626,"{""watershed"": 3, ""keep_small"": 3}",PS_Isopropyl_Alcohol_Suspension_0081,0
+2,2,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0089,B4,47,0.3297178000002532,"{""watershed"": 2}",PS_Isopropyl_Alcohol_Suspension_0089,0
+11,15,4,2.0,1.0,0.6582153434927837,6.0,9.0,5.0,1.0,14.0,10.0,A,fibre_1crop,13-1,B4,47,0.14454969999951572,"{""untangle"": 1, ""keep_fibre"": 3, ""keep_small"": 1}",polyester_13,1
+8,8,0,0.0,2.0,0.587686724650701,3.0,5.0,5.0,0.0,8.0,8.0,A,fibre_1crop,13-2,B4,47,0.10993680000046879,"{""untangle"": 1, ""watershed"": 2}",polyester_13,1
+13,7,-6,0.0,1.0,0.7890295358649789,1.0,6.0,12.0,1.0,6.0,12.0,A,fibre_1crop,13-3,B4,47,0.17978359999960958,"{""watershed"": 2, ""keep_fibre"": 3, ""keep_small"": 2}",polyester_13,1
+11,2,-9,0.0,1.0,0.5037783375314862,1.0,1.0,10.0,0.0,2.0,11.0,A,fibre_1crop,13-4,B4,47,0.15509469999960857,"{""watershed"": 2}",polyester_13,1
+7,8,1,0.0,0.0,0.6695276698845504,6.0,2.0,1.0,1.0,7.0,6.0,A,fibre_1crop,15-1,B4,47,0.14037389999975858,"{""untangle"": 1, ""keep_small"": 1, ""watershed"": 1}",polyester_13,1
+10,18,8,0.0,1.0,0.6998081375183758,3.0,15.0,7.0,0.0,18.0,10.0,A,fibre_1crop,15-2,B4,47,0.14508849999947415,"{""untangle"": 1, ""keep_fibre"": 2, ""keep_small"": 2}",polyester_13,1
+9,13,4,3.0,0.0,0.6862307640386411,5.0,8.0,4.0,0.0,13.0,9.0,A,fibre_1crop,15-3,B4,47,0.13067950000004203,"{""untangle"": 1, ""keep_small"": 1, ""watershed"": 2, ""keep_fibre"": 1}",polyester_13,1
+16,9,-7,0.0,1.0,0.0,0.0,9.0,16.0,0.0,9.0,16.0,A,fibre_1crop,15-4,B4,47,0.19034499999997934,"{""watershed"": 2, ""keep_small"": 6, ""keep_fibre"": 1}",polyester_13,1
+2,4,2,0.0,0.0,0.7340245223980928,2.0,2.0,0.0,1.0,3.0,1.0,A,fibre_1crop,17-1,B4,47,0.07785530000001017,"{""watershed"": 2, ""untangle"": 1}",polyester_13,1
+7,18,11,2.0,1.0,0.7523571055050411,2.0,16.0,5.0,1.0,17.0,6.0,A,fibre_1crop,17-2,B4,47,0.12822270000015124,"{""keep_fibre"": 2, ""watershed"": 4, ""untangle"": 1, ""keep_small"": 4}",polyester_13,1
+6,6,0,0.0,0.0,0.7278853598123698,6.0,0.0,0.0,3.0,3.0,3.0,A,fibre_1crop,17-3,B4,47,0.10814920000029815,"{""untangle"": 1, ""watershed"": 1}",polyester_13,1
+11,17,6,2.0,0.0,0.6024824531999838,5.0,12.0,6.0,0.0,17.0,11.0,A,fibre_1crop,17-4,B4,47,0.12766519999968295,"{""untangle"": 1, ""keep_fibre"": 1, ""watershed"": 1}",polyester_13,1
+9,17,8,1.0,1.0,0.6822876214155222,4.0,13.0,5.0,1.0,16.0,8.0,A,fibre_1crop,19-1,B4,47,0.13682619999963208,"{""keep_fibre"": 3, ""watershed"": 5, ""untangle"": 2, ""keep_small"": 2}",polyester_13,1
+10,4,-6,0.0,2.0,0.7415417274777764,1.0,3.0,9.0,0.0,4.0,10.0,A,fibre_1crop,19-2,B4,47,0.1276861000005738,"{""watershed"": 1, ""keep_small"": 2, ""untangle"": 1}",polyester_13,1
+12,16,4,1.0,1.0,0.7934841255929348,5.0,11.0,7.0,4.0,12.0,8.0,A,fibre_1crop,19-3,B4,47,0.15442669999993086,"{""watershed"": 1, ""keep_fibre"": 3, ""untangle"": 1}",polyester_13,1
+8,6,-2,0.0,1.0,0.8327174483634768,3.0,3.0,5.0,3.0,3.0,5.0,A,fibre_1crop,19-4,B4,47,0.084125800000038,"{""watershed"": 2, ""keep_small"": 2, ""untangle"": 1}",polyester_13,1
+12,7,-5,0.0,1.0,0.8142101777445294,2.0,5.0,10.0,2.0,5.0,10.0,A,fibre_1crop,21-1,B4,47,0.13283510000019305,"{""watershed"": 1, ""untangle"": 2, ""keep_small"": 2}",polyester_13,1
+3,6,3,0.0,0.0,0.8263009357974818,2.0,4.0,1.0,2.0,4.0,1.0,A,fibre_1crop,21-2,B4,47,0.04818879999947967,"{""watershed"": 2, ""keep_fibre"": 3, ""keep_small"": 1}",polyester_13,1
+8,8,0,0.0,0.0,0.6798081255797529,4.0,4.0,4.0,2.0,6.0,6.0,A,fibre_1crop,21-3,B4,47,0.09290970000074594,"{""watershed"": 1, ""keep_small"": 2, ""untangle"": 1}",polyester_13,1
+2,5,3,0.0,0.0,0.8390423387875184,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,21-4,B4,47,0.046780800000306044,"{""keep_fibre"": 3, ""untangle"": 1, ""keep_small"": 1}",polyester_13,1
+8,8,0,0.0,2.0,0.6708388379234694,3.0,5.0,5.0,0.0,8.0,8.0,A,fibre_1crop,23-1,B4,47,0.11226979999992182,"{""untangle"": 1, ""watershed"": 1, ""keep_small"": 1}",polyester_13,1
+2,4,2,0.0,1.0,0.5585922292299307,1.0,3.0,1.0,0.0,4.0,2.0,A,fibre_1crop,23-2,B4,47,0.06858220000049187,"{""keep_fibre"": 2, ""untangle"": 1, ""keep_small"": 1}",polyester_13,1
+11,4,-7,0.0,1.0,0.0,0.0,4.0,11.0,0.0,4.0,11.0,A,fibre_1crop,23-3,B4,47,0.14320280000083585,"{""watershed"": 1, ""keep_small"": 1, ""keep_fibre"": 2}",polyester_13,1
+3,4,1,1.0,0.0,0.6448379912467708,3.0,1.0,0.0,1.0,3.0,2.0,A,fibre_1crop,23-4,B4,47,0.09531210000022838,"{""untangle"": 1, ""keep_fibre"": 1, ""watershed"": 1}",polyester_13,1
+9,12,3,1.0,1.0,0.613478558559292,3.0,9.0,6.0,0.0,12.0,9.0,A,fibre_1crop,53-1,B4,47,0.11183049999999639,"{""untangle"": 1, ""watershed"": 2, ""keep_small"": 3}",polyester_53,1
+4,8,4,0.0,1.0,0.7289562289562289,1.0,7.0,3.0,0.0,8.0,4.0,A,fibre_1crop,53-2,B4,47,0.14400669999940874,"{""untangle"": 1, ""watershed"": 1, ""keep_small"": 4, ""keep"": 1}",polyester_53,1
+3,7,4,1.0,0.0,0.7726297790177066,3.0,4.0,0.0,2.0,5.0,1.0,A,fibre_1crop,73-1,B4,47,0.0631426999998439,"{""keep_fibre"": 1, ""keep_small"": 2, ""watershed"": 1, ""untangle"": 1}",polyester_73,1
+5,10,5,0.0,1.0,0.7665786970499645,3.0,7.0,2.0,2.0,8.0,3.0,A,fibre_1crop,73-2,B4,47,0.07074150000062218,"{""keep_fibre"": 1, ""keep_small"": 5, ""untangle"": 2}",polyester_73,1
+4,6,2,0.0,0.0,0.7686182810725788,4.0,2.0,0.0,2.0,4.0,2.0,A,fibre_1crop,99-1,B4,47,0.05547309999928984,"{""keep_small"": 1, ""keep_fibre"": 1, ""watershed"": 2, ""untangle"": 1}",polyester_73,1
+2,28,26,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_003,B4,47,1.05068349999965,"{""untangle"": 1, ""watershed"": 12, ""keep_small"": 13, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_003,1
+2,25,23,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_007,B4,47,1.0001679999995758,"{""keep_fibre"": 1, ""keep_small"": 12, ""watershed"": 12}",Dove_men_acrylates_copolymer_microbeads_007,1
+2,54,52,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_012,B4,47,1.276955000000271,"{""watershed"": 28, ""keep_small"": 26}",Dove_men_acrylates_copolymer_microbeads_012,1
+1,42,41,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_016,B4,47,1.035711600000468,"{""watershed"": 23, ""keep_small"": 17, ""untangle"": 1, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_016,1
+4,22,18,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_019,B4,47,0.5011298999997962,"{""watershed"": 11, ""untangle"": 1, ""keep_small"": 9, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_019,1
+1,27,26,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_037,B4,47,0.4624055000003864,"{""watershed"": 11, ""keep_small"": 13, ""keep_fibre"": 2, ""untangle"": 1}",Dove_men_acrylates_copolymer_microbeads_037,1
+2,27,25,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_042,B4,47,0.88255719999961,"{""watershed"": 11, ""keep_fibre"": 1, ""keep_small"": 15}",Dove_men_acrylates_copolymer_microbeads_042,1
+1,7,6,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_049,B4,47,0.5449381999997058,"{""watershed"": 2, ""keep_fibre"": 1, ""keep_small"": 3}",Dove_men_acrylates_copolymer_microbeads_049,1
+2,16,14,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_053,B4,47,0.3205964999997377,"{""watershed"": 6, ""keep_small"": 7, ""keep"": 1, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_053,1
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_055,B4,47,0.385160700000597,"{""keep"": 1, ""watershed"": 1}",Dove_men_acrylates_copolymer_microbeads_055,1
+9,45,36,,,,,,,,,,B,fibre_1,polyester_53,B4,47,0.8161084000003029,"{""untangle"": 2, ""watershed"": 18, ""keep_small"": 16, ""keep_fibre"": 2, ""keep"": 2}",polyester_53,1
+6,15,9,,,,,,,,,,B,fibre_1,polyester_73,B4,47,0.5505669000003763,"{""keep_small"": 2, ""untangle"": 3, ""watershed"": 4, ""keep"": 1, ""keep_fibre"": 1}",polyester_73,1
+4,15,11,,,,,,,,,,B,fibre_1,polyester_99,B4,47,0.2266405999998824,"{""keep_small"": 4, ""watershed"": 4, ""untangle"": 2, ""keep"": 3}",polyester_73,1
+4,5,1,,,,,,,,,,B,fragment_1,Foam_No0009,B4,47,0.4478963000001386,"{""watershed"": 5}",Foam_No0009,1
+3,4,1,,,,,,,,,,B,fragment_1,Particle_2_No0007,B4,47,0.3138287000001583,"{""watershed"": 4}",Particle_2_No0007,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0008,B4,47,0.42970510000031936,"{""watershed"": 1, ""keep_small"": 2}",Particle_2_No0008,1
+2,9,7,,,,,,,,,,B,fragment_1,Particle_2_No0009,B4,47,0.4751648000001296,"{""keep_small"": 6, ""watershed"": 2, ""keep"": 1}",Particle_2_No0009,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0010,B4,47,0.378668800000014,"{""keep_small"": 1, ""watershed"": 1}",Particle_2_No0010,1
+2,4,2,,,,,,,,,,B,fragment_1,Particle_2_No0013,B4,47,0.4951409999994212,"{""watershed"": 2, ""keep_small"": 2}",Particle_2_No0013,1
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0003,B4,47,0.2813212000000931,"{""watershed"": 2, ""keep_small"": 1}",Particle_No0003,1
+1,7,6,,,,,,,,,,B,fragment_1,Particle_No0009,B4,47,0.445916099999522,"{""watershed"": 4, ""keep"": 1, ""keep_small"": 1}",Particle_No0009,1
+1,6,5,,,,,,,,,,B,fragment_1,Particle_No0011,B4,47,0.2782130000005054,"{""watershed"": 2, ""keep_small"": 2}",Particle_No0003,1
+4,7,3,,,,,,,,,,B,fragment_1,Particle_No0017,B4,47,0.380252300000393,"{""watershed"": 5, ""keep"": 1, ""keep_small"": 1}",Particle_No0017,1
+1,1,0,,,,,,,,,,B,fragment_1,Particle_No0024,B4,47,0.2790631999996549,"{""watershed"": 1}",Particle_No0024,1
+2,4,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0057,B4,47,0.44206579999990936,"{""watershed"": 2, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0057,1
+1,4,3,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0062,B4,47,0.2758028000007471,"{""watershed"": 4}",PS_Isopropyl_Alcohol_Suspension_0062,1
+2,53,51,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0063,B4,47,1.3341187999994872,"{""watershed"": 18, ""keep_small"": 29, ""keep_fibre"": 1, ""untangle"": 1}",PS_Isopropyl_Alcohol_Suspension_0063,1
+2,65,63,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0064,B4,47,0.9531993999999031,"{""watershed"": 32, ""keep_small"": 31, ""keep_fibre"": 1}",PS_Isopropyl_Alcohol_Suspension_0064,1
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0065,B4,47,0.4700023000004876,"{""watershed"": 8, ""keep_small"": 5, ""keep"": 1}",PS_Isopropyl_Alcohol_Suspension_0065,1
+2,6,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0073,B4,47,0.6340006000000358,"{""watershed"": 4, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0073,1
+2,13,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0088,B4,47,0.7027421000002505,"{""keep_fibre"": 2, ""watershed"": 7, ""keep_small"": 4}",PS_Isopropyl_Alcohol_Suspension_0088,1
+2,30,28,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0091,B4,47,0.5438060999995287,"{""watershed"": 14, ""keep_small"": 14}",PS_Isopropyl_Alcohol_Suspension_0091,1
+3,2,-1,0.0,0.0,0.7216100226576037,2.0,0.0,1.0,1.0,1.0,2.0,A,fibre_1crop,105-1,B4,47,0.04256540000005771,"{""watershed"": 1, ""keep_fibre"": 1}",polyester_105,2
+3,3,0,0.0,0.0,0.7876104466979384,3.0,0.0,0.0,2.0,1.0,1.0,A,fibre_1crop,107-1,B4,47,0.06284950000008394,"{""watershed"": 1, ""keep_fibre"": 2}",polyester_105,2
+5,3,-2,0.0,1.0,0.8784218201455412,2.0,1.0,3.0,2.0,1.0,3.0,A,fibre_1crop,107-2,B4,47,0.06648680000034801,"{""keep_fibre"": 3}",polyester_105,2
+6,5,-1,0.0,1.0,0.7943973556038647,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,109-1,B4,47,0.12191440000060538,"{""keep_fibre"": 2, ""untangle"": 1}",polyester_105,2
+7,7,0,0.0,0.0,0.7360419923708754,4.0,3.0,3.0,1.0,6.0,6.0,A,fibre_1crop,109-2,B4,47,0.09633819999999105,"{""keep_fibre"": 1, ""untangle"": 2, ""watershed"": 1}",polyester_105,2
+5,5,0,0.0,1.0,0.7757591584676822,2.0,3.0,3.0,1.0,4.0,4.0,A,fibre_1crop,111-1,B4,47,0.09288870000000315,"{""untangle"": 2, ""keep_small"": 1}",polyester_105,2
+4,3,-1,0.0,1.0,0.6883863305275741,2.0,1.0,2.0,0.0,3.0,4.0,A,fibre_1crop,111-2,B4,47,0.05031050000070536,"{""untangle"": 1, ""keep_fibre"": 2}",polyester_105,2
+3,2,-1,0.0,1.0,0.5965435041716329,1.0,1.0,2.0,0.0,2.0,3.0,A,fibre_1crop,113-1,B4,47,0.052757800000108546,"{""watershed"": 1, ""untangle"": 1}",polyester_105,2
+8,11,3,0.0,1.0,0.6333936263274317,4.0,7.0,4.0,1.0,10.0,7.0,A,fibre_1crop,55-1,B4,47,0.13006740000037098,"{""watershed"": 3, ""untangle"": 1, ""keep_fibre"": 2, ""keep_small"": 4}",polyester_55,2
+6,12,6,0.0,0.0,0.6288554372660822,3.0,9.0,3.0,0.0,12.0,6.0,A,fibre_1crop,55-2,B4,47,0.14198379999925237,"{""keep_fibre"": 1, ""watershed"": 4, ""untangle"": 1, ""keep_small"": 5}",polyester_55,2
+9,12,3,0.0,0.0,0.7430167597765364,1.0,11.0,8.0,0.0,12.0,9.0,A,fibre_1crop,57-1,B4,47,0.112199099999998,"{""watershed"": 2, ""untangle"": 1, ""keep_small"": 3, ""keep_fibre"": 1}",polyester_55,2
+12,8,-4,0.0,2.0,0.6553515047363204,4.0,4.0,8.0,1.0,7.0,11.0,A,fibre_1crop,57-2,B4,47,0.12194980000003852,"{""watershed"": 1, ""untangle"": 2, ""keep_fibre"": 2, ""keep_small"": 1}",polyester_55,2
+9,13,4,0.0,1.0,0.6955643612030631,3.0,10.0,6.0,1.0,12.0,8.0,A,fibre_1crop,59-1,B4,47,0.12331369999992603,"{""watershed"": 2, ""keep_fibre"": 4, ""keep_small"": 4, ""untangle"": 1}",polyester_55,2
+10,12,2,0.0,1.0,0.6132345652184655,3.0,9.0,7.0,0.0,12.0,10.0,A,fibre_1crop,59-2,B4,47,0.12299399999938032,"{""watershed"": 3, ""untangle"": 1, ""keep_small"": 3, ""keep_fibre"": 2}",polyester_55,2
+6,10,4,0.0,1.0,0.7660913005235173,2.0,8.0,4.0,2.0,8.0,4.0,A,fibre_1crop,61-1,B4,47,0.09775820000049862,"{""watershed"": 3, ""keep_small"": 2, ""untangle"": 1, ""keep_fibre"": 1}",polyester_55,2
+9,11,2,0.0,2.0,0.6951991587781885,2.0,9.0,7.0,0.0,11.0,9.0,A,fibre_1crop,61-2,B4,47,0.1287067000002935,"{""watershed"": 3, ""keep_small"": 3, ""untangle"": 1, ""keep_fibre"": 1}",polyester_55,2
+2,4,2,0.0,0.0,0.8504655833485485,1.0,3.0,1.0,1.0,3.0,1.0,A,fibre_1crop,63-1,B4,47,0.046185500000319735,"{""keep_fibre"": 1, ""watershed"": 1, ""keep_small"": 2}",polyester_55,2
+5,10,5,0.0,1.0,0.7080467004555677,3.0,7.0,2.0,1.0,9.0,4.0,A,fibre_1crop,63-2,B4,47,0.08199909999984811,"{""watershed"": 3, ""keep_small"": 2, ""untangle"": 1, ""keep_fibre"": 1}",polyester_55,2
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_029,B4,47,0.7827833999999712,"{""watershed"": 14, ""keep_small"": 13, ""untangle"": 1}",Dove_men_acrylates_copolymer_microbeads_029,2
+1,21,20,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_030,B4,47,0.7353065999996033,"{""watershed"": 9, ""keep_small"": 11}",Dove_men_acrylates_copolymer_microbeads_030,2
+1,30,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_034,B4,47,0.5566708999995171,"{""watershed"": 15, ""keep_small"": 13, ""untangle"": 2}",Dove_men_acrylates_copolymer_microbeads_034,2
+1,8,7,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_043,B4,47,0.3577581999998074,"{""watershed"": 5, ""keep_small"": 3}",Dove_men_acrylates_copolymer_microbeads_043,2
+2,10,8,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_048,B4,47,0.43282729999918956,"{""keep_small"": 2, ""watershed"": 3, ""keep"": 1, ""keep_fibre"": 2, ""untangle"": 1}",Dove_men_acrylates_copolymer_microbeads_048,2
+1,40,39,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_052,B4,47,0.7507885000004535,"{""watershed"": 23, ""keep_small"": 14, ""untangle"": 2, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_052,2
+1,3,2,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_054,B4,47,0.4368991000001188,"{""keep"": 1, ""watershed"": 2}",Dove_men_acrylates_copolymer_microbeads_054,2
+2,26,24,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_061,B4,47,1.7582757000000129,"{""keep_small"": 17, ""watershed"": 8}",Dove_men_acrylates_copolymer_microbeads_061,2
+1,29,28,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_062,B4,47,0.9040086000004521,"{""watershed"": 15, ""keep_small"": 14}",Dove_men_acrylates_copolymer_microbeads_062,2
+2,31,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_063,B4,47,0.5942168000001402,"{""keep_small"": 14, ""watershed"": 9, ""keep_fibre"": 4, ""untangle"": 1, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_063,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_105,B4,47,0.20548719999987952,"{""watershed"": 2, ""keep_small"": 1, ""keep_fibre"": 1}",polyester_105,2
+6,5,-1,,,,,,,,,,B,fibre_1,polyester_107,B4,47,0.22830859999976383,"{""watershed"": 3, ""keep_fibre"": 2}",polyester_105,2
+7,9,2,,,,,,,,,,B,fibre_1,polyester_109,B4,47,0.5814407999996547,"{""keep_fibre"": 1, ""keep"": 1, ""untangle"": 1, ""watershed"": 2, ""keep_small"": 3}",polyester_105,2
+5,9,4,,,,,,,,,,B,fibre_1,polyester_111,B4,47,0.3528113000002122,"{""keep"": 1, ""untangle"": 1, ""watershed"": 2, ""keep_small"": 3, ""keep_fibre"": 1}",polyester_105,2
+3,4,1,,,,,,,,,,B,fibre_1,polyester_113,B4,47,0.261007599999175,"{""watershed"": 1, ""keep"": 1, ""keep_fibre"": 1, ""keep_small"": 1}",polyester_105,2
+9,30,21,,,,,,,,,,B,fibre_1,polyester_55,B4,47,0.7453901000008045,"{""keep_fibre"": 3, ""keep_small"": 10, ""untangle"": 2, ""watershed"": 12}",polyester_55,2
+10,22,12,,,,,,,,,,B,fibre_1,polyester_57,B4,47,0.45821579999937967,"{""watershed"": 6, ""untangle"": 2, ""keep_fibre"": 2, ""keep_small"": 3, ""keep"": 1}",polyester_55,2
+12,25,13,,,,,,,,,,B,fibre_1,polyester_59,B4,47,0.5604712000003929,"{""untangle"": 1, ""keep_fibre"": 2, ""keep_small"": 5, ""watershed"": 5}",polyester_55,2
+9,15,6,,,,,,,,,,B,fibre_1,polyester_61,B4,47,0.5188043000007383,"{""untangle"": 2, ""watershed"": 4, ""keep_fibre"": 2, ""keep_small"": 1}",polyester_55,2
+6,10,4,,,,,,,,,,B,fibre_1,polyester_63,B4,47,0.2884675999994215,"{""keep"": 1, ""watershed"": 2, ""keep_small"": 1, ""untangle"": 1, ""keep_fibre"": 2}",polyester_55,2
+8,12,4,,,,,,,,,,B,fragment_1,Foam_No0006,B4,47,0.4663608999999269,"{""watershed"": 9, ""keep_small"": 2}",Foam_No0006,2
+1,3,2,,,,,,,,,,B,fragment_1,Foam_No0008,B4,47,0.5764721999994435,"{""watershed"": 2, ""keep_small"": 1}",Foam_No0008,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_2_No0001,B4,47,0.601308400000562,"{""watershed"": 1}",Particle_2_No0001,2
+2,8,6,,,,,,,,,,B,fragment_1,Particle_No0001,B4,47,0.5049017999999705,"{""keep_small"": 2, ""watershed"": 6}",Particle_No0001,2
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0004,B4,47,0.5969821999997293,"{""keep_small"": 3, ""watershed"": 1}",Particle_No0004,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0006,B4,47,0.4980462000003172,"{""watershed"": 1, ""keep_small"": 1}",Particle_No0006,2
+1,5,4,,,,,,,,,,B,fragment_1,Particle_No0013,B4,47,0.37967099999968923,"{""watershed"": 4}",Particle_No0013,2
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0018,B4,47,0.4340284999998403,"{""watershed"": 2}",Particle_No0018,2
+1,1,0,,,,,,,,,,B,fragment_1,Particle_No0022,B4,47,0.32082439999976486,"{""watershed"": 1}",Particle_No0022,2
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0025,B4,47,0.2813765999999305,"{""watershed"": 1, ""keep"": 1}",Particle_No0025,2
+4,5,1,,,,,,,,,,B,fragment_1,Particle_No0026,B4,47,0.2654438999998092,"{""watershed"": 4, ""keep"": 1}",Particle_No0026,2
+2,3,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0053,B4,47,0.5394176999998308,"{""watershed"": 3}",PS_Isopropyl_Alcohol_Suspension_0053,2
+1,2,1,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0055,B4,47,0.2749959000002491,"{""watershed"": 2}",PS_Isopropyl_Alcohol_Suspension_0055,2
+1,12,11,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0058,B4,47,0.4092629000006127,"{""keep_small"": 6, ""watershed"": 6}",PS_Isopropyl_Alcohol_Suspension_0058,2
+3,7,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0060,B4,47,0.4760052999999971,"{""watershed"": 6, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0060,2
+2,2,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0071,B4,47,0.37360459999945306,"{""watershed"": 2}",PS_Isopropyl_Alcohol_Suspension_0071,2
+1,13,12,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0077,B4,47,0.3531548000000839,"{""watershed"": 4, ""keep_small"": 8}",PS_Isopropyl_Alcohol_Suspension_0077,2
+2,9,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0092,B4,47,0.26268640000034793,"{""watershed"": 6, ""keep_small"": 3}",PS_Isopropyl_Alcohol_Suspension_0092,2
+1,7,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0093,B4,47,0.3849179999997432,"{""watershed"": 5, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0093,2
+2,2,0,0.0,0.0,0.7970644212519306,2.0,0.0,0.0,2.0,0.0,0.0,A,fibre_1crop,115-1,B4,47,0.07971730000008392,"{""untangle"": 1}",polyester_115,3
+3,3,0,0.0,0.0,0.8356308638246361,2.0,1.0,1.0,2.0,1.0,1.0,A,fibre_1crop,115-2,B4,47,0.05117990000053396,"{""keep_fibre"": 1, ""keep_small"": 1, ""watershed"": 1}",polyester_115,3
+4,5,1,1.0,0.0,0.7022332190070367,3.0,2.0,1.0,1.0,4.0,3.0,A,fibre_1crop,117-1,B4,47,0.065182399999685,"{""keep_fibre"": 1, ""watershed"": 1, ""untangle"": 1, ""keep"": 1}",polyester_115,3
+2,4,2,1.0,0.0,0.6708151993331328,2.0,2.0,0.0,1.0,3.0,1.0,A,fibre_1crop,117-2,B4,47,0.07634479999978794,"{""keep_fibre"": 1, ""untangle"": 1, ""keep_small"": 1}",polyester_115,3
+5,6,1,0.0,1.0,0.8732121468329458,2.0,4.0,3.0,2.0,4.0,3.0,A,fibre_1crop,119-1,B4,47,0.0755275999999867,"{""keep_fibre"": 1, ""untangle"": 1, ""watershed"": 1}",polyester_115,3
+6,5,-1,0.0,1.0,0.8014863276463761,3.0,2.0,3.0,2.0,3.0,4.0,A,fibre_1crop,119-2,B4,47,0.0723348999999871,"{""keep_fibre"": 3, ""watershed"": 2}",polyester_115,3
+3,4,1,0.0,0.0,0.6648451812528374,2.0,2.0,1.0,0.0,4.0,3.0,A,fibre_1crop,121-1,B4,47,0.05797729999994772,"{""keep_small"": 1, ""watershed"": 1, ""untangle"": 1}",polyester_115,3
+4,6,2,0.0,1.0,0.7772251308900524,1.0,5.0,3.0,1.0,5.0,3.0,A,fibre_1crop,121-2,B4,47,0.08858430000054796,"{""untangle"": 1, ""watershed"": 1, ""keep"": 1}",polyester_115,3
+2,3,1,0.0,0.0,0.8283077901613236,2.0,1.0,0.0,2.0,1.0,0.0,A,fibre_1crop,123-1,B4,47,0.04612100000031205,"{""keep_fibre"": 1, ""watershed"": 1, ""untangle"": 1}",polyester_115,3
+8,12,4,0.0,1.0,0.680554858936665,2.0,10.0,6.0,1.0,11.0,7.0,A,fibre_1crop,127-1,B4,47,0.11626940000041941,"{""untangle"": 2, ""keep_fibre"": 2, ""watershed"": 2, ""keep_small"": 2}",polyester_127,3
+8,12,4,1.0,1.0,0.7309437334997565,3.0,9.0,5.0,2.0,10.0,6.0,A,fibre_1crop,127-2,B4,47,0.07632809999995516,"{""watershed"": 3, ""untangle"": 2, ""keep_fibre"": 3, ""keep_small"": 3}",polyester_127,3
+6,9,3,0.0,0.0,0.6699095022624434,1.0,8.0,5.0,0.0,9.0,6.0,A,fibre_1crop,69-1,B4,47,0.1333085000005667,"{""keep_fibre"": 2, ""keep_small"": 4, ""watershed"": 2, ""untangle"": 1}",polyester_69,3
+8,11,3,0.0,0.0,0.7196263464449367,3.0,8.0,5.0,2.0,9.0,6.0,A,fibre_1crop,69-2,B4,47,0.13310189999992872,"{""untangle"": 2, ""keep_small"": 5, ""watershed"": 1, ""keep"": 1}",polyester_69,3
+5,7,2,0.0,1.0,0.7734647994331485,2.0,5.0,3.0,1.0,6.0,4.0,A,fibre_1crop,71-1,B4,47,0.07454039999993256,"{""keep_fibre"": 3, ""keep_small"": 1, ""untangle"": 1}",polyester_69,3
+7,7,0,0.0,1.0,0.6562050790608529,1.0,6.0,6.0,0.0,7.0,7.0,A,fibre_1crop,71-2,B4,47,0.10510359999989305,"{""keep_fibre"": 2, ""watershed"": 2, ""untangle"": 2, ""keep_small"": 1}",polyester_69,3
+8,5,-3,0.0,1.0,0.699472684361683,3.0,2.0,5.0,1.0,4.0,7.0,A,fibre_1crop,87-1,B4,47,0.07854950000000827,"{""keep_fibre"": 1, ""watershed"": 3, ""keep_small"": 1}",polyester_69,3
+7,7,0,0.0,1.0,0.6982305728292363,4.0,3.0,3.0,1.0,6.0,6.0,A,fibre_1crop,87-2,B4,47,0.07297079999989364,"{""keep_fibre"": 2, ""watershed"": 2, ""untangle"": 1, ""keep_small"": 1}",polyester_69,3
+1,30,29,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_002,B4,47,0.6020171999998638,"{""keep_small"": 13, ""watershed"": 14, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_002,3
+1,48,47,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_004,B4,47,0.9082813000004535,"{""watershed"": 19, ""keep_fibre"": 2, ""keep_small"": 27}",Dove_men_acrylates_copolymer_microbeads_004,3
+2,95,93,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_018,B4,47,0.773802099999557,"{""keep"": 1, ""watershed"": 41, ""untangle"": 2, ""keep_fibre"": 4, ""keep_small"": 47}",Dove_men_acrylates_copolymer_microbeads_018,3
+2,169,167,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_041,B4,47,1.1802490000000034,"{""watershed"": 62, ""keep_small"": 102, ""untangle"": 3, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_041,3
+1,5,4,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_045,B4,47,0.4905695999996169,"{""watershed"": 2, ""keep_small"": 2, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_045,3
+1,2,1,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_046,B4,47,0.37744999999995343,"{""keep"": 2}",Dove_men_acrylates_copolymer_microbeads_046,3
+4,27,23,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_051,B4,47,0.6025938000002498,"{""keep_small"": 13, ""watershed"": 12, ""keep_fibre"": 1}",Dove_men_acrylates_copolymer_microbeads_051,3
+1,54,53,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_056,B4,47,0.8265995000001567,"{""keep_small"": 23, ""keep_fibre"": 3, ""untangle"": 2, ""watershed"": 23}",Dove_men_acrylates_copolymer_microbeads_056,3
+1,38,37,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_058,B4,47,1.602461200000107,"{""watershed"": 18, ""keep_small"": 18, ""keep_fibre"": 2}",Dove_men_acrylates_copolymer_microbeads_058,3
+1,13,12,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_064,B4,47,0.43911600000046747,"{""watershed"": 3, ""keep"": 1, ""keep_small"": 5, ""keep_fibre"": 4}",Dove_men_acrylates_copolymer_microbeads_064,3
+3,5,2,,,,,,,,,,B,fibre_1,polyester_115,B4,47,0.4136836999996376,"{""watershed"": 1, ""untangle"": 1, ""keep_fibre"": 1}",polyester_115,3
+3,7,4,,,,,,,,,,B,fibre_1,polyester_117,B4,47,0.580095600000277,"{""untangle"": 1, ""keep"": 2, ""watershed"": 2, ""keep_small"": 1}",polyester_115,3
+6,11,5,,,,,,,,,,B,fibre_1,polyester_119,B4,47,0.35592089999954624,"{""keep_fibre"": 2, ""untangle"": 1, ""keep"": 1, ""watershed"": 3}",polyester_115,3
+4,9,5,,,,,,,,,,B,fibre_1,polyester_121,B4,47,0.39723460000004707,"{""untangle"": 1, ""watershed"": 4}",polyester_115,3
+2,4,2,,,,,,,,,,B,fibre_1,polyester_123,B4,47,0.19839580000007118,"{""untangle"": 1, ""watershed"": 2, ""keep_fibre"": 1}",polyester_115,3
+9,23,14,,,,,,,,,,B,fibre_1,polyester_127,B4,47,0.619255599999633,"{""untangle"": 3, ""watershed"": 5, ""keep"": 1, ""keep_small"": 3, ""keep_fibre"": 4}",polyester_127,3
+9,15,6,,,,,,,,,,B,fibre_1,polyester_69,B4,47,0.7705406000004587,"{""keep_fibre"": 3, ""untangle"": 4, ""watershed"": 3, ""keep_small"": 3}",polyester_69,3
+8,24,16,,,,,,,,,,B,fibre_1,polyester_71,B4,47,0.45330180000019027,"{""keep_fibre"": 3, ""untangle"": 3, ""watershed"": 4, ""keep_small"": 7, ""keep"": 1}",polyester_69,3
+9,11,2,,,,,,,,,,B,fibre_1,polyester_87,B4,47,0.329121199999463,"{""keep_fibre"": 2, ""untangle"": 5, ""keep_small"": 2}",polyester_69,3
+1,13,12,,,,,,,,,,B,fragment_1,Foam_No0001,B4,47,0.7346574000002875,"{""watershed"": 8, ""keep_small"": 4}",Foam_No0001,3
+1,7,6,,,,,,,,,,B,fragment_1,Foam_No0002,B4,47,0.5548643000001903,"{""watershed"": 4, ""keep_small"": 3}",Foam_No0002,3
+1,18,17,,,,,,,,,,B,fragment_1,Foam_No0010,B4,47,0.5226499000000331,"{""keep_small"": 8, ""watershed"": 10}",Foam_No0010,3
+1,3,2,,,,,,,,,,B,fragment_1,Particle_2_No0002,B4,47,0.47269789999973,"{""watershed"": 1, ""keep_small"": 2}",Particle_2_No0002,3
+2,2,0,,,,,,,,,,B,fragment_1,Particle_2_No0005,B4,47,0.5858907000001636,"{""watershed"": 2}",Particle_2_No0005,3
+2,6,4,,,,,,,,,,B,fragment_1,Particle_2_No0011,B4,47,0.2797199000006003,"{""watershed"": 2, ""keep_small"": 1, ""keep"": 2}",Particle_2_No0011,3
+1,2,1,,,,,,,,,,B,fragment_1,Particle_No0010,B4,47,0.35754390000056446,"{""watershed"": 1, ""keep_small"": 1}",Particle_No0010,3
+2,8,6,,,,,,,,,,B,fragment_1,Particle_No0014,B4,47,0.49034219999975903,"{""keep_small"": 4, ""watershed"": 4}",Particle_No0014,3
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0019,B4,47,0.5754126000001634,"{""watershed"": 1, ""keep_small"": 7}",Particle_No0019,3
+1,4,3,,,,,,,,,,B,fragment_1,Particle_No0027,B4,47,0.5359373000001142,"{""keep"": 1, ""watershed"": 2}",Particle_No0027,3
+3,5,2,,,,,,,,,,B,fragment_1,Particle_No0028,B4,47,0.2545332999998209,"{""watershed"": 4, ""keep_small"": 1}",Particle_No0028,3
+1,3,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0051,B4,47,0.4644292000002679,"{""watershed"": 2, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0051,3
+1,5,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0056,B4,47,0.23022330000003421,"{""watershed"": 3, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0056,3
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0059,B4,47,0.7182026000000405,"{""watershed"": 3, ""keep_small"": 3}",PS_Isopropyl_Alcohol_Suspension_0059,3
+2,41,39,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0069,B4,47,1.1524791000001642,"{""watershed"": 13, ""keep"": 1, ""keep_small"": 27}",PS_Isopropyl_Alcohol_Suspension_0069,3
+1,8,7,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0078,B4,47,0.4715075000003708,"{""watershed"": 4, ""keep_small"": 4}",PS_Isopropyl_Alcohol_Suspension_0078,3
+1,14,13,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0079,B4,47,0.43225450000045385,"{""watershed"": 9, ""keep_small"": 4, ""untangle"": 1}",PS_Isopropyl_Alcohol_Suspension_0079,3
+1,39,38,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0084,B4,47,0.5814514999992753,"{""watershed"": 17, ""keep_small"": 22}",PS_Isopropyl_Alcohol_Suspension_0084,3
+1,10,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0087,B4,47,0.5412941999993564,"{""watershed"": 3, ""keep_small"": 4, ""keep_fibre"": 2, ""untangle"": 1}",PS_Isopropyl_Alcohol_Suspension_0087,3
+3,11,8,2.0,0.0,0.7249728387397175,1.0,10.0,2.0,0.0,11.0,3.0,A,fibre_1crop,125-1,B4,47,0.09912759999951959,"{""keep_fibre"": 5, ""untangle"": 2, ""keep_small"": 2, ""watershed"": 1}",polyester_125,4
+5,9,4,0.0,0.0,0.7175596352592829,4.0,5.0,1.0,2.0,7.0,3.0,A,fibre_1crop,125-2,B4,47,0.11244410000017524,"{""watershed"": 2, ""untangle"": 5}",polyester_125,4
+8,10,2,0.0,2.0,0.6980849582240393,4.0,6.0,4.0,1.0,9.0,7.0,A,fibre_1crop,129-1,B4,47,0.1309744000000137,"{""untangle"": 3, ""keep_fibre"": 2, ""watershed"": 1, ""keep"": 1}",polyester_129,4
+4,11,7,1.0,0.0,0.6327214380971545,2.0,9.0,2.0,0.0,11.0,4.0,A,fibre_1crop,129-2,B4,47,0.08853799999997136,"{""untangle"": 4, ""watershed"": 1, ""keep_fibre"": 1, ""keep_small"": 2}",polyester_129,4
+6,12,6,2.0,0.0,0.5617759491103774,3.0,9.0,3.0,0.0,12.0,6.0,A,fibre_1crop,131-1,B4,47,0.08370240000022022,"{""keep_fibre"": 4, ""untangle"": 2, ""keep_small"": 3, ""watershed"": 1}",polyester_129,4
+6,11,5,1.0,0.0,0.670559723938009,3.0,8.0,3.0,1.0,10.0,5.0,A,fibre_1crop,131-2,B4,47,0.07338609999987966,"{""keep_fibre"": 2, ""untangle"": 3, ""watershed"": 3}",polyester_129,4
+6,6,0,1.0,1.0,0.5664086722292841,2.0,4.0,4.0,0.0,6.0,6.0,A,fibre_1crop,51-1,B4,47,0.13156250000065484,"{""untangle"": 2, ""watershed"": 1}",polyester_51,4
+5,9,4,0.0,0.0,0.682611328860106,3.0,6.0,2.0,0.0,9.0,5.0,A,fibre_1crop,51-2,B4,47,0.10590550000051735,"{""watershed"": 6, ""keep_fibre"": 1, ""keep_small"": 2}",polyester_51,4
+7,8,1,0.0,1.0,0.7462943152410859,2.0,6.0,5.0,1.0,7.0,6.0,A,fibre_1crop,89-1,B4,47,0.09343269999953918,"{""keep_fibre"": 2, ""keep"": 1, ""untangle"": 1, ""watershed"": 3}",polyester_89,4
+6,5,-1,0.0,1.0,0.772970745776679,1.0,4.0,5.0,1.0,4.0,5.0,A,fibre_1crop,89-2,B4,47,0.09896350000053644,"{""untangle"": 2, ""watershed"": 1}",polyester_89,4
+6,9,3,0.0,0.0,0.8605690512884167,3.0,6.0,3.0,3.0,6.0,3.0,A,fibre_1crop,91-1,B4,47,0.06910860000061803,"{""watershed"": 3, ""untangle"": 1, ""keep_fibre"": 3, ""keep_small"": 2}",polyester_89,4
+8,10,2,0.0,1.0,0.7119352651374679,4.0,6.0,4.0,2.0,8.0,6.0,A,fibre_1crop,91-2,B4,47,0.07425960000000487,"{""watershed"": 3, ""keep_fibre"": 3, ""keep_small"": 2, ""untangle"": 1}",polyester_89,4
+2,5,3,0.0,0.0,0.8514482564584728,2.0,3.0,0.0,2.0,3.0,0.0,A,fibre_1crop,93-1,B4,47,0.07418430000052467,"{""watershed"": 3, ""untangle"": 1, ""keep_fibre"": 1}",polyester_89,4
+6,6,0,0.0,0.0,0.7780920841040944,3.0,3.0,3.0,2.0,4.0,4.0,A,fibre_1crop,93-2,B4,47,0.06325580000066111,"{""watershed"": 4, ""untangle"": 1, ""keep"": 1}",polyester_89,4
+2,9,7,0.0,0.0,0.7501711910002445,2.0,7.0,0.0,1.0,8.0,1.0,A,fibre_1crop,95-1,B4,47,0.0753512999999657,"{""untangle"": 2, ""watershed"": 4, ""keep_small"": 1}",polyester_89,4
+2,7,5,0.0,0.0,0.7686423880722644,2.0,5.0,0.0,1.0,6.0,1.0,A,fibre_1crop,95-2,B4,47,0.07131980000031035,"{""untangle"": 1, ""watershed"": 4, ""keep_fibre"": 1}",polyester_89,4
+3,6,3,0.0,0.0,0.7175727328609507,3.0,3.0,0.0,1.0,5.0,2.0,A,fibre_1crop,97-1,B4,47,0.05359910000061063,"{""untangle"": 1, ""watershed"": 2, ""keep_small"": 1, ""keep_fibre"": 1}",polyester_89,4
+1,31,30,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_008,B4,47,1.1809344000002966,"{""watershed"": 12, ""keep_fibre"": 1, ""keep_small"": 17}",Dove_men_acrylates_copolymer_microbeads_008,4
+1,106,105,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_009,B4,47,0.8531339999999545,"{""watershed"": 54, ""keep_small"": 51}",Dove_men_acrylates_copolymer_microbeads_009,4
+2,77,75,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_015,B4,47,0.9102996999999959,"{""watershed"": 40, ""keep_small"": 37}",Dove_men_acrylates_copolymer_microbeads_015,4
+1,3,2,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_022,B4,47,0.47224180000011984,"{""keep"": 1, ""watershed"": 2}",Dove_men_acrylates_copolymer_microbeads_022,4
+1,16,15,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_025,B4,47,0.5610735000000204,"{""keep_small"": 7, ""watershed"": 9}",Dove_men_acrylates_copolymer_microbeads_025,4
+1,23,22,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_027,B4,47,0.4957358999999997,"{""watershed"": 11, ""keep_small"": 12}",Dove_men_acrylates_copolymer_microbeads_027,4
+1,6,5,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_031,B4,47,0.5876635000004171,"{""watershed"": 3, ""keep_small"": 3}",Dove_men_acrylates_copolymer_microbeads_031,4
+1,82,81,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_036,B4,47,1.3160413000005065,"{""watershed"": 34, ""keep_small"": 47, ""keep"": 1}",Dove_men_acrylates_copolymer_microbeads_036,4
+1,97,96,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_038,B4,47,0.9393713999997999,"{""keep_small"": 47, ""watershed"": 46, ""keep_fibre"": 2}",Dove_men_acrylates_copolymer_microbeads_038,4
+1,88,87,,,,,,,,,,B,bead,Dove_men_acrylates_copolymer_microbeads_039,B4,47,0.8870645000006334,"{""watershed"": 42, ""keep_small"": 42, ""untangle"": 2}",Dove_men_acrylates_copolymer_microbeads_039,4
+4,12,8,,,,,,,,,,B,fibre_1,polyester_125,B4,47,0.5176421999995,"{""untangle"": 3, ""watershed"": 2, ""keep_small"": 2, ""keep_fibre"": 3}",polyester_125,4
+5,15,10,,,,,,,,,,B,fibre_1,polyester_129,B4,47,0.9884408999996595,"{""untangle"": 4, ""watershed"": 5, ""keep_fibre"": 1, ""keep_small"": 2}",polyester_129,4
+5,16,11,,,,,,,,,,B,fibre_1,polyester_131,B4,47,0.44690059999993537,"{""keep_fibre"": 3, ""untangle"": 3, ""keep_small"": 3, ""watershed"": 4}",polyester_129,4
+8,39,31,,,,,,,,,,B,fibre_1,polyester_51,B4,47,0.7279207999999926,"{""untangle"": 3, ""watershed"": 14, ""keep_small"": 15, ""keep_fibre"": 1}",polyester_51,4
+8,12,4,,,,,,,,,,B,fibre_1,polyester_89,B4,47,0.4275316000002931,"{""keep_fibre"": 2, ""keep_small"": 1, ""untangle"": 3, ""watershed"": 2}",polyester_89,4
+8,16,8,,,,,,,,,,B,fibre_1,polyester_91,B4,47,0.32771390000016254,"{""keep_small"": 2, ""untangle"": 3, ""keep_fibre"": 4, ""watershed"": 3}",polyester_89,4
+6,15,9,,,,,,,,,,B,fibre_1,polyester_93,B4,47,0.349864400000115,"{""watershed"": 7, ""untangle"": 2, ""keep_small"": 2, ""keep"": 1, ""keep_fibre"": 2}",polyester_89,4
+3,17,14,,,,,,,,,,B,fibre_1,polyester_95,B4,47,0.36997950000022684,"{""untangle"": 2, ""watershed"": 9, ""keep_small"": 1, ""keep_fibre"": 1}",polyester_89,4
+3,9,6,,,,,,,,,,B,fibre_1,polyester_97,B4,47,0.24899999999979627,"{""untangle"": 2, ""watershed"": 5, ""keep"": 2}",polyester_89,4
+1,4,3,,,,,,,,,,B,fragment_1,Foam_No0004,B4,47,0.4532954999995127,"{""keep"": 1, ""watershed"": 3}",Foam_No0004,4
+1,2,1,,,,,,,,,,B,fragment_1,Foam_No0005,B4,47,0.6278996000000916,"{""watershed"": 1, ""keep_small"": 1}",Foam_No0005,4
+1,4,3,,,,,,,,,,B,fragment_1,Foam_No0007,B4,47,0.37418109999998705,"{""watershed"": 3, ""keep_small"": 1}",Foam_No0007,4
+1,1,0,,,,,,,,,,B,fragment_1,Foam_No0012,B4,47,0.3364953999998761,"{""watershed"": 1}",Foam_No0012,4
+1,1,0,,,,,,,,,,B,fragment_1,Foam_No0013,B4,47,0.29001879999941593,"{""watershed"": 1}",Foam_No0013,4
+4,8,4,,,,,,,,,,B,fragment_1,Particle_2_No0004,B4,47,0.3486155000000508,"{""keep"": 2, ""watershed"": 3}",Particle_2_No0004,4
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0005,B4,47,0.4039919999995618,"{""watershed"": 7, ""keep_fibre"": 1, ""keep_small"": 2}",Particle_No0005,4
+1,10,9,,,,,,,,,,B,fragment_1,Particle_No0007,B4,47,0.511865299999954,"{""watershed"": 4, ""keep_small"": 5, ""keep_fibre"": 1}",Particle_No0007,4
+2,2,0,,,,,,,,,,B,fragment_1,Particle_No0008,B4,47,0.3202074000000721,"{""watershed"": 2}",Particle_No0008,4
+1,3,2,,,,,,,,,,B,fragment_1,Particle_No0021,B4,47,0.9117937999999413,"{""watershed"": 1, ""keep"": 1}",Particle_No0021,4
+1,8,7,,,,,,,,,,B,fragment_1,Particle_No0023,B4,47,0.4183571000003212,"{""keep_small"": 5, ""watershed"": 3}",Particle_No0023,4
+1,7,6,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0052,B4,47,0.5022306999999273,"{""watershed"": 4}",PS_Isopropyl_Alcohol_Suspension_0052,4
+2,11,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0066,B4,47,0.4264140999994197,"{""watershed"": 7, ""keep_small"": 3, ""keep"": 1}",PS_Isopropyl_Alcohol_Suspension_0066,4
+1,1,0,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0070,B4,47,0.3211362000001827,"{""watershed"": 1}",PS_Isopropyl_Alcohol_Suspension_0070,4
+2,11,9,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0075,B4,47,0.6749598999995214,"{""watershed"": 5, ""keep_small"": 4}",PS_Isopropyl_Alcohol_Suspension_0075,4
+2,10,8,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0080,B4,47,0.9334556000003431,"{""watershed"": 6, ""keep_small"": 4}",PS_Isopropyl_Alcohol_Suspension_0080,4
+3,7,4,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0083,B4,47,0.5873727999996845,"{""watershed"": 6, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0083,4
+1,6,5,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0085,B4,47,0.9225914999997258,"{""watershed"": 4, ""keep_small"": 1}",PS_Isopropyl_Alcohol_Suspension_0085,4
+2,4,2,,,,,,,,,,B,fragment_2,PS_Isopropyl_Alcohol_Suspension_0086,B4,47,0.9923123999997188,"{""watershed"": 2, ""keep_small"": 2}",PS_Isopropyl_Alcohol_Suspension_0086,4
